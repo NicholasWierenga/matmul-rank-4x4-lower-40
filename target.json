@@ -1,0 +1,9 @@
+{
+  "constant": "matmul-rank-4-4-4",
+  "bound": "lower",
+  "value": 40,
+  "theorem": "MatrixRankCertificate.exactLower40",
+  "statement_sha256": "5314c40661cd79ed9ca3455601a2b8c9e65fdff757b1ce00173e8ce68c7e3d17",
+  "statement_commit": "1e83f5e71666296e64e27e6d056de98c50cc5958",
+  "statement_source": "https://github.com/daniel-munro/leaps-in-bounds/blob/1e83f5e71666296e64e27e6d056de98c50cc5958/formal/LeapsInBounds/Statements/MatMulRank.lean"
+}
