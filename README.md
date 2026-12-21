@@ -36,9 +36,9 @@ Only `propext`, `Classical.choice` and `Quot.sound` are permitted. The ordinary 
 
 ## Changes from the original proof
 
-The Lean version remains `v4.35.0-rc2`. Mathlib and [YangBounds](https://github.com/Justus42/matmul-rank-n2m/tree/53e9608398bbeaaa7b9306d5b732f23ff6997171/lean) retain their revisions. [MMRank](https://github.com/AIV5/mmrank21/tree/d61cecdb1893b34b582bf9ad34ba0e39385328a5) moved to its module-system version. The [manifest](lake-manifest.json) records the full dependency graph.
+The Lean version remains `v4.35.0-rc2`. Mathlib and [YangBounds](https://github.com/Justus42/matmul-rank-n2m/tree/53e9608398bbeaaa7b9306d5b732f23ff6997171/lean) retain their revisions. [MMRank](https://github.com/AIV5/mmrank21/tree/d61cecdb1893b34b582bf9ad34ba0e39385328a5) moved to its module-system version. The [manifest](lake-manifest.json) records the external package revisions.
 
-YangBounds selects Lean 4.36.0 when built separately. This project uses its Lean sources under the root manifest and the same Lean and Mathlib versions as the original proof. Run Lake commands at this repository's root.
+The [26 imported YangBounds sources](YangBounds/README.md) are bundled byte for byte at the same upstream revision. The project builds them as a local library so all required write operations stay within the build directories available to Palomar. This avoids [the nested Git package issue](https://github.com/PalomarRegistry/PalomarSubmission/issues/190). YangBounds selects Lean 4.36.0 on its own. Here it uses the original proof's root Lean and Mathlib versions. Run Lake commands at this repository's root.
 
 All local Lean sources use the module system. Of the 1,200 proof modules listed in [source-map.json](source-map.json), 1,198 retain the original bodies byte for byte. Two arguments replace lemmas removed by the MMRank update.
 
@@ -51,4 +51,4 @@ Neither change adds a hypothesis. The statement in the challenge and solution is
 
 Nicholas Wierenga is the author and responsible maintainer. OpenAI Codex agents developed the mathematics and Lean proofs under human direction. The proof builds on Andrey Ivanov's MMRank and Justus Jeserigk's YangBounds, including results of Jason Yang. See [formalization.yaml](formalization.yaml) for details.
 
-The original contributions in this snapshot use the [MIT License](LICENSE). Daniel Munro's [reference statement](https://github.com/daniel-munro/leaps-in-bounds/blob/1e83f5e71666296e64e27e6d056de98c50cc5958/formal/LeapsInBounds/Statements/MatMulRank.lean) retains its [own MIT notice](LEAPS-LICENSE.txt). External dependencies retain their respective licenses.
+The original contributions in this snapshot use the [MIT License](LICENSE). Daniel Munro's [reference statement](https://github.com/daniel-munro/leaps-in-bounds/blob/1e83f5e71666296e64e27e6d056de98c50cc5958/formal/LeapsInBounds/Statements/MatMulRank.lean) retains its [own MIT notice](LEAPS-LICENSE.txt). YangBounds retains its [Apache 2.0 license](YangBounds/LICENSE). External dependencies retain their respective licenses.

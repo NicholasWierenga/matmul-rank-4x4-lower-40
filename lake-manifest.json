@@ -15,18 +15,6 @@
       "configFile": "lakefile.lean"
     },
     {
-      "url": "https://github.com/Justus42/matmul-rank-n2m.git",
-      "type": "git",
-      "subDir": "lean",
-      "scope": "",
-      "rev": "53e9608398bbeaaa7b9306d5b732f23ff6997171",
-      "name": "yang_bounds",
-      "manifestFile": "lake-manifest.json",
-      "inputRev": "53e9608398bbeaaa7b9306d5b732f23ff6997171",
-      "inherited": false,
-      "configFile": "lakefile.toml"
-    },
-    {
       "url": "https://github.com/leanprover-community/plausible",
       "type": "git",
       "subDir": null,

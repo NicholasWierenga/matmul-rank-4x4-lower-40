@@ -67,7 +67,7 @@ def dependencies():
 def cache_roots():
     packages = ROOT/".lake"/"packages"
     files = list(ROOT.glob("*.lean")) + [ROOT/"LeapsInBounds/Statements/MatMulRank.lean"]
-    for lib in (packages/"MMRank/MMRank",packages/"yang_bounds/lean/YangBounds"):
+    for lib in (packages/"MMRank/MMRank",ROOT/"YangBounds"):
         files.extend(lib.rglob("*.lean"))
     pattern = re.compile(r"(?m)^\s*(?:public\s+)?import\s+(Mathlib\.[A-Za-z0-9_.]+)")
     return sorted({mod for f in files for mod in pattern.findall(f.read_text(encoding="utf-8-sig"))})

@@ -107,7 +107,7 @@ sources:
     note: >-
       The lower-bound part is a rectangular input. YangBridge.lean uses
       the Lean theorem for ⟨4,2,4⟩ to control projections in the square
-      problem. Both rectangular inputs are proved in a pinned dependency.
+      problem. Both rectangular inputs are proved by YangBounds.
 
 related_formalizations:
   - id: https://github.com/AIV5/mmrank21/tree/d61cecdb1893b34b582bf9ad34ba0e39385328a5
@@ -124,8 +124,10 @@ related_formalizations:
       Justus Jeserigk's YangBounds library supplies
       YangBounds.yang_theorem_one_algorithm and
       YangBounds.Transponiert444.rank_four_two_four_ge_26. This proof
-      builds these sources with the root Lean and Mathlib pins. YangBounds
-      uses Lean 4.36.0 as a standalone project.
+      bundles the 26 required modules unchanged from this revision in
+      YangBounds/ under the upstream Apache 2.0 license. They use the
+      root Lean and Mathlib pins here. YangBounds uses Lean 4.36.0 as a
+      standalone project.
   - id: https://github.com/daniel-munro/leaps-in-bounds/blob/1e83f5e71666296e64e27e6d056de98c50cc5958/formal/LeapsInBounds/Statements/MatMulRank.lean
     relationship: other
     note: >-
@@ -165,8 +167,8 @@ automation:
     - method: agent
       framework: OpenAI Codex
       tool_setup: >-
-        Codex agents prepared the module migration, Comparator interface
-        and registry metadata for this version.
+        Codex agents prepared the module migration, Comparator interface,
+        YangBounds packaging and registry metadata for this version.
   notes: >-
     The original project records AI involvement in both research and
     formalization. The cited proof snapshot does not give a complete
