@@ -1,4 +1,8 @@
-import PlaneImage
+module
+
+public import PlaneImage
+
+@[expose] public section
 
 /-! If no two kernels are complementary, a sum of two distinct
 kernels gives the same three-dimensional preimage of a line at

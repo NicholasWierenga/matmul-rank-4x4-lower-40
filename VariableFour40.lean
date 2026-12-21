@@ -1,5 +1,9 @@
-import FourDrift40
-import FourCount40
+module
+
+public import FourDrift40
+public import FourCount40
+
+@[expose] public section
 
 /-! Two full dimensions are necessary at projected dimension four. Equality gives a fixed global plane of silent defects. -/
 namespace Length39.Four

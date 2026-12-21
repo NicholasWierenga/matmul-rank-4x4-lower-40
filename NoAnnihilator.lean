@@ -1,5 +1,9 @@
-import QuadraticRead
-import DimensionsFive
+module
+
+public import QuadraticRead
+public import DimensionsFive
+
+@[expose] public section
 
 /-! No nonzero second conductor element can vanish on every
 projected first row. -/

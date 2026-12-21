@@ -28,7 +28,7 @@ $$
 
 The last step uses $A^{-1}(E)=U$. Since $i'\in P$, the subspace of $h\in P$ with $T_hz_0\in E$ is proper. It contains $i$ and hence is precisely $Ki$. Also $z_0$ cannot be proportional to $y$, because every $T_hy$ belongs to $E$. Thus $Q=\langle z_0,y\rangle$ and $Ay\ne0$.
 
-The map $H\to E$ evaluating at $y$ has one-dimensional kernel. Choose $j\ne0$ in that kernel. Then $\alpha(j)=c(T_jy)=0$, while $Ay\ne0$ shows $j\notin Ki$. It follows that $T_jz_0\notin E$. This is the separation used in [Steep40](../Steep40.lean#L75).
+The map $H\to E$ evaluating at $y$ has one-dimensional kernel. Choose $j\ne0$ in that kernel. Then $\alpha(j)=c(T_jy)=0$, while $Ay\ne0$ shows $j\notin Ki$. It follows that $T_jz_0\notin E$. This is the separation used in [Steep40](../Steep40.lean#L79).
 
 **A second direction of motion.** From now on primes denote a new derivation with $f'=p$. For any $x\in Q$ we have $f(x')=-p(x)=0$. We also have $p(x')=-p'(x)=0$, because $p'$ is proportional to $p$. Thus $x'\in Q$ for this derivation.
 
@@ -46,7 +46,7 @@ $$
  Av'=T_{h'}y+T_hy'-T_{i'}v\in E.
 $$
 
-It follows that $v'\in U$. But $f(v')=-p(v)\ne0$, the required contradiction. See [steep_absurd](../Steep40.lean#L169). The two choices of derivation play different roles. The first identifies a line in the fixed plane $P$. The second forces the new $i'$ to lie on that line.
+It follows that $v'\in U$. But $f(v')=-p(v)\ne0$, the required contradiction. See [steep_absurd](../Steep40.lean#L173). The two choices of derivation play different roles. The first identifies a line in the fixed plane $P$. The second forces the new $i'$ to lie on that line.
 
 ## Rank two and motion of the kernel
 
@@ -58,7 +58,7 @@ $$
 
 Fix a derivation and set $B=T_{i'}$, $C=T_{i''}$ and $D=T_{i'''}$ in this section. Suppose $i'$ is independent of $i$. At any nonzero argument $x$, the kernel of $h\mapsto T_hx$ has dimension at most one. Hence $A$ and $B$ have no common nonzero kernel vector. In particular $B|_{K_0}$ is injective.
 
-For every $k\in K_0$, differentiate $Ak=0$ once, twice and three times. The [three identities](../FlatMoves40.lean#L28) are
+For every $k\in K_0$, differentiate $Ak=0$ once, twice and three times. The [three identities](../FlatMoves40.lean#L32) are
 
 $$
  \begin{aligned}
@@ -78,7 +78,7 @@ The three operators now span the whole system. In particular $Dk\in F$ for $k\in
 
 Apply the lifting property to $x=y$. We get $k'-y\in K_0$, so $Bk'\in E$ because $By\in E$. The second equation gives $Ck\in E$, whence $k=0$ by the isomorphism. Thus $y\in K_0$. But $Cy\in E$ as well, now giving $y=0$. This contradicts the pole lemma.
 
-This proves the assertion on $i'$. The calculation using three derivatives is [flat_moves](../FlatMoves40.lean#L205). Here we used [no_shared](../NoSharedPlane40.lean#L130) to pass from inclusion of images to proportionality, since the span of two independent parameters in $H$ is the kernel of a nonzero functional. The Lean proof also establishes [flat_proportional](../FlatProportional40.lean#L316) in a setting where the chart exclusion need not be supplied.
+This proves the assertion on $i'$. The calculation using three derivatives is [flat_moves](../FlatMoves40.lean#L209). Here we used [no_shared](../NoSharedPlane40.lean#L134) to pass from inclusion of images to proportionality, since the span of two independent parameters in $H$ is the kernel of a nonzero functional. The Lean proof also establishes [flat_proportional](../FlatProportional40.lean#L320) in a setting where the chart exclusion need not be supplied.
 
 ## A forbidden one-dimensional evaluation
 
@@ -90,7 +90,7 @@ $$
  A(\ker p)=L.
 $$
 
-Choose $0\ne k\in\ker(A|_U)\subseteq Q$ and prescribe $f'(k)\ne0$. Then $k'\in K_0$ and $p(k')=0$ by stability, but $k'\notin U$. Thus $k,k'$ span $K_0$ and $K_0\subseteq\ker p$. The three-space $\ker p$ has a one-dimensional image under $A$, necessarily $L$ since it contains $A(Q)$. See [kernel_witness](../PoleFlat40.lean#L109) and [broad_null](../PoleFlat40.lean#L139).
+Choose $0\ne k\in\ker(A|_U)\subseteq Q$ and prescribe $f'(k)\ne0$. Then $k'\in K_0$ and $p(k')=0$ by stability, but $k'\notin U$. Thus $k,k'$ span $K_0$ and $K_0\subseteq\ker p$. The three-space $\ker p$ has a one-dimensional image under $A$, necessarily $L$ since it contains $A(Q)$. See [kernel_witness](../PoleFlat40.lean#L113) and [broad_null](../PoleFlat40.lean#L143).
 
 Take a derivation with $f'(y)\ne0$ and put $w=y'$. Then $w\notin U$ and $w\in\ker p$. Also $T_hw\in E$ for every $h$, since $T_hy\in E$, $E$ is preserved under differentiation and $T_{h'}y\in E$. It follows that $T_h$ sends the entire plane $Y=\langle y,w\rangle$ into $E$.
 
@@ -108,11 +108,11 @@ $$
  T_h(w-sy)\in E\cap\ker c=L \qquad(h\in H).
 $$
 
-This is impossible. The argument $w-sy$ is nonzero because $w\notin U$, yet all its evaluations lie on a line. This last step is [low_eval](../PoleFlat40.lean#L265), used in [flat_absurd](../PoleFlat40.lean#L330).
+This is impossible. The argument $w-sy$ is nonzero because $w\notin U$, yet all its evaluations lie on a line. This last step is [low_eval](../PoleFlat40.lean#L269), used in [flat_absurd](../PoleFlat40.lean#L334).
 
 ## What we have gained
 
-Ranks two and three were the only possibilities. We have therefore ruled out the three-dimensional operator system under the hypotheses of [Narrow.absurd](../RankForty.lean#L16). Combining the preceding chapters gives the following statement, with the quantifiers needed for the smaller dimensions.
+Ranks two and three were the only possibilities. We have therefore ruled out the three-dimensional operator system under the hypotheses of [Narrow.absurd](../RankForty.lean#L20). Combining the preceding chapters gives the following statement, with the quantifiers needed for the smaller dimensions.
 
 For every nonzero-term length-39 formula, the column preparation and the mixed contraction condition hold simultaneously on some nonempty line-open set. For each column there, the prepared window has $z\le4$. At $z=4$ we would have $z_*=4$ and $t_*=3$. The rank-one exclusion would allow us to obtain a pole, contradicting what we have just proved. Thus $z\le3$ on each of these windows and $z_*\le3$ for the original formula on that set of columns. Because the statement applies to **every** starting formula, it applies to a cyclic rotation as well. This is the input to the [small-dimension argument](small.md).
 

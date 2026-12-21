@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! The common column may be chosen where every labelsGroup of first
 matrices has maximal evaluation rank. -/

@@ -1,4 +1,8 @@
-import CubicEight40
+module
+
+public import CubicEight40
+
+@[expose] public section
 
 /-! At a common root of the quintic and the extra relation,
 evaluation gives a scalar direction on both four-spaces. -/

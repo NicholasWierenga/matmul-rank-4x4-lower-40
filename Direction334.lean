@@ -1,5 +1,9 @@
-import FourAtoms334
-import MMRank.PhysicalAtomTransport
+module
+
+public import FourAtoms334
+public import MMRank.PhysicalAtomTransport
+
+@[expose] public section
 
 /-! The three labels of an atom exhaust its first evaluation
 direction, even among labels whose first matrix is not simple. -/

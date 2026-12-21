@@ -1,4 +1,8 @@
-import FourFlags40
+module
+
+public import FourFlags40
+
+@[expose] public section
 
 /-! A flag carrying distinct value planes gains exactly one
 value dimension at each step, by interpolation along projective lines. -/

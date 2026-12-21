@@ -1,4 +1,8 @@
-import PencilGrowth
+module
+
+public import PencilGrowth
+
+@[expose] public section
 
 /-! No two-dimensional subspace of the projected first conductor
 can have all physical rows in one fixed line. -/

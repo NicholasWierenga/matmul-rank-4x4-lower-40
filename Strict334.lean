@@ -1,4 +1,8 @@
-import High334
+module
+
+public import High334
+
+@[expose] public section
 
 /-! Eliminate e=7 directly. Saturation would force a five-dimensional
 kernel of physical contractions modulo the normalizing line. Its elements

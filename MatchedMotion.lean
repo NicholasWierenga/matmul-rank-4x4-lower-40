@@ -1,4 +1,8 @@
-import LinearMotion
+module
+
+public import LinearMotion
+
+@[expose] public section
 
 /-! A linear family admitting enough projective matches agrees
 with one operator on at least 24 labels. -/

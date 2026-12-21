@@ -1,4 +1,8 @@
-import Conic
+module
+
+public import Conic
+
+@[expose] public section
 
 /-!
 Six points with no common plane conic after a generic projection.

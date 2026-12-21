@@ -1,4 +1,8 @@
-import MissingPair40
+module
+
+public import MissingPair40
+
+@[expose] public section
 
 /-! All directions admitting the two-column product lie on
 finitely many projective points. Hence some plane avoids all of

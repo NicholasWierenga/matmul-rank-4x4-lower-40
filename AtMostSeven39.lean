@@ -1,4 +1,8 @@
-import MixedProduct
+module
+
+public import MixedProduct
+
+@[expose] public section
 
 /-! At length 39, projected dimension above seven is impossible.
 The proof uses the 32-product rectangular bound. -/

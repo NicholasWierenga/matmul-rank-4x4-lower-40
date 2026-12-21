@@ -1,5 +1,9 @@
-import RegularNormalLift40
-import StarNozero40
+module
+
+public import RegularNormalLift40
+public import StarNozero40
+
+@[expose] public section
 
 /-! No fixed nonzero defect can be supported on a set carrying at most one test
 when all the relevant full directions lift there. -/

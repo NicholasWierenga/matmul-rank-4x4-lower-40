@@ -1,4 +1,8 @@
-import CoupledRead40
+module
+
+public import CoupledRead40
+
+@[expose] public section
 
 /-! The two missing dimensions must occur on the zeros of the first drop. They represent both defects and form an invariant subspace of words. -/
 namespace Length39.Four

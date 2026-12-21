@@ -1,4 +1,8 @@
-import GoodSix344
+module
+
+public import GoodSix344
+
+@[expose] public section
 
 /-! At a rank-two evaluation all maps killing the corresponding
 plane occur. Thus a label whose first form vanishes here must

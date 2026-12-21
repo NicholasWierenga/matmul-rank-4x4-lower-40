@@ -1,5 +1,9 @@
-import Commute
-import SecondKernel
+module
+
+public import Commute
+public import SecondKernel
+
+@[expose] public section
 
 /-! A rank-two evaluation always occurs on a projected chart. -/
 namespace Five39

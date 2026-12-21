@@ -1,4 +1,8 @@
-import ThreeMeasurements
+module
+
+public import ThreeMeasurements
+
+@[expose] public section
 
 /-! When the full response span is a four-space and the conductor
 has dimension at least seven, every restricted middle coefficient

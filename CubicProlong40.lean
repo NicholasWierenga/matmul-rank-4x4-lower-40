@@ -1,5 +1,9 @@
-import CubicNormal40
-import SecondAll40
+module
+
+public import CubicNormal40
+public import SecondAll40
+
+@[expose] public section
 
 /-! The evaluation of a symmetric family at the constant
 polynomial is injective. -/

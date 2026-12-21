@@ -1,4 +1,8 @@
-import Preimages39
+module
+
+public import Preimages39
+
+@[expose] public section
 
 /-! The ten-dimensional word pool is a subspace of the conductor
 of a one-dimensional extension of the base. -/

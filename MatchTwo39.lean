@@ -1,4 +1,8 @@
-import AtMostSix39
+module
+
+public import AtMostSix39
+
+@[expose] public section
 
 /-! Any three-coordinate agreement with a two-dimensional
 space lifts to agreement on every coordinate simultaneously. -/

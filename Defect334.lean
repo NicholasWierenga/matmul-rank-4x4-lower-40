@@ -1,4 +1,8 @@
-import Cases334
+module
+
+public import Cases334
+
+@[expose] public section
 
 /-! A large kernel of symmetrizer evaluation forces an extra vanishing
 on the second-conductor side. -/

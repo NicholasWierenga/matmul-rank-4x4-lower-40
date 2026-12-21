@@ -1,4 +1,8 @@
-import SameValues
+module
+
+public import SameValues
+
+@[expose] public section
 
 /-! Lift each pure defect in the fixed three-dimensional value
 space by a bilinear map on the whole parameter plane. -/

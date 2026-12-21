@@ -1,6 +1,10 @@
-import CommonDirection40
-import PlanePairing40
-import LowInjection40
+module
+
+public import CommonDirection40
+public import PlanePairing40
+public import LowInjection40
+
+@[expose] public section
 
 /-! On a suitable plane the chart restriction is injective, and
 its image cannot contain both coordinate copies of any nonzero row. -/

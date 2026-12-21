@@ -1,5 +1,9 @@
-import TriTest344
-import GoodSix344
+module
+
+public import TriTest344
+public import GoodSix344
+
+@[expose] public section
 
 /-! Evaluation at some direction identifies the four physical
 tests with the whole row space. They fill the joint symmetrizer. -/

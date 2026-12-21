@@ -1,4 +1,8 @@
-import Multiplicity39
+module
+
+public import Multiplicity39
+
+@[expose] public section
 
 /-! One rank-one correction gives an exterior budget for coefficients proportional modulo a column line. -/
 namespace Length39.Four

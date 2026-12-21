@@ -1,4 +1,8 @@
-import ConicPolar
+module
+
+public import ConicPolar
+
+@[expose] public section
 
 /-! A linear reading of a family of vectors, with quadratic values
 on a detecting subset, has rank at least six. -/

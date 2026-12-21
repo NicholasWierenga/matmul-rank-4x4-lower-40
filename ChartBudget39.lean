@@ -1,4 +1,8 @@
-import ConstantSeven
+module
+
+public import ConstantSeven
+
+@[expose] public section
 
 /-! The projected dual budget loses a dimension as soon as the
 projected second conductor exceeds the full one. -/

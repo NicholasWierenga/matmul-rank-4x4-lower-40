@@ -1,4 +1,8 @@
-import NoHighPoint40
+module
+
+public import NoHighPoint40
+
+@[expose] public section
 
 /-! Five independent symmetric families force evaluation rank exactly two. -/
 namespace Length39.Four.Chart

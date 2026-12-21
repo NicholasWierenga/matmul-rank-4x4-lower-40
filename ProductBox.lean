@@ -1,4 +1,8 @@
-import SeparatingColumns
+module
+
+public import SeparatingColumns
+
+@[expose] public section
 
 /-! The joint trace of a product in the base quotient and two
 corrected columns must lie on a line. Its inverse image has

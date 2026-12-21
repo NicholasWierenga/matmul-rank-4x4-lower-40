@@ -1,4 +1,8 @@
-import WitnessThree
+module
+
+public import WitnessThree
+
+@[expose] public section
 
 /-! The triple reading ranks can be preserved simultaneously
 on an open set of choices of the column. -/

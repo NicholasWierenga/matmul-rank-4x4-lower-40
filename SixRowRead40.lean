@@ -1,4 +1,8 @@
-import SixRowBudget40
+module
+
+public import SixRowBudget40
+
+@[expose] public section
 
 /-! The projection chart supplies a direction of rank at least
 three on each label hyperplane. It removes the diagonal summand

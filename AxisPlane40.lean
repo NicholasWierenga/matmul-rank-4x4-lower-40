@@ -1,5 +1,9 @@
-import AxisCases40
-import DiagonalEnd40
+module
+
+public import AxisCases40
+public import DiagonalEnd40
+
+@[expose] public section
 
 /-! The generic three-space case supplies a pole. -/
 namespace Length39.Four.Relations

@@ -1,4 +1,8 @@
-import SharpLines40
+module
+
+public import SharpLines40
+
+@[expose] public section
 
 /-! At length 39 full matrix modules with column support of dimension at most two are impossible. The stationary support argument therefore rules out zero divisors on projected first conductors. -/
 namespace Length39.Small

@@ -1,6 +1,10 @@
-import SecondAll40
-import SymmetricFull40
-import ProlongTen40
+module
+
+public import SecondAll40
+public import SymmetricFull40
+public import ProlongTen40
+
+@[expose] public section
 
 /-! When the full row evaluations are onto, a map symmetrizing every
 member on a hyperplane can be recovered from its value at one row.

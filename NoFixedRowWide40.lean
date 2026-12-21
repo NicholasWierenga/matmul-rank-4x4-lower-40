@@ -1,4 +1,8 @@
-import FixedLineWide40
+module
+
+public import FixedLineWide40
+
+@[expose] public section
 
 /-! Every first word gives a four-parameter family of
 symmetrizers of the full response restricted to its chart. -/

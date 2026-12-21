@@ -1,4 +1,8 @@
-import AllActive
+module
+
+public import AllActive
+
+@[expose] public section
 
 /-! A set of three readings on one component has rank at most two
 in the full lifted space. -/

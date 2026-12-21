@@ -1,4 +1,8 @@
-import MatrixFiber
+module
+
+public import MatrixFiber
+
+@[expose] public section
 
 /-! Recover a test on the response space from its physical matrix
 at the chosen row. -/

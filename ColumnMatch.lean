@@ -1,4 +1,8 @@
-import MatchedMotion
+module
+
+public import MatchedMotion
+
+@[expose] public section
 
 /-! A generic second column turns linear agreement between two
 evaluations into linear agreement on every column. -/

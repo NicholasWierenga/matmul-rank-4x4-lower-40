@@ -1,4 +1,8 @@
-import PlaneCode344
+module
+
+public import PlaneCode344
+
+@[expose] public section
 
 /-! Minimality excludes both linear dependencies of first-output
 pairs and a repeated direction of the first and second coefficients. -/

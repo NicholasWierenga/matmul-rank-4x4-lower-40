@@ -1,4 +1,8 @@
-import NoDual27
+module
+
+public import NoDual27
+
+@[expose] public section
 
 /-! At dual rank 26 mixed products have one scalar defect. -/
 namespace Length39.DoubleColumn

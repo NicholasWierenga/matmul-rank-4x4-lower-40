@@ -1,5 +1,9 @@
-import WeightedGrowth
-import Parametrize
+module
+
+public import WeightedGrowth
+public import Parametrize
+
+@[expose] public section
 
 /-! A three-dimensional word space multiplying a ten-dimensional
 second conductor into twelve dimensions must be parametrized by

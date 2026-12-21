@@ -1,5 +1,9 @@
-import Geometry
-import MMRank.RestrictedRankBudget
+module
+
+public import Geometry
+public import MMRank.RestrictedRankBudget
+
+@[expose] public section
 
 /-! Only the equal-dimension pencil lemma over an algebraically closed
 field is needed. In particular we avoid an intersection theorem for the

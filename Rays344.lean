@@ -1,6 +1,10 @@
-import CountLabels344
-import LineSquare344
-import Ten344
+module
+
+public import CountLabels344
+public import LineSquare344
+public import Ten344
+
+@[expose] public section
 
 /-! Contributions of the label directions at one drop are disjoint. -/
 namespace Rect33.Five

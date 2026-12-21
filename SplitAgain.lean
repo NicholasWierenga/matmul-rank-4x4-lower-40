@@ -1,4 +1,8 @@
-import PlaneFill
+module
+
+public import PlaneFill
+
+@[expose] public section
 
 /-! Linear maps on an open family of incident planes glue as soon
 as they agree on pairwise intersections. -/

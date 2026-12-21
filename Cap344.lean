@@ -1,6 +1,10 @@
-import Simple344
-import Slice344
-import Mathlib.Algebra.Module.Submodule.Union
+module
+
+public import Simple344
+public import Slice344
+public import Mathlib.Algebra.Module.Submodule.Union
+
+@[expose] public section
 
 /-! A three-dimensional supported section in a column plane
 requires at least twelve labels. Pick a generic column in the

@@ -1,4 +1,8 @@
-import ExactKernel
+module
+
+public import ExactKernel
+
+@[expose] public section
 
 /-! If only three dimensions survive all six equations, the
 remaining error space is invariant. The whole product then splits

@@ -1,4 +1,8 @@
-import RawScreen
+module
+
+public import RawScreen
+
+@[expose] public section
 
 /-! The chart-independent screening criterion follows from one
 good evaluation. -/

@@ -1,4 +1,8 @@
-import NarrowThree40
+module
+
+public import NarrowThree40
+
+@[expose] public section
 
 /-! A simple member forces a rank-two evaluation. The symmetrizer rows at that argument have one common direction. -/
 namespace Length39.Four.Relations

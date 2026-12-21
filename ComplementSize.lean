@@ -1,4 +1,8 @@
-import Twelve
+module
+
+public import Twelve
+
+@[expose] public section
 
 /-! If a first-label support spans all matrices, its intersection
 with the complement of any evaluated hyperplane contains at least

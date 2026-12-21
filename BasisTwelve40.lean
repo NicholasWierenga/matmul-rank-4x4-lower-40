@@ -1,4 +1,8 @@
-import Boundary40
+module
+
+public import Boundary40
+
+@[expose] public section
 
 /-!
 # The twelve-label basis

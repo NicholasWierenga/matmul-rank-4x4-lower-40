@@ -1,4 +1,8 @@
-import SixMass344
+module
+
+public import SixMass344
+
+@[expose] public section
 
 /-! Five active parameters determine the first conic. -/
 

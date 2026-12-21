@@ -1,4 +1,8 @@
-import PencilLine
+module
+
+public import PencilLine
+
+@[expose] public section
 
 /-! Necessary conditions for variable second conductors whose
 dimension exceeds the full conductor dimension by one. -/

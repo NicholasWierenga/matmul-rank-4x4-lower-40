@@ -1,4 +1,8 @@
-import SixRatio344
+module
+
+public import SixRatio344
+
+@[expose] public section
 
 /-! A product of linear forms with the same two zero hyperplanes
 vanishes factor by factor on their intersection. -/

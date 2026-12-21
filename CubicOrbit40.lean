@@ -1,4 +1,8 @@
-import CubicScore40
+module
+
+public import CubicScore40
+
+@[expose] public section
 
 /-! Full first maps restrict into all projected first spaces.
 Consequently every projected column map is a symmetrizer of

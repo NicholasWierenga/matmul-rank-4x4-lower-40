@@ -1,5 +1,9 @@
-import FourBound
-import RankDrop
+module
+
+public import FourBound
+public import RankDrop
+
+@[expose] public section
 
 /-! A common blocked line for all full responses is impossible
 in the presence of one chart with kernel dimensions at most one. -/

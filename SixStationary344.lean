@@ -1,6 +1,10 @@
-import SixMatch344
-import SixUniq344
-import SixMass344
+module
+
+public import SixMatch344
+public import SixUniq344
+public import SixMass344
+
+@[expose] public section
 
 /-! The root data determine every active first direction. Pick a
 different active parameter and cut it out of both pencils. The

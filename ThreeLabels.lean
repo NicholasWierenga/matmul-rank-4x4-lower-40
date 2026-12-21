@@ -1,4 +1,8 @@
-import TripleOpen
+module
+
+public import TripleOpen
+
+@[expose] public section
 
 /-! Choose the column preserving triples together with the
 earlier normalization and maximal-rank hypotheses. -/

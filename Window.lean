@@ -1,4 +1,8 @@
-import OpenProjection
+module
+
+public import OpenProjection
+
+@[expose] public section
 
 /-! Choose an open set of centers with a fixed projected dimension.
 All word spaces in the definition are unscaled. -/

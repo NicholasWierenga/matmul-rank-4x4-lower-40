@@ -1,4 +1,8 @@
-import BlockedLabel
+module
+
+public import BlockedLabel
+
+@[expose] public section
 
 /-! A missing eigen-direction on a full-support plane has at most
 two labels. -/

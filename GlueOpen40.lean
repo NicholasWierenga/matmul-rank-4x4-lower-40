@@ -1,4 +1,8 @@
-import Sheet40
+module
+
+public import Sheet40
+
+@[expose] public section
 
 /-! Openness along affine lines. -/
 namespace Length39.Small

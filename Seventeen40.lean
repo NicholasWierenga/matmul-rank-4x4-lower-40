@@ -1,4 +1,8 @@
-import NoFlatWide40
+module
+
+public import NoFlatWide40
+
+@[expose] public section
 
 /-! Two full tensors with a common value line and the diagonal
 supply nine dual directions killed by the restricted view. -/

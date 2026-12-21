@@ -1,4 +1,8 @@
-import Second334
+module
+
+public import Second334
+
+@[expose] public section
 
 /-! Saturation of the column-family bound would put every compatible
 column map tensored with every row of the hyperplane back in the

@@ -1,6 +1,10 @@
-import RectTop
-import ProductConic
-import NoConicFamily
+module
+
+public import RectTop
+public import ProductConic
+public import NoConicFamily
+
+@[expose] public section
 
 /-! Relate the rectangular conductors to the word space generated
 by the normalized first evaluations. -/

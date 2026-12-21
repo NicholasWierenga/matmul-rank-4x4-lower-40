@@ -1,5 +1,9 @@
-import Single344
-import Evaluation344
+module
+
+public import Single344
+public import Evaluation344
+
+@[expose] public section
 
 /-! At a generic two-dimensional subspace of first directions,
 every nonzero direction has no supported tests on the missing labels. -/

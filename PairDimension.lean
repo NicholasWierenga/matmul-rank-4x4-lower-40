@@ -1,4 +1,8 @@
-import GoodPair
+module
+
+public import GoodPair
+
+@[expose] public section
 
 /-! The two-column multiplier space is eight-dimensional, as
 is the space of second words vanishing on the column plane. -/

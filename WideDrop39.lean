@@ -1,4 +1,8 @@
-import ConstantSix39
+module
+
+public import ConstantSix39
+
+@[expose] public section
 
 /-! The equal-budget obstruction for an arbitrary window.
 Only the chart profile is needed in the reading argument. -/

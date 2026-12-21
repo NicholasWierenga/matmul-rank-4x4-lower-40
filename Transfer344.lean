@@ -1,4 +1,8 @@
-import MomentRules344
+module
+
+public import MomentRules344
+
+@[expose] public section
 
 /-! Twelve distinguished extra positions impose every quadratic
 relation on the original positions, even when different progressions

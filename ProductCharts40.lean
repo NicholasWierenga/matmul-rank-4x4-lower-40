@@ -1,5 +1,9 @@
-import FiniteCharts40
-import PassDet40
+module
+
+public import FiniteCharts40
+public import PassDet40
+
+@[expose] public section
 
 /-! A scalar function on a family of pairs of directions has
 finite range if it is regular in normalized coordinates on every

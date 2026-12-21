@@ -1,5 +1,9 @@
-import VanishFull40
-import Bound334
+module
+
+public import VanishFull40
+public import Bound334
+
+@[expose] public section
 
 /-! An eight-dimensional space in the three by three matrix space
 requires twenty-two products against a free three by four matrix.

@@ -1,5 +1,9 @@
-import ThreeLabels
-import AnswerBound
+module
+
+public import ThreeLabels
+public import AnswerBound
+
+@[expose] public section
 
 /-! Membership in a one-dimensional component is detected by
 the possible pairs of coordinates. -/

@@ -1,4 +1,8 @@
-import Ratio334
+module
+
+public import Ratio334
+
+@[expose] public section
 
 /-! An elementary description of the conic pencil. We only need
 that nonsingular members contain no line, and that the numerator has

@@ -1,4 +1,8 @@
-import ChartPlanes39
+module
+
+public import ChartPlanes39
+
+@[expose] public section
 
 /-! A chart center may avoid all two-label spans. Two independent
 rows of that chart therefore distinguish every pair of distinct

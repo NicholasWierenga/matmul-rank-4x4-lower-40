@@ -1,10 +1,14 @@
-import NoFlatWide40
-import WideSingular40
-import StarNozero40
-import NoFixedRowWide40
-import ClassCross40
-import Seventeen40
-import QuotientFull40
+module
+
+public import NoFlatWide40
+public import WideSingular40
+public import StarNozero40
+public import NoFixedRowWide40
+public import ClassCross40
+public import Seventeen40
+public import QuotientFull40
+
+@[expose] public section
 
 namespace Length39.QuotientPencil
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

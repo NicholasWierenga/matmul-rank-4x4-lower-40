@@ -1,4 +1,8 @@
-import NoModule39
+module
+
+public import NoModule39
+
+@[expose] public section
 
 /-! Evaluate the full physical span on any nonzero row of the
 projected three-space. -/

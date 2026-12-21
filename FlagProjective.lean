@@ -1,4 +1,8 @@
-import FlagCap
+module
+
+public import FlagCap
+
+@[expose] public section
 
 /-! A flag carrying independent value lines gains exactly one
 value dimension at each step, by interpolation along projective lines. -/

@@ -1,5 +1,9 @@
-import SymmetrySize40
-import OpenRank
+module
+
+public import SymmetrySize40
+public import OpenRank
+
+@[expose] public section
 
 /-! A large evaluation prevents both a common annihilator and two independent symmetrizers on one output line. -/
 namespace Length39.Four.Chart

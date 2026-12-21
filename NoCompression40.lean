@@ -1,4 +1,8 @@
-import Almost40
+module
+
+public import Almost40
+
+@[expose] public section
 
 /-! A three-space with minimum evaluation rank two admits no compression of a kernel plane, so some map has rank at least three. -/
 namespace Length39.Four.Relations

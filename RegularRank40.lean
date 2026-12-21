@@ -1,4 +1,8 @@
-import RegularGlue40
+module
+
+public import RegularGlue40
+
+@[expose] public section
 
 /-! A common kernel line and the rank bound for the glued operators. -/
 namespace Length39.Three

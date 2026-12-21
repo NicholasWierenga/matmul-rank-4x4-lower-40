@@ -1,4 +1,8 @@
-import BlockBudget344
+module
+
+public import BlockBudget344
+
+@[expose] public section
 
 /-! A pencil of supported tests on two column and two row
 directions has a nonzero simple test over an algebraically closed field. -/

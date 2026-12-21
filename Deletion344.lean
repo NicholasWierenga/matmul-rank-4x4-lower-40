@@ -1,4 +1,8 @@
-import Restore344
+module
+
+public import Restore344
+
+@[expose] public section
 
 /-! Charts on the quotient by a row line. -/
 namespace Rect33

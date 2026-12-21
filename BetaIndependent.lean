@@ -1,4 +1,8 @@
-import ThreeLabels
+module
+
+public import ThreeLabels
+
+@[expose] public section
 
 /-! On any set of equal first coefficients the second readings are
 independent, by minimality of a length-38 algorithm. -/

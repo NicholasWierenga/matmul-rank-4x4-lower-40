@@ -1,5 +1,9 @@
-import NoCommon38
-import CollapseKernel
+module
+
+public import NoCommon38
+public import CollapseKernel
+
+@[expose] public section
 
 /-! If both conductors have at least four dimensions and no nonzero
 first family vanishes on a plane, every nonzero row has a blocked plane. -/

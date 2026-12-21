@@ -1,4 +1,8 @@
-import LargeZ
+module
+
+public import LargeZ
+
+@[expose] public section
 
 /-! Growth through one more product gives enough distinct coordinates
 to use the conic contradiction without counting repeated labels. -/

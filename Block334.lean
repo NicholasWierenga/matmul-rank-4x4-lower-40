@@ -1,5 +1,9 @@
-import Pure334
-import Boundary334
+module
+
+public import Pure334
+public import Boundary334
+
+@[expose] public section
 
 /-! The full supported test space is annihilated on the right by
 each compatible column evaluated at the missing first direction.

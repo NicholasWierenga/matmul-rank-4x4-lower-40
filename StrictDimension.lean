@@ -1,4 +1,8 @@
-import Rank36
+module
+
+public import Rank36
+
+@[expose] public section
 
 /-! Count the loss from the common kernel after projection away from the
 normalizing line. The argument applies to both physical test spaces. -/

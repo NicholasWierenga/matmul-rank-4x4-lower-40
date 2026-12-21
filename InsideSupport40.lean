@@ -1,4 +1,8 @@
-import NoDual26
+module
+
+public import NoDual26
+
+@[expose] public section
 
 /-! A second column may be chosen generically inside any three-space containing η. Any killed base word then vanishes on that entire three-space. -/
 namespace Length39.Four

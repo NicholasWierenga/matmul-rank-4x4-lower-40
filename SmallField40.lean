@@ -1,4 +1,8 @@
-import FullEval40
+module
+
+public import FullEval40
+
+@[expose] public section
 
 /-! The two common sections argument in r40four applies whenever there are at least two full words and four projected words. -/
 

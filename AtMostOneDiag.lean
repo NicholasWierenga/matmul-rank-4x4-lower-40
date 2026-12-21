@@ -1,4 +1,8 @@
-import ConstantSeven
+module
+
+public import ConstantSeven
+
+@[expose] public section
 
 /-! Two independent diagonals would fill the six-space with
 two copies of the parameter space. Every response would then

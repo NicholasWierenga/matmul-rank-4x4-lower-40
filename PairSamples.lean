@@ -1,5 +1,9 @@
-import PolynomialPairs
-import Interpolation39
+module
+
+public import PolynomialPairs
+public import Interpolation39
+
+@[expose] public section
 
 /-! A common eight-space supplies pairs of degree at most eleven in
 one parametrization with prescribed powers of the other as ratios. -/

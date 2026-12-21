@@ -1,4 +1,8 @@
-import ActiveAll40
+module
+
+public import ActiveAll40
+
+@[expose] public section
 
 /-! The endpoint of four lost dimensions cannot be a minimal-growth
 product. Thus the projected conductor has at most one dimension more

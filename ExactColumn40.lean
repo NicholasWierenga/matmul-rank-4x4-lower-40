@@ -1,4 +1,8 @@
-import AdjustedGap40
+module
+
+public import AdjustedGap40
+
+@[expose] public section
 
 /-! At an exact chart, agreement on the three incident arguments is already agreement on all four. -/
 namespace Length39.Four

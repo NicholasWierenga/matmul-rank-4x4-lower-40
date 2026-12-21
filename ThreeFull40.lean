@@ -1,5 +1,9 @@
-import FullFour40
-import FiveThree40
+module
+
+public import FullFour40
+public import FiveThree40
+
+@[expose] public section
 
 /-! Four words have at least three independent full column maps. An argument for the equality case may use a three-dimensional system of minimum evaluation rank two. -/
 namespace Length39.Four

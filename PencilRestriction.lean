@@ -1,5 +1,9 @@
-import TwoFactor
-import SightReduction
+module
+
+public import TwoFactor
+public import SightReduction
+
+@[expose] public section
 
 /-! Every nonzero column combination at a two-dimensional sight
 plane is realized by a whole second matrix on a fixed nonzero row. -/

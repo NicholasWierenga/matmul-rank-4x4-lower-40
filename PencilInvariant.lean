@@ -1,4 +1,8 @@
-import TransposePencil
+module
+
+public import TransposePencil
+
+@[expose] public section
 
 /-! A regular pencil leaves no proper invariant subspace containing
 the initial direction. -/

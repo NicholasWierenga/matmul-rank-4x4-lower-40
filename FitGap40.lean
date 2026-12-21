@@ -1,4 +1,8 @@
-import PairDefect40
+module
+
+public import PairDefect40
+
+@[expose] public section
 
 /-! A linear family of maps that agrees with a diagonal on some
 hyperplane admits a unique linear correction. Three hyperplanes

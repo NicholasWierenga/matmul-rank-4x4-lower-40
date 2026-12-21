@@ -1,4 +1,8 @@
-import FullFive39
+module
+
+public import FullFive39
+
+@[expose] public section
 
 /-!
 # Two independent rows on a common moving column

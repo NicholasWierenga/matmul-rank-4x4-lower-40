@@ -1,4 +1,8 @@
-import ActiveSix39
+module
+
+public import ActiveSix39
+
+@[expose] public section
 
 /-! On each saturated component a live multiplier acts by a
 nonzero scalar. Every output on the lifted space is therefore

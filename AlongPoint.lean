@@ -1,4 +1,8 @@
-import PencilRestriction
+module
+
+public import PencilRestriction
+
+@[expose] public section
 
 /-! Projection along a label direction onto the hyperplane
 orthogonal to a singular input row. -/

@@ -1,4 +1,8 @@
-import MatrixTests
+module
+
+public import MatrixTests
+
+@[expose] public section
 
 /-! At a blocked pair, the combined readings account for at
 most one dimension of evaluation. -/

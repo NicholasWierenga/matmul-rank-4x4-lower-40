@@ -1,6 +1,10 @@
-import QuietClass
-import AxisStep
-import AnswerBound
+module
+
+public import QuietClass
+public import AxisStep
+public import AnswerBound
+
+@[expose] public section
 
 /-! Every part of the lifted space supported on a single class
 has dimension at most one. -/

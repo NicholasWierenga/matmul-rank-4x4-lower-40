@@ -1,4 +1,8 @@
-import ConstantSeven
+module
+
+public import ConstantSeven
+
+@[expose] public section
 
 /-! With five column maps, a diagonal overlap would produce a
 surjective rectangular pencil at every nonzero row. -/

@@ -1,4 +1,8 @@
-import Endpoint
+module
+
+public import Endpoint
+
+@[expose] public section
 
 /-!
 Evaluation of the projected physical contractions on one row is onto

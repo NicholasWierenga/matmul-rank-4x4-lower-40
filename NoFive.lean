@@ -1,4 +1,8 @@
-import LiveTests
+module
+
+public import LiveTests
+
+@[expose] public section
 
 /-! A 25-dimensional dual budget enforces a rank-four physical
 bound both before and after projection. -/

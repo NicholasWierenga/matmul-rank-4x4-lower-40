@@ -1,5 +1,9 @@
-import FiveBlocked40
-import FiveChart40
+module
+
+public import FiveBlocked40
+public import FiveChart40
+
+@[expose] public section
 
 /-! A full conductor of dimension five identifies each projected
 conductor with the full one. The fixed hyperplane contradiction

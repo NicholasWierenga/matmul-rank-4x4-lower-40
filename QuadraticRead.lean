@@ -1,4 +1,8 @@
-import DetectorSize
+module
+
+public import DetectorSize
+
+@[expose] public section
 
 /-! A second conductor element gives a quadratic measurement of
 the physical contractions. A common annihilator forces six extra

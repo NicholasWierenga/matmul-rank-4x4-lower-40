@@ -1,4 +1,8 @@
-import FourAttained40
+module
+
+public import FourAttained40
+
+@[expose] public section
 
 /-! Persistence of the full column rank on a smaller open set of centers. -/
 namespace Length39.Four

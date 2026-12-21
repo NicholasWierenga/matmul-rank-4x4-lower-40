@@ -1,4 +1,8 @@
-import MMRank.JointSymmetrizerNZDimension
+module
+
+public import MMRank.JointSymmetrizerNZDimension
+
+@[expose] public section
 
 /-! Joint symmetrizers of the rectangular conductor family. -/
 namespace Rank344

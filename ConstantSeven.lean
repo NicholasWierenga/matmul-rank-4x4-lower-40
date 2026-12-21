@@ -1,5 +1,9 @@
-import JumpAxis
-import JumpAnswer
+module
+
+public import JumpAxis
+public import JumpAnswer
+
+@[expose] public section
 
 /-! A lifted value space cannot be invariant. Either its output
 vanishes, losing a wide label, or its single-class parts have

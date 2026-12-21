@@ -1,4 +1,8 @@
-import PlaneSupported40
+module
+
+public import PlaneSupported40
+
+@[expose] public section
 
 /-! The invariant two-space cannot give a nonzero column. Every product can therefore be moved to the six-dimensional box, violating the rank count. -/
 namespace Length39.Four

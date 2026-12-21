@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! Two labels cannot support a nonzero column core. At an
 eigen-direction this makes the skew estimate strict. -/

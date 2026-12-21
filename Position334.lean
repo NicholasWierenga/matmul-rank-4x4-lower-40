@@ -1,4 +1,8 @@
-import Six334
+module
+
+public import Six334
+
+@[expose] public section
 
 /-! Every nonzero vector is orthogonal to at most three of the
 last directions. This assertion is independent of normalization. -/

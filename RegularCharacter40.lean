@@ -1,4 +1,8 @@
-import RegularQuotient40
+module
+
+public import RegularQuotient40
+
+@[expose] public section
 
 /-! A rank-two obstruction gives a common character. -/
 namespace Length39.Three

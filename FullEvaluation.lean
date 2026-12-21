@@ -1,4 +1,8 @@
-import FullRows
+module
+
+public import FullRows
+
+@[expose] public section
 
 /-! If the full physical conductor has dimension six, every projected
 three-space contains a row with surjective evaluation. -/

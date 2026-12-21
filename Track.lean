@@ -1,4 +1,8 @@
-import Columns39
+module
+
+public import Columns39
+
+@[expose] public section
 
 /-! Polynomial dependence on one scalar and its highest coefficient. -/
 namespace Rank39

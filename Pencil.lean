@@ -1,5 +1,9 @@
-import Stationary
-import Extra
+module
+
+public import Stationary
+public import Extra
+
+@[expose] public section
 
 /-! The projected first conductor as a space of symmetric bilinear forms
 with values in four dimensions. -/

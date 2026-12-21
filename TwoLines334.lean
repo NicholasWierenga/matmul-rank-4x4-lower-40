@@ -1,4 +1,8 @@
-import Coordinates334
+module
+
+public import Coordinates334
+
+@[expose] public section
 
 /-! If a two-dimensional space has eigenvectors of two distinct
 eigenvalues, then every eigenvector lies on one of the two lines. -/

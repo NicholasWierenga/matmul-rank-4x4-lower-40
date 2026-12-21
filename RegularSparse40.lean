@@ -1,4 +1,8 @@
-import RegularCharacter40
+module
+
+public import RegularCharacter40
+
+@[expose] public section
 
 /-! A single live pair with small second conductor saturates both product bounds. -/
 namespace Length39.Three

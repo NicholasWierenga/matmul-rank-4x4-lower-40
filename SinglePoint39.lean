@@ -1,4 +1,8 @@
-import Pure39
+module
+
+public import Pure39
+
+@[expose] public section
 
 /-! In a one-dimensional extension of the base space, every
 nonzero conductor word killed by a nonzero multiplier is a

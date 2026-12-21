@@ -1,4 +1,8 @@
-import BlockedSpot
+module
+
+public import BlockedSpot
+
+@[expose] public section
 
 /-! At projected dimension seven and full dimension six there
 are both a rank-two row and a live row with bijective response. -/

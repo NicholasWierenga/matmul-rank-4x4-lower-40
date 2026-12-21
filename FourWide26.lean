@@ -1,4 +1,8 @@
-import FourWideFive40
+module
+
+public import FourWideFive40
+
+@[expose] public section
 
 /-! Four full maps require equality at dual rank twenty-six.
 Every chart contains a row of rank two. At a row with no supported

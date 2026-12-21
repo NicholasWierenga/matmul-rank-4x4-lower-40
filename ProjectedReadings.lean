@@ -1,4 +1,8 @@
-import TraceSupport39
+module
+
+public import TraceSupport39
+
+@[expose] public section
 
 /-! Contracting a combined reading with the center removes the
 diagonal. Each zero label gives a scalar reading of the response. -/

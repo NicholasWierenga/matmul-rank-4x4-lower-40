@@ -1,5 +1,9 @@
-import ThreeMaps
-import InjectiveRow
+module
+
+public import ThreeMaps
+public import InjectiveRow
+
+@[expose] public section
 
 /-! On an open set of centers the hyperplane contains a row
 where evaluation of the three full maps is injective. -/

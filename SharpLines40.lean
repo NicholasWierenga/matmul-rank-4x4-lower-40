@@ -1,4 +1,8 @@
-import Setup39
+module
+
+public import Setup39
+
+@[expose] public section
 
 /-! The sharp line budgets implied by the three-by-four-by-four bound 33. -/
 namespace Length39

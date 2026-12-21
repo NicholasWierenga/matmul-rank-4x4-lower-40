@@ -1,4 +1,8 @@
-import OrbitFour344
+module
+
+public import OrbitFour344
+
+@[expose] public section
 
 /-! Every proper invariant space sits in a shifted range of
 codimension one, with controlled inverse image. -/

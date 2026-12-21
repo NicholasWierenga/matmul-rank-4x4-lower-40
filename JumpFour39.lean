@@ -1,5 +1,9 @@
-import WideAxis39
-import LargeProfile39
+module
+
+public import WideAxis39
+public import LargeProfile39
+
+@[expose] public section
 
 /-! The physical column maps on a generic
 projected conductor span at most four dimensions when the full

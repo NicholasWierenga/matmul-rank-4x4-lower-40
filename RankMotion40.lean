@@ -1,4 +1,8 @@
-import PhysicalDiff40
+module
+
+public import PhysicalDiff40
+
+@[expose] public section
 
 /-! An operator can have rank at most one on a generic hyperplane only if it has rank at most one on the full space. -/
 namespace Length39.Four.Relations

@@ -1,4 +1,8 @@
-import DualSpan
+module
+
+public import DualSpan
+
+@[expose] public section
 
 /-! Each linear reading of the full response gives a member of
 the dual physical span. -/

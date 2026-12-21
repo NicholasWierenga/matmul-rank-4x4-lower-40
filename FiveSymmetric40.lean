@@ -1,4 +1,8 @@
-import FreeLow40
+module
+
+public import FreeLow40
+
+@[expose] public section
 
 /-! A symmetric family vanishes in every direction of the plane
 blocked by a fixed row. The row kernels have dimension at most one. -/

@@ -1,5 +1,9 @@
-import Rank37
-import Mathlib.Tactic.FinCases
+module
+
+public import Rank37
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-! A pencil of ternary quadratic forms contains a split form.
 The discriminant and the factorization test work in characteristic two. -/

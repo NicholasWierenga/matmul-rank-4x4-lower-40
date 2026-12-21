@@ -1,5 +1,9 @@
-import OutputJump40
-import SmallField40
+module
+
+public import OutputJump40
+public import SmallField40
+
+@[expose] public section
 
 /-! The three-map correction on a hyperplane of centers.
 The first test row is fixed in its annihilator. Adapted from

@@ -1,4 +1,8 @@
-import QuotientSmall
+module
+
+public import QuotientSmall
+
+@[expose] public section
 
 /-! A plane killed by all quotient symmetrizers forces every
 single-line test into the projected first space. -/

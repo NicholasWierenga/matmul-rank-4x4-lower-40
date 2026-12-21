@@ -27,7 +27,7 @@ bound: lower
 value: {n}
 kind: lean
 lean:
-  url: {url}/Solution.lean
+  url: {url}/Rank40Solution.lean
   theorem: {t['theorem']}
 attestation:
   by: {q(checked_by)}
@@ -35,7 +35,7 @@ attestation:
   evidence: {url}/AsStated.lean
   command: python3 check.py --cache
   notes: >-
-    AsStated.lean applies Solution.lean's exactLower{n} directly to the pinned
+    AsStated.lean applies Rank40Solution.lean's exactLower{n} directly to the pinned
     Leaps in Bounds statement. KernelTarget.lean checks the compiled theorem
     type against the trusted constant and numerals, and traverses dependencies
     for axioms. LeanChecker replays AsStated and its imports from an empty
@@ -46,7 +46,7 @@ notes: >-
   An AI research team using OpenAI Codex developed and formalized this bound
   under human direction. The proof uses the MMRank and YangBounds libraries.
   It analyzes products of coefficient spaces and their conductors to rule
-  out shorter exact formulas. Solution.lean states the complex coefficient
+  out shorter exact formulas. Rank40Solution.lean states the complex coefficient
   equations using only Mathlib definitions. StatementCheck.lean proves
   the equivalence to LeapsInBounds.MatMulRank.LowerBound 4 4 4 {n} by Iff.rfl.
   The sources exceed the 500 kB in-repository limit.

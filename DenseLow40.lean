@@ -1,6 +1,10 @@
-import TwoReduction40
-import DualFirst40
-import CubicTwoStar40
+module
+
+public import TwoReduction40
+public import DualFirst40
+public import CubicTwoStar40
+
+@[expose] public section
 
 /-! Eliminate the two-dimensional full first conductor, leaving the
 generic five-dimensional chart. -/

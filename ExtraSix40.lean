@@ -1,4 +1,8 @@
-import ExtraLine40
+module
+
+public import ExtraLine40
+
+@[expose] public section
 
 /-! Through any line with three values, each plane contributes
 at most one further value. Two complementary lines suffice. -/

@@ -1,8 +1,12 @@
-import Mathlib.RingTheory.Etale.Kaehler
-import Mathlib.RingTheory.Etale.Field
-import Mathlib.RingTheory.Kaehler.Polynomial
-import Mathlib.RingTheory.AlgebraicIndependent.RankAndCardinality
-import Mathlib.LinearAlgebra.TensorProduct.Basis
+module
+
+public import Mathlib.RingTheory.Etale.Kaehler
+public import Mathlib.RingTheory.Etale.Field
+public import Mathlib.RingTheory.Kaehler.Polynomial
+public import Mathlib.RingTheory.AlgebraicIndependent.RankAndCardinality
+public import Mathlib.LinearAlgebra.TensorProduct.Basis
+
+@[expose] public section
 
 /-!
 # Choosing differential parameters

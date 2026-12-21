@@ -1,5 +1,9 @@
-import MomentThree40
-import SevenLifts40
+module
+
+public import MomentThree40
+public import SevenLifts40
+
+@[expose] public section
 
 /-! The lower bound of seven on the full prolongation rules out
 a full first conductor of dimension three. -/

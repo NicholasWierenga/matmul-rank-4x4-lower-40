@@ -1,4 +1,8 @@
-import NoGlobal
+module
+
+public import NoGlobal
+
+@[expose] public section
 
 /-! Work on a three-dimensional coordinate space for all values of
 the full responses. -/

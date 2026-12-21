@@ -1,5 +1,9 @@
-import Defect
-import RescaledCenter
+module
+
+public import Defect
+public import RescaledCenter
+
+@[expose] public section
 
 /-! Images of the multiplication defect on the second word space. -/
 namespace Moving39

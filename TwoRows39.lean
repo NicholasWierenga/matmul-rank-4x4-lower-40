@@ -1,4 +1,8 @@
-import SevenFamily
+module
+
+public import SevenFamily
+
+@[expose] public section
 
 /-! With four maps and rank at least three at every nonzero
 projected row, two rows suffice to test a full map. -/

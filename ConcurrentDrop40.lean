@@ -1,6 +1,10 @@
-import CommonEigen
-import RankOpen
-import MMRank.RestrictedRankBudget
+module
+
+public import CommonEigen
+public import RankOpen
+public import MMRank.RestrictedRankBudget
+
+@[expose] public section
 
 /-! Two homogeneous determinant curves in a projective plane meet.
 Normalize at a common nonsingular member and use the square pencil

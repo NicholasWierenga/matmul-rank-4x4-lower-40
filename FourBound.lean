@@ -1,4 +1,8 @@
-import UnitSlice
+module
+
+public import UnitSlice
+
+@[expose] public section
 
 /-! Diagonal tests which kill the common row contribute three
 further dimensions. A nonzero overlap would give a rank-one

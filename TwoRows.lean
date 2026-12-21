@@ -1,4 +1,8 @@
-import NoModule39
+module
+
+public import NoModule39
+
+@[expose] public section
 
 /-! Two-row restriction of the physical contraction argument of
 MMRank, retaining all four output directions. -/

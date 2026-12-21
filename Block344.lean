@@ -1,4 +1,8 @@
-import BlockBudget344
+module
+
+public import BlockBudget344
+
+@[expose] public section
 
 /-! A zero divisor in the first conductor gives a two-dimensional
 test space on a stationary column plane. Removing the support of any

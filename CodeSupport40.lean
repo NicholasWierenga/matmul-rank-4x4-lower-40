@@ -1,5 +1,9 @@
-import KernelLift40
-import CountLabels40
+module
+
+public import KernelLift40
+public import CountLabels40
+
+@[expose] public section
 
 /-! A common row line leaves almost every label active. For larger row
 spaces use direct reconstruction on a supported test parameter. -/

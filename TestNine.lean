@@ -1,5 +1,9 @@
-import MatrixFiber
-import InvariantPlane
+module
+
+public import MatrixFiber
+public import InvariantPlane
+
+@[expose] public section
 
 /-! Three of the nine matrix tests vanish on the response plane.
 They are independent of all solutions of the compatibility equation

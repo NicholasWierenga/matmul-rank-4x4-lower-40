@@ -4,7 +4,7 @@
 
 The pole lemma gives the identity $b(T_hv)=\alpha(h)l(v)$ **on** a hyperplane $U$. It does not yet say that it holds outside $U$. Nor does it say that $b,\alpha,l$ stay fixed as the hyperplane varies. Both issues matter when we differentiate the equation of a kernel.
 
-We work in the setting of the [pole lemma](../Pole40.lean#L13). Keep $E_x=\{T_hx:h\in H\}$, with $\dim E_x\ge2$ for $x\ne0$, and put
+We work in the setting of the [pole lemma](../Pole40.lean#L17). Keep $E_x=\{T_hx:h\in H\}$, with $\dim E_x\ge2$ for $x\ne0$, and put
 
 $$
  A=T_i,\qquad E=E_y=A(U),\qquad
@@ -31,7 +31,7 @@ $$
  M\longrightarrow H^*,\qquad x\longmapsto\big(h\mapsto\lambda(T_hx)\big)
 $$
 
-is therefore injective. It is a map between three-spaces, so it is invertible. Its determinant would be a homogeneous cubic in two coordinates of $\lambda$ that does not vanish at any nonzero point. This is impossible over an algebraically closed field. See [no_fixed_plane](../NoFixedPlane40.lean#L13).
+is therefore injective. It is a map between three-spaces, so it is invertible. Its determinant would be a homogeneous cubic in two coordinates of $\lambda$ that does not vanish at any nonzero point. This is impossible over an algebraically closed field. See [no_fixed_plane](../NoFixedPlane40.lean#L17).
 
 **Second exclusion.** There is no plane $P_0\subset H$ and fixed plane $W\subset V$ with $T_h(V)\subseteq W$ for all $h\in P_0$.
 
@@ -51,7 +51,7 @@ $$
 
 Choose $u$ with $q(u)=1$. Some $0\ne h\in P_0$ has $\lambda(T_hu)=0$, forcing $\lambda$ to vanish on $T_h(U)=W$. This is a contradiction. Consequently every $F(u)$ annihilates $W$.
 
-Take $j$ complementary to $P_0$. The map $U\to V/W$ induced by $T_j$ has a nonzero kernel vector $v$. Then $T_hv\in W$ for every $h$. Symmetry gives $F(v)(T_hu)=0$ for every $F,h,u$. The restricted images span $V$, so $F(v)=0$ for all $F$. This violates the third fact. This argument is formalized in [NoSharedPlane40](../NoSharedPlane40.lean#L13).
+Take $j$ complementary to $P_0$. The map $U\to V/W$ induced by $T_j$ has a nonzero kernel vector $v$. Then $T_hv\in W$ for every $h$. Symmetry gives $F(v)(T_hu)=0$ for every $F,h,u$. The restricted images span $V$, so $F(v)=0$ for all $F$. This violates the third fact. This argument is formalized in [NoSharedPlane40](../NoSharedPlane40.lean#L17).
 
 ## From an identity on the section to an identity everywhere
 
@@ -75,7 +75,7 @@ $$
  b'(T_hv)=\mu_h g(v)\qquad(h\in P,\ v\in Q).
 $$
 
-This is [Pole.differentiate](../PoleLeft40.lean#L22). We have used no stability of $P$ or $Q$.
+This is [Pole.differentiate](../PoleLeft40.lean#L26). We have used no stability of $P$ or $Q$.
 
 Take $0\ne z\in\ker(A|_U)$ and first choose $g(z)=1$. Setting $h=i$ and $v=z$ proves $\mu_i=0$. Next choose a new derivation with $g(y)=1$. For any $h\in P$, $T_hy\in L=A(Q)$, so choose $v\in Q$ with $T_hy=Av$. Using the **same** derivation for these two representations gives
 
@@ -90,7 +90,7 @@ $$
  \qquad p|_U=l|_U.
 $$
 
-In particular $p\ne0$ and $Q=U\cap\ker p$. See [Pole.left_fixed](../PoleLeft40.lean#L118) and [Pole.total](../Stationary40.lean#L155).
+In particular $p\ne0$ and $Q=U\cap\ker p$. See [Pole.left_fixed](../PoleLeft40.lean#L122) and [Pole.total](../Stationary40.lean#L159).
 
 ## Why the line of $b$ is fixed
 
@@ -103,7 +103,7 @@ $$
  \end{aligned}
 $$
 
-Equivalently one can differentiate with moving vectors and cancel the terms from $h'$ and $v'$ by the global identity. The first computation is [row_diff](../Stationary40.lean#L67). The formal version [row_diff2](../Stationary40.lean#L74) specializes the second to $v\in\ker p$, which is all we will use.
+Equivalently one can differentiate with moving vectors and cancel the terms from $h'$ and $v'$ by the global identity. The first computation is [row_diff](../Stationary40.lean#L71). The formal version [row_diff2](../Stationary40.lean#L78) specializes the second to $v\in\ker p$, which is all we will use.
 
 Suppose $b,b'$ are independent. Then $W=\ker b\cap\ker b'$ is a plane. The three covectors $p,p',p''$ have a common nonzero kernel vector $x$ in dimension four. Both displayed equations and the original identity show that $E_x$ is killed by $b,b',b''$. Since $\dim E_x\ge2$, we have $E_x=W$ and therefore
 
@@ -122,7 +122,7 @@ It holds for **every** such $h,w$. Since the characteristic is zero, either $\al
 * In the first case $T_h(V)\subseteq W$ for all $h\in P$, by the first derivative and the original identity. This violates the second exclusion.
 * In the second case $T_h(\ker p)\subseteq W$ for all $h\in H$. This violates the first exclusion.
 
-We conclude that $b'$ is a scalar multiple of $b$ for every allowed derivation. This is [Physical.fixed_row](../Stationary40.lean#L119). Returning to the first derivative with $h\in P$ and $p(v)\ne0$ gives $\alpha'(h)=0$. Likewise $p'(v)=0$ on $\ker p$ by taking $\alpha(h)\ne0$. As both forms are nonzero, each derivative is proportional to the corresponding form.
+We conclude that $b'$ is a scalar multiple of $b$ for every allowed derivation. This is [Physical.fixed_row](../Stationary40.lean#L123). Returning to the first derivative with $h\in P$ and $p(v)\ne0$ gives $\alpha'(h)=0$. Likewise $p'(v)=0$ on $\ker p$ by taking $\alpha(h)\ne0$. As both forms are nonzero, each derivative is proportional to the corresponding form.
 
 ## What can now be differentiated
 
@@ -133,7 +133,7 @@ $$
  p'\in Kp .
 $$
 
-The first implication follows by differentiating $\alpha(h)=0$ and using $\alpha'(h)=0$. In particular the derivative of $i$ belongs to $P$. This is the [stationarity lemma](../Stationary40.lean#L175). The covector $f$ itself is still free to move. We will use this difference to force a contradiction at each possible rank of $A$.
+The first implication follows by differentiating $\alpha(h)=0$ and using $\alpha'(h)=0$. In particular the derivative of $i$ belongs to $P$. This is the [stationarity lemma](../Stationary40.lean#L179). The covector $f$ itself is still free to move. We will use this difference to force a contradiction at each possible rank of $A$.
 
 ---
 

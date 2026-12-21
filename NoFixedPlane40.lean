@@ -1,4 +1,8 @@
-import Pole40
+module
+
+public import Pole40
+
+@[expose] public section
 
 /-! Three parameter directions cannot evaluate onto one fixed plane over
 an entire hyperplane. A pencil of additional rows has a singular member. -/

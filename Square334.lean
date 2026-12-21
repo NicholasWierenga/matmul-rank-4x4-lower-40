@@ -1,4 +1,8 @@
-import Isolation334
+module
+
+public import Isolation334
+
+@[expose] public section
 
 /-! Any isolated edge in the remaining rectangle precludes a
 four-cycle through the original edge. Otherwise two rows have

@@ -1,6 +1,10 @@
-import TwoEverywhere40
-import ThreeCharts40
-import FixedRowSpace40
+module
+
+public import TwoEverywhere40
+public import ThreeCharts40
+public import FixedRowSpace40
+
+@[expose] public section
 
 /-! All four rows of the first matrix give symmetrizers. Injectivity rules out one-dimensional evaluation of their span. -/
 namespace Length39.Four.Chart

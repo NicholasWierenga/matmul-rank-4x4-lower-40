@@ -1,4 +1,8 @@
-import OpenLine
+module
+
+public import OpenLine
+
+@[expose] public section
 
 /-! Upper bounds on kernel dimensions persist away from finitely
 many exceptional parameters along each line. -/

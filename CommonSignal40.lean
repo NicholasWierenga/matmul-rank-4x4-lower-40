@@ -1,4 +1,8 @@
-import JointSignal40
+module
+
+public import JointSignal40
+
+@[expose] public section
 
 /-! When the two families have distinct kernel directions, the mixed row also vanishes on their span. -/
 namespace Length39.Four.Relations

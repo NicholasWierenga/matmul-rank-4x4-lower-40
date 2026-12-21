@@ -1,4 +1,8 @@
-import FullEval40
+module
+
+public import FullEval40
+
+@[expose] public section
 
 /-! Generic restriction of a three-space is injective in this setting. A three-space that always restricts inside the physical space saturates it on a smaller open set. -/
 namespace Length39.Four

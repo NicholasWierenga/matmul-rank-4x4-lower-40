@@ -1,5 +1,10 @@
-import NoFixedRowWide40
-import ReverseColumns40
+module
+
+public import NoFixedRowWide40
+public import ReverseColumns40
+
+@[expose] public section
+
 namespace Length39.WideFour.Panel
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39
 open High39.Last High39.Growth High39.Planes High39.Tests Length39.Projected Length39.Joint SixRow

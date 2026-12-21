@@ -1,4 +1,8 @@
-import Cases334
+module
+
+public import Cases334
+
+@[expose] public section
 
 /-! A two-dimensional space of joint symmetrizers can realize at
 most two different normalized first factors of simple members when

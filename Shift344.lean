@@ -1,4 +1,8 @@
-import Shorten344
+module
+
+public import Shorten344
+
+@[expose] public section
 
 /-! A partial shift with a codimension-one domain produces a cyclic
 sequence, provided it has no eigenvector in its domain. -/

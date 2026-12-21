@@ -1,4 +1,8 @@
-import OneJump
+module
+
+public import OneJump
+
+@[expose] public section
 
 /-! The row answer obstruction for a jump of one. -/
 namespace Length39

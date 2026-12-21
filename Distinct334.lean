@@ -1,4 +1,8 @@
-import Growth334
+module
+
+public import Growth334
+
+@[expose] public section
 
 /-! A product of multiplier dimension two that grows cannot be
 supported on only two projective multiplier directions. -/

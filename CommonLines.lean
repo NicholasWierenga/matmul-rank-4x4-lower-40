@@ -1,5 +1,9 @@
-import AlongPoint
-import OpenLine
+module
+
+public import AlongPoint
+public import OpenLine
+
+@[expose] public section
 
 /-! A center moving parallel to one label leaves its projected
 line fixed. This controls every other active label simultaneously. -/

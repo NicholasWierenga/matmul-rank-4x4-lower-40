@@ -1,4 +1,8 @@
-import RatioSlice
+module
+
+public import RatioSlice
+
+@[expose] public section
 
 /-! On a transverse slice, a zero at one point extends to a linear
 kernel of dimension at least two. -/

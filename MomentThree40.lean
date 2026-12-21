@@ -1,4 +1,8 @@
-import FormRelations40
+module
+
+public import FormRelations40
+
+@[expose] public section
 
 /-! The six alternating entries of a linear map on the four
 monomials assemble into three symmetric quadratic relations.

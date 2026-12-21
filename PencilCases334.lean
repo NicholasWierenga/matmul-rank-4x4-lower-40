@@ -1,5 +1,9 @@
-import Stationary334
-import Finite334
+module
+
+public import Stationary334
+public import Finite334
+
+@[expose] public section
 
 /-! Every length-26 algorithm has one fixed nonsingular pencil
 realizing the compatible space on a dense set of normalizations.

@@ -1,4 +1,8 @@
-import ThreeLabels
+module
+
+public import ThreeLabels
+
+@[expose] public section
 
 /-! One unit of product growth allows at most one component of
 multiplier rank two. A nonzero row at any center kills that block. -/

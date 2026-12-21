@@ -1,5 +1,9 @@
-import RegularOp40
-import RegularPoly40
+module
+
+public import RegularOp40
+public import RegularPoly40
+
+@[expose] public section
 
 /-! Ambient first-conductor coordinates in a varying hyperplane. -/
 namespace Length39.Three

@@ -1,6 +1,10 @@
-import EqualityDefect
-import MultiplicationDefect
-import ProjectedCost
+module
+
+public import EqualityDefect
+public import MultiplicationDefect
+public import ProjectedCost
+
+@[expose] public section
 
 /-! The induced defect rank constraints on actual initial and
 second spaces. -/

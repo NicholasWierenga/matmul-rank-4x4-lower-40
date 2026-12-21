@@ -1,9 +1,13 @@
-import JumpFour39
-import SharpLines40
-import QuietTwo40
-import Multiplicity39
-import NoFive40
-import DualFirst40
+module
+
+public import JumpFour39
+public import SharpLines40
+public import QuietTwo40
+public import Multiplicity39
+public import NoFive40
+public import DualFirst40
+
+@[expose] public section
 
 /-! Rank growth along flags of centers, via the fibers of the defect
 operator in the case of three projected and zero full dimensions. -/

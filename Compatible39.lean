@@ -1,4 +1,8 @@
-import TwoRows39
+module
+
+public import TwoRows39
+
+@[expose] public section
 
 /-! Agreement of two affine corrections follows from one
 additional center in their pencil. -/

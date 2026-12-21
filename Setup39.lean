@@ -1,4 +1,8 @@
-import KernelPlanes39
+module
+
+public import KernelPlanes39
+
+@[expose] public section
 
 /-! Choose the normalizing column in any further nonempty
 open set while retaining the label and chart properties. -/

@@ -1,4 +1,8 @@
-import EightForcesSeven
+module
+
+public import EightForcesSeven
+
+@[expose] public section
 
 /-! Choose a basis of the four-dimensional multiplier code
 dual to four independent evaluation labels. -/

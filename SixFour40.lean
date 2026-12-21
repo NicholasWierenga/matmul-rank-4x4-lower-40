@@ -1,6 +1,10 @@
-import DataOnOpen40
-import ImageFour39
-import QuietBudget
+module
+
+public import DataOnOpen40
+public import ImageFour39
+public import QuietBudget
+
+@[expose] public section
 
 /-! A short full dual space forces exactly four physical values when
 the full conductor has dimension six. -/

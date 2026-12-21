@@ -1,4 +1,8 @@
-import SpanningWords
+module
+
+public import SpanningWords
+
+@[expose] public section
 
 /-! A row orthogonal to the distinguished column cannot also kill
 all lifts at the normalizing row. -/

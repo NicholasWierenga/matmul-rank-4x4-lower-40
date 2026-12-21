@@ -1,5 +1,9 @@
-import UnionRank344
-import Axes344
+module
+
+public import UnionRank344
+public import Axes344
+
+@[expose] public section
 
 /-! A single residual condition forces a relation among the four
 labels outside the common pair. Their first span has dimension at most

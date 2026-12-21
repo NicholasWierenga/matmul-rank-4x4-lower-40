@@ -1,4 +1,8 @@
-import Pure39
+module
+
+public import Pure39
+
+@[expose] public section
 
 /-! For a product with no zero divisors, the family of second
 factors of a fixed word is projectively finite. -/

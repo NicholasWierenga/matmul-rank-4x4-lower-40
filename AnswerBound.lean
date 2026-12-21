@@ -1,4 +1,8 @@
-import OutputControl
+module
+
+public import OutputControl
+
+@[expose] public section
 
 /-! The answer at a row on a good center misses a dimension of
 the four-dimensional multiplication output. -/

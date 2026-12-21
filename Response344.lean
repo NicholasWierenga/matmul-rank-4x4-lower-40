@@ -1,4 +1,8 @@
-import Growth344
+module
+
+public import Growth344
+
+@[expose] public section
 
 /-! Column readings of the second conductor. -/
 namespace Rect33

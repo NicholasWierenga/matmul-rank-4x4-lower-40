@@ -1,4 +1,8 @@
-import FiberEval
+module
+
+public import FiberEval
+
+@[expose] public section
 
 /-! The equality case would induce two endomorphisms with commutator
 of rank at most one. A common eigenvector contradicts the plane count. -/

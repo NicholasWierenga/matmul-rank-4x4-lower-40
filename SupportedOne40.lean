@@ -1,4 +1,8 @@
-import TwoEvaluated40
+module
+
+public import TwoEvaluated40
+
+@[expose] public section
 
 /-! At most one independent test is supported on labels with at most two evaluated dimensions. -/
 namespace Length39.Four

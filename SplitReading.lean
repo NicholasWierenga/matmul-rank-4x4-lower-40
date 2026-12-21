@@ -1,5 +1,9 @@
-import RawBlock
-import PlaneComponents
+module
+
+public import RawBlock
+public import PlaneComponents
+
+@[expose] public section
 
 /-! Split the projected sight plane along the full column, leaving
 one moving row functional. -/

@@ -1,5 +1,9 @@
-import Blend40
-import LiftDet40
+module
+
+public import Blend40
+public import LiftDet40
+
+@[expose] public section
 
 /-! For a live two-column incidence choose linear coordinates on
 the eight-space and a right inverse for evaluation at θ. The

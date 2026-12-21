@@ -1,4 +1,8 @@
-import CubicTriple40
+module
+
+public import CubicTriple40
+
+@[expose] public section
 
 /-! A common root gives a direction whose contracted
 alternating relations have dimension at most two. -/

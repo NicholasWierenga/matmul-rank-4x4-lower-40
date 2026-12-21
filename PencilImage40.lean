@@ -1,4 +1,8 @@
-import LiveSelection40
+module
+
+public import LiveSelection40
+
+@[expose] public section
 
 /-! An injective pencil has no nonzero vector in almost every image. Rank semicontinuity supplies the missing parameters. -/
 namespace Length39.Four

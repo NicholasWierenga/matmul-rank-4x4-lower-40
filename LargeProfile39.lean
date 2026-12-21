@@ -1,4 +1,8 @@
-import PairCost39
+module
+
+public import PairCost39
+
+@[expose] public section
 
 /-! At any jump, five or more physical maps force evaluation
 rank at least three everywhere, by the joint test. -/

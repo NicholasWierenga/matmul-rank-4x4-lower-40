@@ -1,4 +1,8 @@
-import AffineCharts40
+module
+
+public import AffineCharts40
+
+@[expose] public section
 
 /-! Transfer identities along an algebra character, by testing
 vectors against their dual spaces. -/

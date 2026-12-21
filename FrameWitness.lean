@@ -1,4 +1,8 @@
-import FourPlanes
+module
+
+public import FourPlanes
+
+@[expose] public section
 
 /-! Reindex a four-dimensional frame to put a nonzero minor in
 positions one and two. -/

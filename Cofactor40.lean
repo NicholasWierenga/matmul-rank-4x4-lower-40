@@ -1,4 +1,8 @@
-import DropTwo39
+module
+
+public import DropTwo39
+
+@[expose] public section
 
 /-! On a projective line of 3-by-4 systems, some kernel contains a
 singular physical map. The cofactor column is a polynomial generator

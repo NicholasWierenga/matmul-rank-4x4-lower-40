@@ -1,4 +1,8 @@
-import CleanCenter
+module
+
+public import CleanCenter
+
+@[expose] public section
 
 /-! The second matrix for a word in any projected conductor,
 expressed without rescaling. -/

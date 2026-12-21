@@ -1,4 +1,8 @@
-import PairCost
+module
+
+public import PairCost
+
+@[expose] public section
 
 /-! The three equations based at the first direction leave at
 least nine independent layouts. Their other three commutators

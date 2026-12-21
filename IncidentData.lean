@@ -1,4 +1,8 @@
-import ChooseSlice
+module
+
+public import ChooseSlice
+
+@[expose] public section
 
 /-! Transport a bilinear lift of the common defects back to the
 original coefficient coordinates. -/

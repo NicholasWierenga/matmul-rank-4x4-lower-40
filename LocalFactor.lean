@@ -1,5 +1,9 @@
-import LocalLift
-import SplitReading
+module
+
+public import LocalLift
+public import SplitReading
+
+@[expose] public section
 
 /-! The three remaining incident lifts give an injective row
 factor at every selected center. -/

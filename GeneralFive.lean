@@ -1,4 +1,8 @@
-import AfterEqual
+module
+
+public import AfterEqual
+
+@[expose] public section
 
 /-! The full response span has dimension at most five. The
 diagonal test space can overlap the full readings in at most one

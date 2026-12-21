@@ -1,4 +1,8 @@
-import LargeRowSpan40
+module
+
+public import LargeRowSpan40
+
+@[expose] public section
 
 /-! The eight-space obtained after a lost point is impossible.
 There are at least seven tables killed by a wide label.

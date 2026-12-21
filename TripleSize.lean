@@ -1,5 +1,9 @@
-import Defect
-import CoverThree
+module
+
+public import Defect
+public import CoverThree
+
+@[expose] public section
 
 /-! The fibre spaces on three independent centers form a direct
 sum modulo the common kernel. -/

@@ -1,4 +1,8 @@
-import OpenRank
+module
+
+public import OpenRank
+
+@[expose] public section
 
 /-! An open set on a three-space supplies three independent
 directions even after deleting one more hyperplane. -/

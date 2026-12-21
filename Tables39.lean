@@ -1,4 +1,8 @@
-import Adjusted39
+module
+
+public import Adjusted39
+
+@[expose] public section
 
 /-! The space of all tables with three free columns has at most
 twelve dimensions. It contains the pure tables built from a

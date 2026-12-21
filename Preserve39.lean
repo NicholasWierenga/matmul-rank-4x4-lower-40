@@ -1,5 +1,9 @@
-import KernelLoss39
-import FourFamily
+module
+
+public import KernelLoss39
+public import FourFamily
+
+@[expose] public section
 
 /-! Generic restrictions preserve a space of at most four
 maps containing the full maps. -/

@@ -1,6 +1,10 @@
-import Multiplicity
-import PairGeometry
-import PairBounds
+module
+
+public import Multiplicity
+public import PairGeometry
+public import PairBounds
+
+@[expose] public section
 
 /-! A lower bound of fourteen for the product with every plane of
 projected multipliers. At equality all three omitted labels are needed. -/

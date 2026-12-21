@@ -1,4 +1,8 @@
-import Shift344
+module
+
+public import Shift344
+
+@[expose] public section
 
 /-! A six-space times a pencil with minimal growth admits a
 single six-term progression basis. Every surviving position reads

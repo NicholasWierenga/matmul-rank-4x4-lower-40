@@ -1,6 +1,10 @@
-import ChartSignal40
-import ThreeFull40
-import FixedLineWide40
+module
+
+public import ChartSignal40
+public import ThreeFull40
+public import FixedLineWide40
+
+@[expose] public section
 
 /-! A common annihilating row would force all generic first-conductor lifts to use just that row. -/
 namespace Length39.Four.Relations

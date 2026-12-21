@@ -1,4 +1,8 @@
-import Square334
+module
+
+public import Square334
+
+@[expose] public section
 
 /-! The two-sided selection rules exclude every active edge. -/
 namespace Rank334.Graph

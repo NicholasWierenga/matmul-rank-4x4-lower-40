@@ -1,4 +1,8 @@
-import Window
+module
+
+public import Window
+
+@[expose] public section
 
 /-! The elementary upper bound relating projected contractions
 to the product of the projected multiplier and second spaces. -/

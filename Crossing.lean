@@ -1,4 +1,8 @@
-import Incidence
+module
+
+public import Incidence
+
+@[expose] public section
 
 /-! In a three-dimensional row space any two rank-one maps share
 a nonzero kernel vector. There are no triple incidences. -/

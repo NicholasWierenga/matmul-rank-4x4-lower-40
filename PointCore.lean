@@ -1,4 +1,8 @@
-import FourRequired
+module
+
+public import FourRequired
+
+@[expose] public section
 
 /-! Tests supported on a zero set of a projected coefficient word
 have their columns on a single line. -/

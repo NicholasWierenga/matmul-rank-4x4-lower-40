@@ -1,4 +1,8 @@
-import ThreeMaps
+module
+
+public import ThreeMaps
+
+@[expose] public section
 
 /-! The common defect admits a linear section on the full
 four-dimensional space of centers. -/

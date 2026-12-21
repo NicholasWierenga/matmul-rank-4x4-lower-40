@@ -1,6 +1,10 @@
-import OrbitConic344
-import ChartRelations344
-import InvariantTrace344
+module
+
+public import OrbitConic344
+public import ChartRelations344
+public import InvariantTrace344
+
+@[expose] public section
 
 /-! A predecessor of dimension three would put every first label
 on the same conic. -/

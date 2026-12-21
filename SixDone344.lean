@@ -1,5 +1,9 @@
-import SixFixed344
-import SixForce344
+module
+
+public import SixFixed344
+public import SixForce344
+
+@[expose] public section
 
 /-! Exclusion of second-conductor dimension six at length 32
 on a nonempty polynomial open set. -/

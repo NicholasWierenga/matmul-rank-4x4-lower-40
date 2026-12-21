@@ -1,4 +1,8 @@
-import FourFull
+module
+
+public import FourFull
+
+@[expose] public section
 
 /-! A four-dimensional linear family of rank at least two cannot
 commute with a distinguished pair as above. The values modulo

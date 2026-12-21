@@ -1,4 +1,8 @@
-import NoGlobal344
+module
+
+public import NoGlobal344
+
+@[expose] public section
 
 /-! At an eigenvalue, every conic label carrying this parameter
 has its full rows in the eigenline. -/

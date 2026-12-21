@@ -1,5 +1,9 @@
-import GenericLine
-import CodeIntersection
+module
+
+public import GenericLine
+public import CodeIntersection
+
+@[expose] public section
 
 /-! The second-conductor equality cannot give a family of conics
 on a nonempty polynomial open set. This argument uses one-variable

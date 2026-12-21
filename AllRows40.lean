@@ -1,4 +1,8 @@
-import NoMovingRow40
+module
+
+public import NoMovingRow40
+
+@[expose] public section
 
 /-! Any two centers with distinct defects have injective evaluation at every nonzero common row. -/
 namespace Length39.Four

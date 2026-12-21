@@ -1,4 +1,8 @@
-import Exception39
+module
+
+public import Exception39
+
+@[expose] public section
 
 /-! A quiet nonzero component on a multiplier class forces all
 its first coefficients to share a column line. -/

@@ -1,4 +1,8 @@
-import TwoLeft
+module
+
+public import TwoLeft
+
+@[expose] public section
 
 /-! A blocked parameter plane has a row vanishing at at most
 three labels. At that row the dual evaluation recovers all four

@@ -1,4 +1,8 @@
-import FiveBlocked40
+module
+
+public import FiveBlocked40
+
+@[expose] public section
 
 /-! The blocked-plane obstruction of FiveBlocked40 at kernel
 dimension two in a three-dimensional code. The proof specializes

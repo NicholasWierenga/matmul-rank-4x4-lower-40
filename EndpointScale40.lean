@@ -1,4 +1,8 @@
-import FullFive39
+module
+
+public import FullFive39
+
+@[expose] public section
 
 /-! Transport physical data through the two coefficient normalizations. -/
 namespace Length39.Three

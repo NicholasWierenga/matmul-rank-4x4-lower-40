@@ -1,5 +1,9 @@
-import AxisPole40
-import AxisCoordinates40
+module
+
+public import AxisPole40
+public import AxisCoordinates40
+
+@[expose] public section
 
 /-! A generic hyperplane with the prescribed signal either has a pole
     or yields the three diagonal pairs. -/

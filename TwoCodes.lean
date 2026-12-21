@@ -1,4 +1,8 @@
-import ConicMotion
+module
+
+public import ConicMotion
+
+@[expose] public section
 
 /-! Compare two distinct weighted evaluations containing the same
 eight-dimensional subspace with pairwise independent evaluations. -/

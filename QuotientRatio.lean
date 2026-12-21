@@ -1,6 +1,10 @@
-import GlobalRatio
-import MMRank.GenericHyperplane
-import Mathlib.LinearAlgebra.Eigenspace.Minpoly
+module
+
+public import GlobalRatio
+public import MMRank.GenericHyperplane
+public import Mathlib.LinearAlgebra.Eigenspace.Minpoly
+
+@[expose] public section
 
 /-! Specializing the ratio lemma to classes of maps modulo a fixed space.
 Injectivity at one row gives a rich family of transverse slices. -/

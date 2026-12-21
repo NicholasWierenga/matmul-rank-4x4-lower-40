@@ -1,5 +1,9 @@
-import PlaneCode344
-import NoFive344
+module
+
+public import PlaneCode344
+public import NoFive344
+
+@[expose] public section
 
 /-! A second column removes at most four conductor dimensions when
 the response span has dimension four. This statement survives rescaling. -/

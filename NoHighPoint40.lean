@@ -1,4 +1,8 @@
-import KernelEscape40
+module
+
+public import KernelEscape40
+
+@[expose] public section
 
 /-! A finite set of exceptional rows on one kernel plane cannot meet every simple symmetrizer. -/
 namespace Length39.Four.Chart

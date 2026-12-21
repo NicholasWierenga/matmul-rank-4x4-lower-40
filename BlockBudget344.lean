@@ -1,5 +1,9 @@
-import LowWindow344
-import YangBounds.Statements
+module
+
+public import LowWindow344
+public import YangBounds.Statements
+
+@[expose] public section
 
 /-! Yang's bound in dimension three and a row-plane estimate
 for the second factors. -/

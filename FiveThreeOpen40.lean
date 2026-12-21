@@ -1,5 +1,9 @@
-import TwistFive40
-import FiveBlocked40
+module
+
+public import TwistFive40
+public import FiveBlocked40
+
+@[expose] public section
 
 /-! On a generic chart with a jump in dimension five, a small full
 dual span allows at most three projected column maps. -/

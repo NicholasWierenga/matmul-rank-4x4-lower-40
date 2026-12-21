@@ -1,4 +1,8 @@
-import RestrictedCross
+module
+
+public import RestrictedCross
+
+@[expose] public section
 
 /-! A supply of distinct rank-two kernels and an obstruction to
 their all lying in one three-space. -/

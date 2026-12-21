@@ -1,4 +1,8 @@
-import SixSpec344
+module
+
+public import SixSpec344
+
+@[expose] public section
 
 /-! The two blind readings at different roots determine any residual
 in the annihilator modulo the predecessor and its first shift. -/

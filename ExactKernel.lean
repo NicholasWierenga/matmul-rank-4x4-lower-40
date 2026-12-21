@@ -1,4 +1,8 @@
-import ThreeEdges
+module
+
+public import ThreeEdges
+
+@[expose] public section
 
 /-! Layouts with all six compatibility equations have a common
 factor in the full conductor. -/

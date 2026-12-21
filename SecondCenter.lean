@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! Any two independent rows of a good hyperplane are on a
 second good hyperplane. Bound the plane conductor from below

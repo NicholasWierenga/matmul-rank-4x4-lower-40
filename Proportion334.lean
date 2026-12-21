@@ -1,4 +1,8 @@
-import Skew334
+module
+
+public import Skew334
+
+@[expose] public section
 
 /-! Pointwise dependence implies a single proportion if the first
 map has rank at least two. -/

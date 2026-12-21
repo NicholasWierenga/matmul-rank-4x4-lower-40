@@ -1,5 +1,9 @@
-import LowEval40
-import PlanePair40
+module
+
+public import LowEval40
+public import PlanePair40
+
+@[expose] public section
 
 /-! A minimal subspace on which all evaluations are singular
 can be tested against finitely many proper subspaces at once. -/

@@ -1,4 +1,8 @@
-import GlobalCommon
+module
+
+public import GlobalCommon
+
+@[expose] public section
 
 /-! Two different regular charts with a blocked line must carry
 the same blocked line. Hence an open family of regular charts

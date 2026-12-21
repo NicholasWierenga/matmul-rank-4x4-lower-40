@@ -1,4 +1,8 @@
-import ConstantSix39
+module
+
+public import ConstantSix39
+
+@[expose] public section
 
 /-! Simultaneous evaluation on two independent middle rows
 at a parameter on the chart has rank at least six. -/

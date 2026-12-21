@@ -1,5 +1,9 @@
-import PassDet40
-import LivePair40
+module
+
+public import PassDet40
+public import LivePair40
+
+@[expose] public section
 
 /-! Specialization of the two determinant factors. -/
 namespace Length39.DoubleColumn

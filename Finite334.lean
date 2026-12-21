@@ -1,4 +1,8 @@
-import Planes334
+module
+
+public import Planes334
+
+@[expose] public section
 
 /-! Every nonzero vector belongs to at most three image hyperplanes
 in a regular four-by-three pencil. -/

@@ -1,5 +1,9 @@
-import ZeroDimension40
-import NoPlane40
+module
+
+public import ZeroDimension40
+public import NoPlane40
+
+@[expose] public section
 
 /-! Exclusion of a zero second conductor on an open set of
 normalizing columns, assuming the uniform bound in the rotated slot. -/

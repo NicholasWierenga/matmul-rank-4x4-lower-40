@@ -1,4 +1,8 @@
-import ZeroClasses40
+module
+
+public import ZeroClasses40
+
+@[expose] public section
 
 /-! At a rank-two evaluation, equality in the dual estimate puts all zero labels in the physical and diagonal space. This rules out every supported direction. -/
 namespace Length39.Four

@@ -1,5 +1,9 @@
-import IncidentQuiet40
-import ConcurrentDrop40
+module
+
+public import IncidentQuiet40
+public import ConcurrentDrop40
+
+@[expose] public section
 
 /-! A six-dimensional family of tables on three physical maps contains a simple table whose map is singular. -/
 namespace Length39.Four

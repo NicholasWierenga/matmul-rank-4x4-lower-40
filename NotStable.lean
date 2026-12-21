@@ -1,4 +1,8 @@
-import NoRedundancy
+module
+
+public import NoRedundancy
+
+@[expose] public section
 
 /-! The product of the full multiplier space with the second
 code cannot be invariant. Otherwise point words on wide first

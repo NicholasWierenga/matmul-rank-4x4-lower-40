@@ -1,4 +1,8 @@
-import SixRow39
+module
+
+public import SixRow39
+
+@[expose] public section
 
 /-! One high row in each chart suffices to bound the full
 operator dimension by four. -/

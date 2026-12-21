@@ -1,4 +1,8 @@
-import Reduction39
+module
+
+public import Reduction39
+
+@[expose] public section
 
 /-! The full second coefficient code cannot have a nonzero word
 supported on a zero set of m. Consequently a column line of output

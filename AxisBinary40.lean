@@ -1,4 +1,8 @@
-import AxisSkew40
+module
+
+public import AxisSkew40
+
+@[expose] public section
 
 /-! If every simple symmetrizer has nonzero value at its axis, the
     symmetric bilinear map is diagonal in a basis of its three-space. -/

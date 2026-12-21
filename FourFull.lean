@@ -1,5 +1,9 @@
-import Located
-import MaxWindow
+module
+
+public import Located
+public import MaxWindow
+
+@[expose] public section
 
 /-! For a hypothetical formula with 38 products the full second
 conductor must have dimension at least four whenever the generic

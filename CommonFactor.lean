@@ -1,5 +1,9 @@
-import LocalFactor
-import NoBlock
+module
+
+public import LocalFactor
+public import NoBlock
+
+@[expose] public section
 
 /-! Each projected pencil induces the same isomorphism from the
 three lifted defect coordinates to the row hyperplane, up to scale. -/

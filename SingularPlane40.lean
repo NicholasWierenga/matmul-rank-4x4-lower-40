@@ -1,4 +1,8 @@
-import Cofactor40
+module
+
+public import Cofactor40
+
+@[expose] public section
 
 /-! The singular pure table meets every plane of second factors. -/
 namespace Length39.Section

@@ -1,5 +1,9 @@
-import Budget344
-import MMRank.TensorRank
+module
+
+public import Budget344
+public import MMRank.TensorRank
+
+@[expose] public section
 
 /-! For a simple test C on a label set G, the span of U on
 the active support and the span of V on all of G have dimensions

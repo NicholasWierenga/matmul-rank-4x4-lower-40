@@ -1,4 +1,8 @@
-import SliceData
+module
+
+public import SliceData
+
+@[expose] public section
 
 /-! A projected family vanishing in two independent directions produces
 twelve words perpendicular to the corresponding plane products. -/

@@ -1,4 +1,8 @@
-import HighBounds344
+module
+
+public import HighBounds344
+
+@[expose] public section
 
 /-! The first and second word spaces for two independent columns. -/
 namespace Rect33.Two

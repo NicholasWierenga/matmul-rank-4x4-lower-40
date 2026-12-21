@@ -1,6 +1,10 @@
-import CodeBudget40
-import CodeSupport40
-import ExcludeZero40
+module
+
+public import CodeBudget40
+public import CodeSupport40
+public import ExcludeZero40
+
+@[expose] public section
 
 /-! At most twenty product dimensions force a strict gap. The proof
 uses a constant evaluation rank argument and the shortened conic bound. -/

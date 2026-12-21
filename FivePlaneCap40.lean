@@ -1,6 +1,10 @@
-import FiveSymmetric40
-import NoPlaneFive
-import PencilSix40
+module
+
+public import FiveSymmetric40
+public import NoPlaneFive
+public import PencilSix40
+
+@[expose] public section
 
 /-! The plane killed by the projected pencil uses at most sixteen
 product dimensions. Equality requires no omitted coordinate. -/

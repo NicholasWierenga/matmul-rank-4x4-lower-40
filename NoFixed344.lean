@@ -1,4 +1,8 @@
-import Unit344
+module
+
+public import Unit344
+
+@[expose] public section
 
 /-! The dual span rules out every common blocked line as soon as
 all nonzero evaluations have kernels of dimension at most one. -/

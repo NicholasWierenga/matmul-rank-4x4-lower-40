@@ -1,4 +1,8 @@
-import SixAxes344
+module
+
+public import SixAxes344
+
+@[expose] public section
 
 /-! Each parameter cutting one label out of the first pencil
 corresponds to shifting the cyclic vector by that scalar. -/

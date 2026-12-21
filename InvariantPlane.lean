@@ -1,4 +1,8 @@
-import ColumnPlane
+module
+
+public import ColumnPlane
+
+@[expose] public section
 
 /-! The response plane is invariant under all induced maps.
 A codimension-one family of full rows has image exactly that

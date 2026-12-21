@@ -1,4 +1,8 @@
-import Ordinary39
+module
+
+public import Ordinary39
+
+@[expose] public section
 
 /-! The two large ordinary quiet classes cannot coexist. The
 union would have at least eight points on a single column plane. -/

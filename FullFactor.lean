@@ -1,4 +1,8 @@
-import SingleDirection
+module
+
+public import SingleDirection
+
+@[expose] public section
 
 /-! A common invertible factor for all matrices of the full
 second conductor. -/

@@ -1,4 +1,8 @@
-import ProductLower40
+module
+
+public import ProductLower40
+
+@[expose] public section
 
 /-! Adjoining the fourth multiplier spends one product dimension for
 each projected conductor direction lost on the full space. -/

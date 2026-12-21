@@ -1,4 +1,8 @@
-import Pole40
+module
+
+public import Pole40
+
+@[expose] public section
 
 /-! Differentiating the moving left relation on the common plane. -/
 namespace Length39.Four.Relations.Pole

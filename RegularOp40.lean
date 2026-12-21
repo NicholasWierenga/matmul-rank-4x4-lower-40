@@ -1,5 +1,9 @@
-import RegularCase40
-import ColumnsThree40
+module
+
+public import RegularCase40
+public import ColumnsThree40
+
+@[expose] public section
 
 /-! Evaluation coordinates for a regular projected four-space. -/
 namespace Length39.Three

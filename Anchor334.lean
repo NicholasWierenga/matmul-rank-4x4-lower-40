@@ -1,5 +1,9 @@
-import AxisMix334
-import Proportion334
+module
+
+public import AxisMix334
+public import Proportion334
+
+@[expose] public section
 
 /-! Choose a reference pair with both ranks two. Each full-rank
 pencil value has the same kernel and range. At most one projective

@@ -1,4 +1,8 @@
-import SixShift344
+module
+
+public import SixShift344
+
+@[expose] public section
 
 /-! For a nonroot active label, the pencil of symmetric families
 vanishing at that label has exactly one projective choice. -/

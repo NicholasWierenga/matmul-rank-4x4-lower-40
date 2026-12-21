@@ -1,4 +1,8 @@
-import CrossDirection344
+module
+
+public import CrossDirection344
+
+@[expose] public section
 
 /-! Counting active labels by direction. A nonpure direction gives
 at most one label and a pure one gives at most two. -/

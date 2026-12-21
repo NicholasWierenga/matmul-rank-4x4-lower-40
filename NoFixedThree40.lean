@@ -1,4 +1,8 @@
-import PlaneContradiction40
+module
+
+public import PlaneContradiction40
+
+@[expose] public section
 
 /-! At projected dimension four and full dimension three, three fixed physical maps are impossible. -/
 namespace Length39.Four

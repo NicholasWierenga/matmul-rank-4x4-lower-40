@@ -1,4 +1,8 @@
-import Coeffs334
+module
+
+public import Coeffs334
+
+@[expose] public section
 
 /-! A rank-one input supported away from one first atom direction
 and a rank-one second input in its dual row can interact only through

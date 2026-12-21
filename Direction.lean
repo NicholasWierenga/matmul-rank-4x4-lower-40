@@ -1,4 +1,8 @@
-import Witness
+module
+
+public import Witness
+
+@[expose] public section
 
 /-! Choose the normalizing column so that distinct normalized first
 coefficients have distinct evaluations. A pair of pointwise dependent

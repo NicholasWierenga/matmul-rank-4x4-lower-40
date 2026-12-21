@@ -1,4 +1,8 @@
-import LocalLift
+module
+
+public import LocalLift
+
+@[expose] public section
 
 /-! The full direction plus all incident lifts span at least ten
 independent words. -/

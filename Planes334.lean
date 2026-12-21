@@ -1,4 +1,8 @@
-import Fixed334
+module
+
+public import Fixed334
+
+@[expose] public section
 
 /-! In an injection pencil, any four distinct image hyperplanes have
 zero intersection. This replaces a polynomial normal form. -/

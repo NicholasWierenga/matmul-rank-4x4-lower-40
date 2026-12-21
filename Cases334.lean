@@ -1,4 +1,8 @@
-import Full334
+module
+
+public import Full334
+
+@[expose] public section
 
 /-! A nonzero compatible map cannot have all its evaluations through
 the individual multiplier functionals. Thus e = 6 rules out z = 4. -/

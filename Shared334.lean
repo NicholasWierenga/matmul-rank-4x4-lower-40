@@ -1,4 +1,8 @@
-import AxisMix334
+module
+
+public import AxisMix334
+
+@[expose] public section
 
 /-! If a rank-two coefficient drops rank at a fixed pencil member F,
 its axis belongs to a fixed plane. One nonzero alternating test then

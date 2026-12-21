@@ -1,4 +1,8 @@
-import Rank36
+module
+
+public import Rank36
+
+@[expose] public section
 
 /-! Normalize after choosing a column outside every proper image of Vᵢ. -/
 namespace Projection44

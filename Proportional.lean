@@ -1,5 +1,9 @@
-import InactiveCount
-import MatrixFiber
+module
+
+public import InactiveCount
+public import MatrixFiber
+
+@[expose] public section
 
 /-! Testing by rank-one maps turns a common scalar equation on
 matrix tests into proportionality of the contracted coefficient maps. -/

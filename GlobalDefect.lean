@@ -1,4 +1,8 @@
-import BroadSlice
+module
+
+public import BroadSlice
+
+@[expose] public section
 
 /-! Defects in fixed coordinates. The fibre at any center is its
 projected conductor, independent of the choice of incident unit. -/

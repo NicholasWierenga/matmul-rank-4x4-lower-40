@@ -1,4 +1,8 @@
-import PencilData344
+module
+
+public import PencilData344
+
+@[expose] public section
 
 /-! A full simple slice in the encoded conductor would force a
 reciprocity identity on every test matrix. -/

@@ -1,4 +1,8 @@
-import ChartInj
+module
+
+public import ChartInj
+
+@[expose] public section
 
 /-! Fix a plane containing an injective row. Its singular points
 are finite, and any chart through the plane carrying a blocked

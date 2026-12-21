@@ -1,4 +1,8 @@
-import QuadraticLines40
+module
+
+public import QuadraticLines40
+
+@[expose] public section
 
 /-! A nonzero quadratic minor stays nonzero for some nonzero
 displacement along any line. -/

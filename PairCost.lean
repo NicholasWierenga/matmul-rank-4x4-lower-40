@@ -1,4 +1,8 @@
-import FourLabels
+module
+
+public import FourLabels
+
+@[expose] public section
 
 /-! A pair of distinct basis directions vanishes at two labels.
 When the product has dimension fifteen, the corresponding pair

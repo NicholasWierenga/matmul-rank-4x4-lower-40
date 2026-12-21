@@ -1,4 +1,8 @@
-import AtMostSeven39
+module
+
+public import AtMostSeven39
+
+@[expose] public section
 
 /-! The flag argument depends on the image of the defect map.
 Realize it with a five-dimensional kernel in order to reuse the

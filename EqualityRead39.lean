@@ -1,4 +1,8 @@
-import Reduction39
+module
+
+public import Reduction39
+
+@[expose] public section
 
 /-! At most one common first-column direction can be supported
 on the zero set of a projected row. Equality in the dual evaluation

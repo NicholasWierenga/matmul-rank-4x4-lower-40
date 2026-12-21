@@ -1,5 +1,9 @@
-import Exchange344
-import SmallImage344
+module
+
+public import Exchange344
+public import SmallImage344
+
+@[expose] public section
 
 /-! A first plane and a conductor of dimension at least four
 force a minimal product of dimensions six, four, nine. -/

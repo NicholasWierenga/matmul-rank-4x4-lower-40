@@ -1,4 +1,8 @@
-import TwoCenter40
+module
+
+public import TwoCenter40
+
+@[expose] public section
 
 /-! On the common plane of a general pair of centers with distinct defects, all nonzero evaluations are injective. -/
 namespace Length39.Four

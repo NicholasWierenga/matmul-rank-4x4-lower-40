@@ -115,10 +115,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777",
+      "rev": "d61cecdb1893b34b582bf9ad34ba0e39385328a5",
       "name": "MMRank",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777",
+      "inputRev": "d61cecdb1893b34b582bf9ad34ba0e39385328a5",
       "inherited": false,
       "configFile": "lakefile.toml"
     },

@@ -1,4 +1,8 @@
-import SimplePoint40
+module
+
+public import SimplePoint40
+
+@[expose] public section
 
 /-! A pencil through an invertible full column can be chosen so that
 no member loses three dimensions. -/

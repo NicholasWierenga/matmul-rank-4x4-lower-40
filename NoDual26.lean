@@ -1,4 +1,8 @@
-import DiagonalGap40
+module
+
+public import DiagonalGap40
+
+@[expose] public section
 
 /-! Diagonality throughout the entire column space would make the
 extra defect a second-factor word, contrary to its definition. -/

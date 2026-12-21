@@ -1,4 +1,8 @@
-import DefectRatio40
+module
+
+public import DefectRatio40
+
+@[expose] public section
 
 /-! A nonzero linear readout on a free plane would turn its
 distinct projective directions into an injective map from the

@@ -1,4 +1,8 @@
-import TwoFixed40
+module
+
+public import TwoFixed40
+
+@[expose] public section
 
 /-! At two full dimensions the column space must have dimension two. Any nonzero correction of rank one would supply a fixed third map. -/
 namespace Length39.Four

@@ -1,5 +1,9 @@
-import SixAxes344
-import SixBlind344
+module
+
+public import SixAxes344
+public import SixBlind344
+
+@[expose] public section
 
 /-! A projected residual is determined by any two entries. Off
 the original conic, its four weights are all nonzero. -/

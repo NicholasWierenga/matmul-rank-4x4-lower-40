@@ -1,5 +1,9 @@
-import Propagate
-import TransposePencil
+module
+
+public import Propagate
+public import TransposePencil
+
+@[expose] public section
 
 /-! A column-pencil version of the propagation identity. -/
 namespace Square39

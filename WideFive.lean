@@ -1,4 +1,8 @@
-import JointFive
+module
+
+public import JointFive
+
+@[expose] public section
 
 /-! The fixed-row evaluation of the joint symmetrizers always
 has rank at least two. -/

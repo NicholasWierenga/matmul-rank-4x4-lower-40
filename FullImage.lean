@@ -1,4 +1,8 @@
-import SixPoints
+module
+
+public import SixPoints
+
+@[expose] public section
 
 /-! The dimension equalities force every test in the four-dimensional
 kernel of projection into the physical space. This gives full support.

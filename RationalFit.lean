@@ -1,4 +1,8 @@
-import PairSamples
+module
+
+public import PairSamples
+
+@[expose] public section
 
 /-! A rational function of degree at most three fits all but at most
 eight pairs of parameters. -/

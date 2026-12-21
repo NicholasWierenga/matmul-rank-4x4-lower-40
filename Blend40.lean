@@ -1,4 +1,8 @@
-import PairGuard40
+module
+
+public import PairGuard40
+
+@[expose] public section
 
 /-! Five copies of the two-column input. The first four copies
 are detected by the four output rows. The remaining copy is

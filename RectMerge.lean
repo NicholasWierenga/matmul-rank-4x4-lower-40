@@ -1,4 +1,8 @@
-import RectTop
+module
+
+public import RectTop
+
+@[expose] public section
 
 /-! A repeated pair of proportional inputs would save one term. A
 generic projection does not create new proportional middle labels. -/

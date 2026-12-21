@@ -1,4 +1,8 @@
-import FourWide26
+module
+
+public import FourWide26
+
+@[expose] public section
 
 /-! A commuting family containing the identity and acting faithfully
 in dimensions two or three has at most the dimension of its space. -/

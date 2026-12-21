@@ -1,4 +1,8 @@
-import ShiftKernel
+module
+
+public import ShiftKernel
+
+@[expose] public section
 
 /-! Flag inequalities with an arbitrary one-dimensional jump
 above the common kernel. -/

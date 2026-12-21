@@ -1,5 +1,9 @@
-import Corner
-import Avoids
+module
+
+public import Corner
+public import Avoids
+
+@[expose] public section
 
 /-! All coordinate operators commute. Their centralizer is detected
 by its image modulo the distinguished hyperplane. -/

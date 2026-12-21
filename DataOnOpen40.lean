@@ -1,4 +1,8 @@
-import AtMostSix39
+module
+
+public import AtMostSix39
+
+@[expose] public section
 
 /-! Generic normalization on a common open set for each starting algorithm. -/
 namespace Length39

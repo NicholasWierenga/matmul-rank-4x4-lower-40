@@ -1,5 +1,9 @@
-import Pencil344
-import Overlap344
+module
+
+public import Pencil344
+public import Overlap344
+
+@[expose] public section
 
 /-! In the high second-conductor case there are either four or
 five column directions, and the diagonal summand in the dual span

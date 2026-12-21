@@ -1,5 +1,9 @@
-import CubicAlternate40
-import CubicChain40
+module
+
+public import CubicAlternate40
+public import CubicChain40
+
+@[expose] public section
 
 /-! Use the basis 1, X, X² and a monic cubic p.
 The first three coefficients of the remainder modulo p

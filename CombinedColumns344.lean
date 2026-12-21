@@ -1,5 +1,9 @@
-import BlockBudget344
-import NoPure344
+module
+
+public import BlockBudget344
+public import NoPure344
+
+@[expose] public section
 
 /-! At most twelve middle labels have columns in a plane. If
 the remaining middle labels have rank one, the crossed rank sum

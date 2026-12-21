@@ -1,4 +1,8 @@
-import RectSeparation
+module
+
+public import RectSeparation
+
+@[expose] public section
 
 /-! Exact 3 by 4 by 4 matrix multiplication needs at least 32
 products, over every field. -/

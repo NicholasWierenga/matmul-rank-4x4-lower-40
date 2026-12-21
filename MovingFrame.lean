@@ -1,4 +1,8 @@
-import ConicMotion
+module
+
+public import ConicMotion
+
+@[expose] public section
 
 /-! A projective frame determines a matrix up to a common scalar.
 Clearing denominators gives a polynomial of degree four. -/

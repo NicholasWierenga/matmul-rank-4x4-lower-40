@@ -1,4 +1,8 @@
-import RowExchange39
+module
+
+public import RowExchange39
+
+@[expose] public section
 
 /-! Two row tests leave at least five dimensions of input
 matrices. Their columns span the same plane as those from

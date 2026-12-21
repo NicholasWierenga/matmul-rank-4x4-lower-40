@@ -1,7 +1,11 @@
-import CyclicEndpoint40
-import WordDerivation40
-import EndpointScale40
-import DataOnOpen40
+module
+
+public import CyclicEndpoint40
+public import WordDerivation40
+public import EndpointScale40
+public import DataOnOpen40
+
+@[expose] public section
 
 /-!
 # No rank-one projected family at a small second conductor

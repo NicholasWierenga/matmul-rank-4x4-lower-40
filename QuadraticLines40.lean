@@ -1,4 +1,8 @@
-import ZeroDimension40
+module
+
+public import ZeroDimension40
+
+@[expose] public section
 
 /-! A four-dimensional space of vector-valued symmetric forms with
 pointwise collinear diagonals has a fixed image line. -/

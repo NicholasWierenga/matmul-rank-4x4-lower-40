@@ -1,4 +1,8 @@
-import Decomposable39
+module
+
+public import Decomposable39
+
+@[expose] public section
 
 /-! The labels absent from the decomposable word have their
 middle columns in a common plane. -/

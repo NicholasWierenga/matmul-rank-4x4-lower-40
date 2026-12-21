@@ -1,4 +1,8 @@
-import StarProjection
+module
+
+public import StarProjection
+
+@[expose] public section
 
 /-! Specialization of a constraint along a linear matrix pencil.
 Two kernel dimensions have a fixed lower bound on their sum,

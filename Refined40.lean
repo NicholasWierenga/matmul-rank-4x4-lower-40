@@ -1,6 +1,9 @@
-import SmallGap40
-import SupportedOne40
+module
 
+public import SmallGap40
+public import SupportedOne40
+
+@[expose] public section
 
 /-! A six-dimensional space filling each row needs more than two
 extra dimensions to accommodate a moving restriction kernel. -/

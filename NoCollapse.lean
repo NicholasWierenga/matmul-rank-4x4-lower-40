@@ -1,4 +1,8 @@
-import IncidentRank
+module
+
+public import IncidentRank
+
+@[expose] public section
 
 /-! The four incident matrices cannot all have columns on the
 same distinguished line. -/

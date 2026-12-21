@@ -1,4 +1,8 @@
-import FourImpossible
+module
+
+public import FourImpossible
+
+@[expose] public section
 
 /-! For a length-38 formula the generic projected second conductor
 has dimension at least five. -/

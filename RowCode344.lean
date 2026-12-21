@@ -1,4 +1,8 @@
-import Hidden344
+module
+
+public import Hidden344
+
+@[expose] public section
 
 /-! The code of matrices with one common left and one common right kernel.
 The row-lifting lemma is the rectangular version of Rank38.missing_rows. -/

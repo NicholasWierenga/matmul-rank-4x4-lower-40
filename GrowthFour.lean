@@ -1,4 +1,8 @@
-import AfterThree
+module
+
+public import AfterThree
+
+@[expose] public section
 
 /-! Every basis direction can serve as the distinguished direction
 in the three-equation count. This improves the conductor bound by one. -/

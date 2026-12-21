@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! When blocked lines have no common point, a good evaluation
 determines all but at most one symmetrizer. The full space of

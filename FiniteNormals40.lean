@@ -1,4 +1,8 @@
-import RepresentationSix39
+module
+
+public import RepresentationSix39
+
+@[expose] public section
 
 /-! A row test separates a pure table from the removed point. -/
 namespace Length39.Section

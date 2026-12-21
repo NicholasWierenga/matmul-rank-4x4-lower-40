@@ -1,4 +1,8 @@
-import FiveSymmetric40
+module
+
+public import FiveSymmetric40
+
+@[expose] public section
 
 /-! If a pair of rows becomes dependent modulo a fixed line,
 then both rows already lie on the line. Unless the pair space

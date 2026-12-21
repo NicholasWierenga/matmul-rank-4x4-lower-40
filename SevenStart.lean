@@ -1,4 +1,8 @@
-import FourFamily
+module
+
+public import FourFamily
+
+@[expose] public section
 
 /-! On the variable seven branch, the four-dimensional family
 of defect lifts and the projected upper bound coexist. -/

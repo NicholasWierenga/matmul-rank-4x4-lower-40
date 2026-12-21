@@ -1,7 +1,11 @@
-import FirstPoint40
-import FirstLift40
-import Commuting40
-import SimpleRows40
+module
+
+public import FirstPoint40
+public import FirstLift40
+public import Commuting40
+public import SimpleRows40
+
+@[expose] public section
 
 /-! A fixed five-dimensional defect would allow at most one independent
 component not on a single multiplier class. -/

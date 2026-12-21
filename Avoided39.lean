@@ -1,4 +1,8 @@
-import FiniteLines39
+module
+
+public import FiniteLines39
+
+@[expose] public section
 
 /-! If the words giving pure tables vary over only finitely
 many two-dimensional spaces then their normal directions cannot

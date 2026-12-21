@@ -1,4 +1,8 @@
-import Track
+module
+
+public import Track
+
+@[expose] public section
 
 /-! A polynomial vector of degree at least two which follows a
 projective linear motion has a simultaneous zero. -/

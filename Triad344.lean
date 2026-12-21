@@ -1,5 +1,9 @@
-import RowBasis344
-import RowPlane344
+module
+
+public import RowBasis344
+public import RowPlane344
+
+@[expose] public section
 
 /-! Three missing directions in a common argument plane.
 Each simple test is supported by labels vanishing at that direction. -/

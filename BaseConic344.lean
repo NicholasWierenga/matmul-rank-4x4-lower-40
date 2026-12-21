@@ -1,6 +1,10 @@
-import SixComm344
-import ConicRead344
-import AvoidSix344
+module
+
+public import SixComm344
+public import ConicRead344
+public import AvoidSix344
+
+@[expose] public section
 
 /-! The reference evaluation can be chosen as the leading square
 of a conic chart, with every label finite. -/

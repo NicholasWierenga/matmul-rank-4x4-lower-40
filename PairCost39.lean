@@ -1,4 +1,8 @@
-import PairedTest39
+module
+
+public import PairedTest39
+
+@[expose] public section
 
 /-! Two independent blocked rows would cost four further
 dimensions beyond the combined readings. -/

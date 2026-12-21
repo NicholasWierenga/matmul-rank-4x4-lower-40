@@ -1,4 +1,8 @@
-import Rank38
+module
+
+public import Rank38
+
+@[expose] public section
 
 /-! Column maps and projective frames of a conic. -/
 namespace Rank39

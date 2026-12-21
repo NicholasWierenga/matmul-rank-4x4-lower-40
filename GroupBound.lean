@@ -1,4 +1,8 @@
-import NoModule39
+module
+
+public import NoModule39
+
+@[expose] public section
 
 /-! On a group annihilated by a nonzero projected row, all
 supported tests have columns in a fixed line. Each independent

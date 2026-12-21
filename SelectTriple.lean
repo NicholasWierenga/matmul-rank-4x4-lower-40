@@ -1,4 +1,8 @@
-import RowsCount
+module
+
+public import RowsCount
+
+@[expose] public section
 
 /-! Choose three distinct rank-two kernels with four-dimensional sum. -/
 namespace Moving39

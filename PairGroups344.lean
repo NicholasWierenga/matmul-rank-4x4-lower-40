@@ -1,5 +1,9 @@
-import Triad344
-import PairLift344
+module
+
+public import Triad344
+public import PairLift344
+
+@[expose] public section
 
 /-! Distinct test supports meet only where the whole plane vanishes.
 Each support has at most one second coefficient after deleting b. -/

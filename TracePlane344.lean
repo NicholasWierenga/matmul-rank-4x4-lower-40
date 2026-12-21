@@ -1,4 +1,8 @@
-import TraceWitness344
+module
+
+public import TraceWitness344
+
+@[expose] public section
 
 /-! Observed commutativity lifts unless projected rank is at most
 two on an entire plane of arguments. -/

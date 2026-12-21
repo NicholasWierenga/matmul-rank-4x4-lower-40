@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! On an entire plane, it costs one more physical contraction
 to keep evaluation rank at most one. -/

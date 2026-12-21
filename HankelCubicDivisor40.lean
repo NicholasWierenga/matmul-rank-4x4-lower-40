@@ -1,4 +1,8 @@
-import FormRelations40
+module
+
+public import FormRelations40
+
+@[expose] public section
 
 /-! Binary quintics with at most five independent quadratic multiples
 share a homogeneous cubic factor. The affine coordinate retains factors

@@ -1,5 +1,9 @@
-import Pole40
-import FlatProportional40
+module
+
+public import Pole40
+public import FlatProportional40
+
+@[expose] public section
 
 /-! In the case of a two-dimensional image, a parameter derivative
 proportional to the original parameter preserves both its kernel and image. -/

@@ -1,5 +1,9 @@
-import LineTransfer40
-import RegularCase40
+module
+
+public import LineTransfer40
+public import RegularCase40
+
+@[expose] public section
 
 /-! At a distinguished row where the fixed quotient vanishes, two
 independent centers force every second-conductor direction to be global. -/

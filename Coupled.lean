@@ -1,4 +1,8 @@
-import FourPlanes
+module
+
+public import FourPlanes
+
+@[expose] public section
 
 /-! Intermediate hypotheses for the incidence argument. -/
 namespace Square39

@@ -1,5 +1,9 @@
-import FirstDefect40
-import ExtraProduct40
+module
+
+public import FirstDefect40
+public import ExtraProduct40
+
+@[expose] public section
 
 /-! The constant defect lifts into an extension by five dimensions
 of the space of output words. All its full products annihilate the base. -/

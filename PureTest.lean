@@ -1,5 +1,9 @@
-import FullTable
-import SevenContains
+module
+
+public import FullTable
+public import SevenContains
+
+@[expose] public section
 
 /-! A decomposable test has an invertible first factor. In each
 fixed middle direction, such tests lie in at most one dimension. -/

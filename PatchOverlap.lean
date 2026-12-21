@@ -1,4 +1,8 @@
-import OpenPatch
+module
+
+public import OpenPatch
+
+@[expose] public section
 
 /-! Select an open subfamily meeting two specified charts
 along good directions. -/

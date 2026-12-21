@@ -1,5 +1,9 @@
-import TensorLift
-import CleanCenter
+module
+
+public import TensorLift
+public import CleanCenter
+
+@[expose] public section
 
 /-! Fix a normalized row inside one good projection, then keep it
 while varying the center in its orthogonal three-space. -/

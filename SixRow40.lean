@@ -1,6 +1,10 @@
-import SixRowClass40
-import SixRowPair40
-import ZeroClasses40
+module
+
+public import SixRowClass40
+public import SixRowPair40
+public import ZeroClasses40
+
+@[expose] public section
 
 /-! No low full row when both conductors have dimension six,
 the full response dimension is four, and the full dual span

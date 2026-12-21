@@ -1,7 +1,11 @@
-import OnePuncture40
-import OneGeneric40
-import PunctureKernel40
-import HankelSpace40
+module
+
+public import OnePuncture40
+public import OneGeneric40
+public import PunctureKernel40
+public import HankelSpace40
+
+@[expose] public section
 
 namespace Length39.Four.Relations.Global
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

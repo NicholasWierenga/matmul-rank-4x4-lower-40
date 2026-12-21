@@ -1,4 +1,8 @@
-import FixedRows40
+module
+
+public import FixedRows40
+
+@[expose] public section
 
 /-! In the small product regime, failure of the strict first-conductor
 gap fixes the image of every row evaluation at once. -/

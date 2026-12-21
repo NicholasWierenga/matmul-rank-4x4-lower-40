@@ -1,4 +1,8 @@
-import Lean
+module
+
+public import Lean
+
+public section
 
 /-!
 This program imports only Lean at elaboration time. It loads the proof as data,
@@ -41,7 +45,7 @@ def main : IO Unit := do
   origin env ref `LeapsInBounds.Statements.MatMulRank
   let target := mkApp4 (mkConst ref) (mkRawNatLit 4) (mkRawNatLit 4)
     (mkRawNatLit 4) (mkRawNatLit 40)
-  let decls := #[(`MatrixRankCertificate.exactLower40, `Solution),
+  let decls := #[(`MatrixRankCertificate.exactLower40, `Rank40Solution),
                  (`MatrixRankCertificate.asStated40, `AsStated)]
   for (name, mod) in decls do
     origin env name mod

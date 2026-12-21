@@ -1,5 +1,9 @@
-import NoFive344
-import ExtremalSecond
+module
+
+public import NoFive344
+public import ExtremalSecond
+
+@[expose] public section
 
 /-! Killing all labels at a fixed missing direction still leaves
 four dimensions of the second conductor. -/

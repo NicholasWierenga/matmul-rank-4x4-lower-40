@@ -1,6 +1,10 @@
-import SixDense344
-import SixStationary344
-import SixFive344
+module
+
+public import SixDense344
+public import SixStationary344
+public import SixFive344
+
+@[expose] public section
 
 /-! A fixed finite incidence pattern on a dense set forces every
 active first label to have rank one, and puts each conic label

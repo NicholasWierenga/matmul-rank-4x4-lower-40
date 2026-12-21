@@ -1,5 +1,9 @@
-import Consistent39
-import FixedFour39
+module
+
+public import Consistent39
+public import FixedFour39
+
+@[expose] public section
 
 /-! A common correction gives actual matrix-valued maps representing
 the product up to one fixed word. Its columns lie in the same four-space. -/

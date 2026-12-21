@@ -1,5 +1,9 @@
-import NoJumpThree40
-import ReverseColumns40
+module
+
+public import NoJumpThree40
+public import ReverseColumns40
+
+@[expose] public section
 
 /-! A four-space of full maps has a generic projected image of dimension at least four. -/
 namespace Length39.Four

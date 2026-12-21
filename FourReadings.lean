@@ -1,5 +1,9 @@
-import QuietBudget
-import PhysicalColumns
+module
+
+public import QuietBudget
+public import PhysicalColumns
+
+@[expose] public section
 
 /-! The common defect enforces a physical rank at most four
 both on the full conductor and on each projected one. -/

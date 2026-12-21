@@ -1,4 +1,8 @@
-import SingleWord40
+module
+
+public import SingleWord40
+
+@[expose] public section
 
 /-! Openness of lower bounds on the dimension of the projected
 column space, on a window of constant conductor dimension. -/

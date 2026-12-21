@@ -1,4 +1,8 @@
-import AffineCharts40
+module
+
+public import AffineCharts40
+
+@[expose] public section
 
 /-! Scalar functions regular on every chart have finite image.
 Clear powers independently on the finitely many coordinates, then

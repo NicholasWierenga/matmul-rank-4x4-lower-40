@@ -1,5 +1,9 @@
-import CriticalPair344
-import Shorten344
+module
+
+public import CriticalPair344
+public import Shorten344
+
+@[expose] public section
 
 /-! The mixed product is a one-dimensional extension of the
 two-column second code. Its dimension and both factor dimensions

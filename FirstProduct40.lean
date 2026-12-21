@@ -1,6 +1,10 @@
-import PhysicalRow40
-import PencilFaithful40
-import ComponentGrowth40
+module
+
+public import PhysicalRow40
+public import PencilFaithful40
+public import ComponentGrowth40
+
+@[expose] public section
 
 /-! First conductor estimates at length 39. The zero-divisor bound is
 needed only on the three-dimensional multiplier space. On the full space

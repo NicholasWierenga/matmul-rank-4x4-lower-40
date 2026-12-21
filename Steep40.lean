@@ -1,4 +1,8 @@
-import Pole40
+module
+
+public import Pole40
+
+@[expose] public section
 
 /-! Excluding rank three at a pole by differentiating the kernel and the evaluation point. -/
 namespace Length39.Four.Relations

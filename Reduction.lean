@@ -1,4 +1,8 @@
-import CommonLine
+module
+
+public import CommonLine
+
+@[expose] public section
 
 /-! A length-36 algorithm would have exactly the dimensions below.
 No hypothesis about the rank distribution of its terms is required. -/

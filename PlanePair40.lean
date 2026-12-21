@@ -1,4 +1,8 @@
-import PlaneColumns40
+module
+
+public import PlaneColumns40
+
+@[expose] public section
 
 /-! Symmetrizing column maps on a space with broad row evaluations. -/
 namespace Length39.Small.Plane

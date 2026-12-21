@@ -1,4 +1,8 @@
-import NoPoint40
+module
+
+public import NoPoint40
+
+@[expose] public section
 
 /-! A full quiet extension of the base grows by at least three even at
 dimension 17. At equality of the saturated image the point blocks are

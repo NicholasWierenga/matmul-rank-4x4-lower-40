@@ -1,6 +1,10 @@
-import ScalePair40
-import PairSpec40
-import ProductCharts40
+module
+
+public import ScalePair40
+public import PairSpec40
+public import ProductCharts40
+
+@[expose] public section
 
 /-! Finiteness of the projective words on the full-support
 part of the two-column incidence. No choice of a curve or of a

@@ -1,4 +1,8 @@
-import Preimages39
+module
+
+public import Preimages39
+
+@[expose] public section
 
 /-! The table kernel has dimension at most one. If nonzero,
 every represented table vanishing at any nonzero input already

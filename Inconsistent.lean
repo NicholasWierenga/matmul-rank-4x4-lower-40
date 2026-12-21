@@ -1,5 +1,9 @@
-import SplitAgain
-import NoGlobal
+module
+
+public import SplitAgain
+public import NoGlobal
+
+@[expose] public section
 
 /-! A failure of agreement is necessary. -/
 namespace Five39

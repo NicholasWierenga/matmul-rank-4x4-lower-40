@@ -1,5 +1,9 @@
-import Global334
-import TwoRank334
+module
+
+public import Global334
+public import TwoRank334
+
+@[expose] public section
 
 /-! A label whose sandwich leaves the reference image plane has
 ranks two and two. Its one-dimensional first kernel is invariant

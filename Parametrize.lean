@@ -1,4 +1,8 @@
-import CompleteSquare
+module
+
+public import CompleteSquare
+
+@[expose] public section
 
 /-! A parametrization in which every label has a finite parameter. -/
 namespace Rank39

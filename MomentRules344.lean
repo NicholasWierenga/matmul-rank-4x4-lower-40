@@ -1,4 +1,8 @@
-import PolyMom344
+module
+
+public import PolyMom344
+
+@[expose] public section
 
 /-! All six-term parametrizations agreeing at more than ten
 distinguished positions impose the same adjacent-minor equations. -/

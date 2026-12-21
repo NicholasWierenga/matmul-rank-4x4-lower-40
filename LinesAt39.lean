@@ -1,4 +1,8 @@
-import Rank39
+module
+
+public import Rank39
+
+@[expose] public section
 
 /-! At length 39 at most four labels have columns on a given
 line, and at most seven on a given plane. The reflected versions

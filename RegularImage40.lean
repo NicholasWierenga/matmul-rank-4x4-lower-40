@@ -1,5 +1,9 @@
-import RegularColumn40
-import NoDual26
+module
+
+public import RegularColumn40
+public import NoDual26
+
+@[expose] public section
 
 /-! At the singular direction, the supported test image is strictly smaller than a hyperplane. -/
 namespace Length39.Three

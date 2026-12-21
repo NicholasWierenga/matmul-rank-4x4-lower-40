@@ -1,4 +1,8 @@
-import PairZero40
+module
+
+public import PairZero40
+
+@[expose] public section
 
 /-! The missing scalar products are the difference of two products
 orthogonal to the base. Projection onto three labels preserves

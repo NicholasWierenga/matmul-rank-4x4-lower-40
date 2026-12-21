@@ -1,5 +1,9 @@
-import Hyper344
-import Quadratic344
+module
+
+public import Hyper344
+public import Quadratic344
+
+@[expose] public section
 
 /-! The rank-three points are separated by quadratics on their
 kernel vectors, so there are at most ten projective points. -/

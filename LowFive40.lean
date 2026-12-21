@@ -1,9 +1,13 @@
-import LowInjection40
-import LowComm40
-import LiftSix40
-import LowLoss40
-import StrongLow40
-import LowLift40
+module
+
+public import LowInjection40
+public import LowComm40
+public import LiftSix40
+public import LowLoss40
+public import StrongLow40
+public import LowLift40
+
+@[expose] public section
 
 namespace Length39.Small.Loss
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39 SixLimit

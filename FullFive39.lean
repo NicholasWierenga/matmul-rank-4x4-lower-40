@@ -1,4 +1,8 @@
-import Reduction39
+module
+
+public import Reduction39
+
+@[expose] public section
 
 /-! A live row rules out six independent full physical maps
 even with the length-39 dual budget of twenty-seven. -/

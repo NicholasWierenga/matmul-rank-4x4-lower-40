@@ -1,5 +1,9 @@
-import LowJoint344
-import Encode344
+module
+
+public import LowJoint344
+public import Encode344
+
+@[expose] public section
 
 /-! Constant rank two forces the response span itself to have
 dimension two. -/

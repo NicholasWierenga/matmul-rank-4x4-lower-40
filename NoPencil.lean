@@ -1,4 +1,8 @@
-import ForcedDrop
+module
+
+public import ForcedDrop
+
+@[expose] public section
 
 /-! Vary a center along an affine pencil. Each exceptional row
 determines at most one center, so a blocked plane must extend

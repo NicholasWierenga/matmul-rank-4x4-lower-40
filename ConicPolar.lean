@@ -1,4 +1,8 @@
-import AmpleReady
+module
+
+public import AmpleReady
+
+@[expose] public section
 
 /-! The factorized conic test controls all six quadratic readings. -/
 namespace Square39

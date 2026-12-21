@@ -1,4 +1,8 @@
-import PlanePair40
+module
+
+public import PlanePair40
+
+@[expose] public section
 
 /-! If pointwise spans have dimension at most two and the total span
 has dimension at least four, rank-two generators can use at most two

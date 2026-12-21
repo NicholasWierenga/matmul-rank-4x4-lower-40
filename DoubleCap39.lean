@@ -1,4 +1,8 @@
-import Part39
+module
+
+public import Part39
+
+@[expose] public section
 
 /-! Summing the projection bounds over the coordinate components
 gives at most two output dimensions per saturated dimension.

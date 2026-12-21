@@ -1,5 +1,9 @@
-import FrameTrack
-import TrackRoots
+module
+
+public import FrameTrack
+public import TrackRoots
+
+@[expose] public section
 
 /-! At degree at least two, sufficiently many labels force the
 entire transition matrix to vanish at a common root. Dividing this

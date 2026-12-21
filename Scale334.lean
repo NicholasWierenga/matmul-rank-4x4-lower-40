@@ -1,4 +1,8 @@
-import Rays334
+module
+
+public import Rays334
+
+@[expose] public section
 
 /-! The regularity and cross-ratio conclusions hold on the original
 unscaled coefficient matrices with the same atom frame. -/

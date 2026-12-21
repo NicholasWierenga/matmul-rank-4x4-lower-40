@@ -1,4 +1,8 @@
-import FiberGap
+module
+
+public import FiberGap
+
+@[expose] public section
 
 /-! A universal blocked line permits passage to a three-dimensional
 quotient. Universal blocked planes are already too large. -/

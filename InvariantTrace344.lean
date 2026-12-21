@@ -1,5 +1,9 @@
-import ChartTrace344
-import OrbitStep344
+module
+
+public import ChartTrace344
+public import OrbitStep344
+
+@[expose] public section
 
 /-! Restricting the six second matrices to an invariant plane is
 an isomorphism. Its dual has no kernel on that plane. -/

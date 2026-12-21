@@ -1,4 +1,8 @@
-import DualGrowth40
+module
+
+public import DualGrowth40
+
+@[expose] public section
 
 /-! The two-conductor inequality also excludes a projected base product
 of dimension 15 at a projected second conductor of dimension six. -/

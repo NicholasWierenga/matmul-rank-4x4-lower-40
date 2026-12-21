@@ -1,6 +1,10 @@
-import PhysicalPencil40
-import FirstThree40
-import LiftSix40
+module
+
+public import PhysicalPencil40
+public import FirstThree40
+public import LiftSix40
+
+@[expose] public section
 
 /-! A kernel of a nonzero symmetrizing column map forces an
 invertible pencil on three dimensions. -/

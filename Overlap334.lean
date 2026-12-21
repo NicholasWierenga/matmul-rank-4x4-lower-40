@@ -1,5 +1,9 @@
-import Incidence334
-import Separate334
+module
+
+public import Incidence334
+public import Separate334
+
+@[expose] public section
 
 /-! Atom intersections give the individual edge labels. All these
 facts are symmetric under the reflection interchanging the two

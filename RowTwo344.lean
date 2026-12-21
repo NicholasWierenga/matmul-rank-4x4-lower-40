@@ -1,5 +1,9 @@
-import Block344
-import SimplePencil344
+module
+
+public import Block344
+public import SimplePencil344
+
+@[expose] public section
 
 /-! The two-row case is incompatible with the second row-plane
 budget. No classification of projective first labels is needed. -/

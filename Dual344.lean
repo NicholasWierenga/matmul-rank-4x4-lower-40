@@ -1,4 +1,8 @@
-import Growth344
+module
+
+public import Growth344
+
+@[expose] public section
 
 /-! The dual physical span for length 32. -/
 namespace Rect33

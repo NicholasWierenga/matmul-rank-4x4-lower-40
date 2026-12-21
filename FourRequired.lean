@@ -1,5 +1,9 @@
-import PencilCollapse
-import FullSeparation
+module
+
+public import PencilCollapse
+public import FullSeparation
+
+@[expose] public section
 
 /-! A hypothetical length-38 square algorithm has projected second
 conductor dimension at least four. -/

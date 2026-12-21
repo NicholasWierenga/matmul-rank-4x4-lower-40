@@ -1,0 +1,209 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+
+project:
+  name: The exact tensor rank of 4 × 4 matrix multiplication over ℂ is at least 40
+  description: >-
+    Every exact bilinear algorithm for multiplying two 4 × 4 complex matrices
+    needs at least 40 products of linear forms, one form in each input.
+    Equivalently, every decomposition of the matrix multiplication tensor
+    ⟨4,4,4⟩ over ℂ has at least 40 terms. The coefficient arrays are
+    unrestricted and zero terms are allowed. The proof rules out length 39
+    by studying coordinatewise products of subspaces and the linear maps
+    that carry one such subspace into another. The result leaves open
+    whether 40 products suffice and makes no claim about border rank.
+  authors:
+    - "Nicholas Wierenga"
+  responsible_maintainers:
+    - "Nicholas Wierenga"
+  license: "MIT"
+
+classification:
+  arxiv: [cs.CC, math.RA]
+  msc2020: [68Q17, 15A69]
+
+sources:
+  - title: The exact tensor rank of 4 × 4 matrix multiplication over ℂ is at least 40
+    authors: ["Nicholas Wierenga"]
+    type: original-proof
+    relationship: other
+    id: https://github.com/NicholasWierenga/matmul-rank-4x4-lower-40/tree/99503fa14d84ca96aa90f45268038457992a8260
+    location: Solution.lean, MatrixRankCertificate.exactLower40
+    note: >-
+      This Lean development first presented the bound of 40 at the linked
+      commit. The present version adapts the same development to Lean's
+      module system and adds a separate Comparator statement. Kernel.lean
+      and OneRefined40.lean replace two uses of removed MMRank lemmas.
+      The step from 39 to 40 excludes normalized length 39 in RankForty.lean.
+      We make no claim of exhaustive priority verification.
+
+  - title: On the complexity of the multiplication of matrices of small formats
+    authors: [Markus Bläser]
+    type: paper
+    relationship: background
+    id: https://doi.org/10.1016/S0885-064X(02)00007-9
+    location: Journal of Complexity 19 (2003), 43–60
+    note: >-
+      The lower bound 2mn + 2n − m − 2 for ⟨n,m,n⟩ with m ≥ n ≥ 3
+      gives 34 at m = n = 4. This is the lower bound listed by Leaps in
+      Bounds for the complex case on 21 December 2026. The present bound
+      excludes six further lengths, 34 through 39.
+
+  - title: "AlphaEvolve: A coding agent for scientific and algorithmic discovery"
+    authors:
+      - Alexander Novikov
+      - Ngân Vũ
+      - Marvin Eisenberger
+      - Emilien Dupont
+      - Po-Sen Huang
+      - Adam Zsolt Wagner
+      - Sergey Shirobokov
+      - Borislav Kozlovskii
+      - Francisco J. R. Ruiz
+      - Abbas Mehrabian
+      - M. Pawan Kumar
+      - Abigail See
+      - Swarat Chaudhuri
+      - George Holland
+      - Alex Davies
+      - Sebastian Nowozin
+      - Pushmeet Kohli
+      - Matej Balog
+    type: paper
+    relationship: background
+    id: https://arxiv.org/abs/2506.13131
+    note: >-
+      The 48-product construction supplies an upper bound for this same
+      complex tensor. Together with the lower bound here it places the rank
+      between 40 and 48 inclusive. Only the lower bound is compared.
+
+  - title: Rank of matrix multiplication ⟨4,4,4⟩
+    type: other
+    relationship: background
+    id: https://leapsinbounds.org/constants/matmul-rank-4-4-4/
+    location: Leaps in Bounds, history of matmul-rank-4-4-4, consulted 21 December 2026
+    note: >-
+      This table identifies the target over ℂ and records the 34 and 48
+      bounds used for comparison. Its pinned Lean definition is listed
+      under related_formalizations.
+
+  - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
+    authors: [Jason Yang]
+    type: paper
+    relationship: other
+    id: https://arxiv.org/abs/2609.14393v3
+    location: Theorem 1 at m = 4
+    note: >-
+      Yang's rectangular bound gives 20 for ⟨3,2,4⟩. The development
+      uses its Lean proof in YangBounds, including the corresponding
+      inequality in BlockBudget344.lean. The square bound of 40 is a
+      separate result.
+
+  - title: The tensor rank of 4x2x4 matrix multiplication is 26 over every field
+    authors: [Justus Jeserigk]
+    type: other
+    relationship: other
+    id: https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000064&version=1
+    note: >-
+      The lower-bound part is a rectangular input. YangBridge.lean uses
+      the Lean theorem for ⟨4,2,4⟩ to control projections in the square
+      problem. Both rectangular inputs are proved in a pinned dependency.
+
+related_formalizations:
+  - id: https://github.com/AIV5/mmrank21/tree/d61cecdb1893b34b582bf9ad34ba0e39385328a5
+    relationship: builds-on
+    note: >-
+      Andrey Ivanov's MMRank project proves a lower bound of 21 for
+      ⟨3,3,3⟩. This development uses its exact algorithms, normalization,
+      coordinatewise products and conductor lemmas. The original release
+      of the present proof used MMRank revision
+      bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777.
+  - id: https://github.com/Justus42/matmul-rank-n2m/tree/53e9608398bbeaaa7b9306d5b732f23ff6997171/lean
+    relationship: builds-on
+    note: >-
+      Justus Jeserigk's YangBounds library supplies
+      YangBounds.yang_theorem_one_algorithm and
+      YangBounds.Transponiert444.rank_four_two_four_ge_26. This proof
+      builds these sources with the root Lean and Mathlib pins. YangBounds
+      uses Lean 4.36.0 as a standalone project.
+  - id: https://github.com/daniel-munro/leaps-in-bounds/blob/1e83f5e71666296e64e27e6d056de98c50cc5958/formal/LeapsInBounds/Statements/MatMulRank.lean
+    relationship: other
+    note: >-
+      The target is LeapsInBounds.MatMulRank.LowerBound 4 4 4 40.
+      Daniel Munro's MIT-licensed reference file defines the statement.
+      The Challenge expands those definitions using only Mathlib.
+
+status:
+  scope: >-
+    MatrixRankCertificate.exactLower40 quantifies over every natural
+    length r and all complex coefficient arrays u, v and w. The 4,096
+    coefficient identities express exact matrix multiplication. No
+    minimality, nonvanishing, symmetry or sparsity condition is imposed.
+    Scalar extension and normalization are internal proof steps. The
+    theorem concerns exact bilinear rank over ℂ and leaves border rank,
+    general circuit complexity and the exact minimum open. The sole
+    deliberate proof placeholder for this claim is in Rank40Challenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: MatrixRankCertificate.exactLower40
+      file: Rank40Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: >-
+        Under human direction, Codex agents developed the mathematical
+        argument, wrote and revised the Lean proofs, ran Lean checks and
+        prepared the accompanying explanations.
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: >-
+        Codex agents prepared the module migration, Comparator interface
+        and registry metadata for this version.
+  notes: >-
+    The original project records AI involvement in both research and
+    formalization. The cited proof snapshot does not give a complete
+    per-model history or a project-wide compute budget.
+
+fidelity:
+  divergences: >-
+    No difference in quantifiers or hypotheses is intended. The output
+    factor uses the cyclic index order (k,i). For every six-tuple of
+    indices the sum of the products of the three coefficients is 1
+    exactly when j = j′, k = k′ and i′ = i, and is 0 otherwise.
+    RankBridge40.lean converts these equations to MMRank's matrix
+    convention. The proof rules out a normalized 39-term formula after
+    scalar extension, with the reduction covering every shorter length
+    and all zero terms.
+
+alignment:
+  namespace: MatrixRankCertificate
+  statements:
+    - source: LeapsInBounds.MatMulRank.LowerBound 4 4 4 40
+      lean: MatrixRankCertificate.exactLower40
+      module: Rank40Solution
+      status: proved
+      note: >-
+        StatementCheck.lean at the original proof commit proves the
+        equivalence of the expanded proposition and the reference
+        statement by Iff.rfl. AsStated.lean applies the proof directly.
+
+review:
+  status: self-assessed
+  notes: >-
+    The author-side checks reported at
+    https://github.com/daniel-munro/leaps-in-bounds/pull/631
+    concern commit 99503fa14d84ca96aa90f45268038457992a8260.
+    Codex reported a clean build, comparison with the reference
+    statement, an axiom audit and fresh replay with Lean's own kernel.
+    Those checks predate the module migration and the change of MMRank
+    revision. To verify this version, use the comparison and replay
+    instructions in README.md. No independent human review or registry
+    decision is claimed.

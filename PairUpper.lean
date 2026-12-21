@@ -1,5 +1,9 @@
-import BlockCount
-import SecondCenter
+module
+
+public import BlockCount
+public import SecondCenter
+
+@[expose] public section
 
 /-! The pair conductor is bounded by three times the rank of any
 compatible test operator. -/

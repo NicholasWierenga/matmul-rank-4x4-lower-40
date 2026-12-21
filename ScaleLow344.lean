@@ -1,4 +1,8 @@
-import RankAlt344
+module
+
+public import RankAlt344
+
+@[expose] public section
 
 /-! Only two dimension triples remain at a generic direction. -/
 namespace Rect33.Low

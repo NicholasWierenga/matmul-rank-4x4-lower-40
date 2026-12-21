@@ -1,5 +1,9 @@
-import FiniteValues
-import Mathlib.RingTheory.Jacobson.Ring
+module
+
+public import FiniteValues
+public import Mathlib.RingTheory.Jacobson.Ring
+
+@[expose] public section
 
 /-! Regularity can be checked after applying all field-valued
 characters. On an affine chart of a projective family, an algebraic

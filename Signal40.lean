@@ -1,4 +1,8 @@
-import ThreeSym40
+module
+
+public import ThreeSym40
+
+@[expose] public section
 
 /-! If two first words share too small a space of row values on a common direction, injectivity on the full test matrices fails. -/
 namespace Length39.Four.Relations

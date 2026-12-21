@@ -1,4 +1,8 @@
-import TriTest344
+module
+
+public import TriTest344
+
+@[expose] public section
 
 /-! The three-by-four regular pencil has a single shift chain. -/
 namespace Rect33.Low

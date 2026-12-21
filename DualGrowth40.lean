@@ -1,5 +1,9 @@
-import DataOnOpen40
-import Fifteen39
+module
+
+public import DataOnOpen40
+public import Fifteen39
+
+@[expose] public section
 
 /-!
 # Growth of the dual span when the first conductor vanishes

@@ -1,4 +1,8 @@
-import FreePlane40
+module
+
+public import FreePlane40
+
+@[expose] public section
 
 /-! At full dual rank 27 a square contraction pencil yields a
 two-column incidence on every projective line. -/

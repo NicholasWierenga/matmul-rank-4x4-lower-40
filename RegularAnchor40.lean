@@ -1,4 +1,8 @@
-import RegularPassage40
+module
+
+public import RegularPassage40
+
+@[expose] public section
 
 /-! A fixed row captures at least three column directions in nearby hyperplanes. -/
 namespace Length39.Three

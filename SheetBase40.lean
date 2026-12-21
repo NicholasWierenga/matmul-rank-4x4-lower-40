@@ -1,4 +1,8 @@
-import TwoReduction40
+module
+
+public import TwoReduction40
+
+@[expose] public section
 
 /-! The full inverse image of a chart is intrinsic to its normal.
 It is preserved by every derivation fixing this normal and the data. -/

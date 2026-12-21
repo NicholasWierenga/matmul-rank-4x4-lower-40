@@ -1,4 +1,8 @@
-import Hidden344
+module
+
+public import Hidden344
+
+@[expose] public section
 
 /-! Killing the common row on the response leaves at least two
 dimensions at each evaluation and at least three in the whole span. -/

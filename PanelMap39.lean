@@ -1,4 +1,8 @@
-import Panel39
+module
+
+public import Panel39
+
+@[expose] public section
 
 /-! Lifted column readings admit fixed corrections whenever the
 projected family is fixed. A partial inverse chooses all corrections

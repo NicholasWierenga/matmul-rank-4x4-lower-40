@@ -1,4 +1,8 @@
-import Carrier334
+module
+
+public import Carrier334
+
+@[expose] public section
 
 /-! From each nonzero pencil value, select a contributing label.
 Its invariant kernel line is killed at another value F. The reference

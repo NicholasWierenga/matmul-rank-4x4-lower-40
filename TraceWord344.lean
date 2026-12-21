@@ -1,5 +1,9 @@
-import Mathlib.LinearAlgebra.Trace
-import Mathlib.Tactic.NoncommRing
+module
+
+public import Mathlib.LinearAlgebra.Trace
+public import Mathlib.Tactic.NoncommRing
+
+@[expose] public section
 
 /-! For a commutator of rank one, the vector in its range generates
 a common invariant subspace inside the kernel of the commutator.

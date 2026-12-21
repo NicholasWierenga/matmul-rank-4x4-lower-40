@@ -1,4 +1,8 @@
-import Overlap334
+module
+
+public import Overlap334
+
+@[expose] public section
 
 /-! For the two first directions of an active edge, evaluate A
 between them in the matrix identity. Separate a nonneighbor row

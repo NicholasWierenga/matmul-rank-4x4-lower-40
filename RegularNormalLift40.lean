@@ -1,5 +1,9 @@
-import RegularLift40
-import SecondAll40
+module
+
+public import RegularLift40
+public import SecondAll40
+
+@[expose] public section
 
 /-! Normalize a defect lift by its value at the common row. -/
 namespace Length39.Three

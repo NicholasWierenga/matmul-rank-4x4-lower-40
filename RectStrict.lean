@@ -1,4 +1,8 @@
-import CodeIntersection
+module
+
+public import CodeIntersection
+
+@[expose] public section
 
 /-! The strict physical estimate with three rows and no projection. -/
 namespace Rank39.RectKernel

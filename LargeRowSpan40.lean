@@ -1,4 +1,8 @@
-import QuietLabel40
+module
+
+public import QuietLabel40
+
+@[expose] public section
 
 /-! A full rank reading at a middle label with restricted rank
 at least two is forced by eight tables with injective evaluations. -/

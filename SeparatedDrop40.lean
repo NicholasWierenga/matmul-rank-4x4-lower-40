@@ -1,4 +1,8 @@
-import LineVariable40
+module
+
+public import LineVariable40
+
+@[expose] public section
 
 /-! When the projected space is the restriction of three fixed maps, a varied pair of centers cannot meet at a rank drop with a single multiplier class. -/
 namespace Length39.Four

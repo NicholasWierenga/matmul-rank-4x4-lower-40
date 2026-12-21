@@ -1,4 +1,8 @@
-import Decomposable39
+module
+
+public import Decomposable39
+
+@[expose] public section
 
 /-! A support of at most seven indices accommodates at most
 a one-dimensional space of single-factor inputs. -/

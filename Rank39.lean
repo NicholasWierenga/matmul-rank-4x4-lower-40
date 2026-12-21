@@ -1,4 +1,8 @@
-import Exclude38
+module
+
+public import Exclude38
+
+@[expose] public section
 
 /-! Exact multiplication of four-by-four matrices over any
 field needs at least 39 products of pairs of linear forms. -/

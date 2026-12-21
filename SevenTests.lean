@@ -1,4 +1,8 @@
-import TransferTable
+module
+
+public import TransferTable
+
+@[expose] public section
 
 /-! A varying kernel tests simultaneous lifts of a coordinate
 word and a linear reading. Its dimension is at least seven at

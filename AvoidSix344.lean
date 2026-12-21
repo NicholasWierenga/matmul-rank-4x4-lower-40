@@ -1,5 +1,9 @@
-import ThreeChain344
-import TraceEigen344
+module
+
+public import ThreeChain344
+public import TraceEigen344
+
+@[expose] public section
 
 /-! Square directions avoiding finitely many forms and the
 singular locus of a commuting three-space. -/

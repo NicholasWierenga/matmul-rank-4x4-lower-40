@@ -32,15 +32,15 @@ $$
  \operatorname{tr}(CBA)=\sum_{i\in I}\alpha_i(A)\beta_i(B)\gamma_i(C).
 $$
 
-This accounts for the order of the two factors. It amounts to transposing the ordinary inputs and output. The coefficient conversion is proved in [RankBridge40](../RankBridge40.lean#L22). The [unfolded statement](../Solution.lean) and the [application to the repository's definition](../AsStated.lean) have the same type up to definitional equality.
+This accounts for the order of the two factors. It amounts to transposing the ordinary inputs and output. The coefficient conversion is proved in [RankBridge40](../RankBridge40.lean#L26). The [unfolded statement](../Rank40Solution.lean) and the [application to the repository's definition](../AsStated.lean) have the same type up to definitional equality.
 
 ## Why exactly 39 nonzero terms suffice for a contradiction
 
 Suppose $r\le39$. Remove all terms with a zero factor. At least one nonzero term remains. Split any nonzero term into two nonzero terms by replacing its first form with two copies of half that form. Iterating gives exactly 39 nonzero terms. Repetition is permitted throughout.
 
-We need to vary some parameters algebraically while holding the original coefficients fixed. For uniformity, the formal proof works over an uncountable algebraically closed field $K$ of characteristic zero. A complex formula still works over any field containing $\mathbb C$, since its coefficient identities persist. [ScalarForty](../ScalarForty.lean#L9) takes an algebraic closure of a fraction field of a polynomial ring over $\mathbb C$ with variables indexed by subsets of $\mathbb N$. This provides the required field without needing a particular presentation of the complex numbers. Only the formula is extended. Any generic parameters used below are chosen in the new field.
+We need to vary some parameters algebraically while holding the original coefficients fixed. For uniformity, the formal proof works over an uncountable algebraically closed field $K$ of characteristic zero. A complex formula still works over any field containing $\mathbb C$, since its coefficient identities persist. [ScalarForty](../ScalarForty.lean#L13) takes an algebraic closure of a fraction field of a polynomial ring over $\mathbb C$ with variables indexed by subsets of $\mathbb N$. This provides the required field without needing a particular presentation of the complex numbers. Only the formula is extended. Any generic parameters used below are chosen in the new field.
 
-The Lean reduction uses the more general [length and scalar extension lemma](https://github.com/AIV5/mmrank21/blob/bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777/MMRank/AlgebraicClosureReduction.lean#L40). In particular the proof does not assume that the original formula is minimal or that its terms are distinct.
+The Lean reduction uses the more general [length and scalar extension lemma](https://github.com/AIV5/mmrank21/blob/d61cecdb1893b34b582bf9ad34ba0e39385328a5/MMRank/AlgebraicClosureReduction.lean#L44). In particular the proof does not assume that the original formula is minimal or that its terms are distinct.
 
 ## Three reconstruction identities
 
@@ -103,7 +103,7 @@ $$
  (U_i,V_i,W_i)\longmapsto(c_i^{-1}U_i,V_i,c_iW_i).
 $$
 
-The individual summands of the trilinear identity do not change. The spaces $M,B_0,N$ become $c^{-1}M,B_0,cN$. Hence $D,Z,E$ become $c^2D,cZ,cE$, and all dimensions are unchanged. Here multiplication by an invertible word is an automorphism of the **vector space** of words. There is no need for the same $u_0$ to work on different hyperplanes. [Projected](../Projected.lean#L20) and [RawCenter](../RawCenter.lean#L12) distinguish chart coordinates from the original ones.
+The individual summands of the trilinear identity do not change. The spaces $M,B_0,N$ become $c^{-1}M,B_0,cN$. Hence $D,Z,E$ become $c^2D,cZ,cE$, and all dimensions are unchanged. Here multiplication by an invertible word is an automorphism of the **vector space** of words. There is no need for the same $u_0$ to work on different hyperplanes. [Projected](../Projected.lean#L24) and [RawCenter](../RawCenter.lean#L16) distinguish chart coordinates from the original ones.
 
 ## The dimension inequality
 
@@ -130,9 +130,9 @@ $$
  (3\cdot16-d)+(3\cdot12-z)\le 2\cdot39.
 $$
 
-Rearrangement proves the claim. This is the [alternating form argument in MMRank](https://github.com/AIV5/mmrank21/blob/bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777/MMRank/ConductorAlternatingBound.lean#L112).
+Rearrangement proves the claim. This is the [alternating form argument in MMRank](https://github.com/AIV5/mmrank21/blob/d61cecdb1893b34b582bf9ad34ba0e39385328a5/MMRank/ConductorAlternatingBound.lean#L116).
 
-A first upper bound illustrates the opposite pressure on $Z$. Since $\mathbf1\in M$, we have $Z\subseteq B_0$. If $Z\ne0$, the product $M\times Z$ has no zero divisors. Over an algebraically closed field this gives $\dim MZ\ge \dim M+\dim Z-1$. Indeed, the projectivized kernel of the linear map $M\otimes Z\to MZ$ misses the projective variety of decomposable tensors. That variety has dimension $(\dim M-1)+(\dim Z-1)$, strictly below the codimension of any projective linear space missing it. The inequality is also immediate when the kernel is zero. Since $MZ\subseteq B_0$, this gives $z\le10$. The same argument with four row directions yields $z_*\le9$. See [Reduction39](../Reduction39.lean#L14) for the latter calculation and its formal growth lemma.
+A first upper bound illustrates the opposite pressure on $Z$. Since $\mathbf1\in M$, we have $Z\subseteq B_0$. If $Z\ne0$, the product $M\times Z$ has no zero divisors. Over an algebraically closed field this gives $\dim MZ\ge \dim M+\dim Z-1$. Indeed, the projectivized kernel of the linear map $M\otimes Z\to MZ$ misses the projective variety of decomposable tensors. That variety has dimension $(\dim M-1)+(\dim Z-1)$, strictly below the codimension of any projective linear space missing it. The inequality is also immediate when the kernel is zero. Since $MZ\subseteq B_0$, this gives $z\le10$. The same argument with four row directions yields $z_*\le9$. See [Reduction39](../Reduction39.lean#L18) for the latter calculation and its formal growth lemma.
 
 ## Reading the conductors as matrices
 
@@ -149,7 +149,7 @@ $$
  C_p(v)B_q(u)=C_p(u)B_q(v).
 $$
 
-The same law holds on the full row space with full conductors. [MMRank's two-conductor law](https://github.com/AIV5/mmrank21/blob/bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777/MMRank/SecondConductor.lean#L42) is the corresponding unrestricted identity. The restricted version follows by the same computation.
+The same law holds on the full row space with full conductors. [MMRank's two-conductor law](https://github.com/AIV5/mmrank21/blob/d61cecdb1893b34b582bf9ad34ba0e39385328a5/MMRank/SecondConductor.lean#L46) is the corresponding unrestricted identity. The restricted version follows by the same computation.
 
 For $q\in Z_*$ and $x\in V$, form the linear operator $u\mapsto B_q(u)x$. Let $H$ be the span of these operators and put $t_*=\dim H$. Write $T_h$ for the operator with parameter $h\in H$. The **evaluation space** at $u$ is $\{T_hu:h\in H\}$. The dimension $t_*$ counts operators, while $z_*$ counts words. The two integers can differ.
 
@@ -159,7 +159,7 @@ $$
  (u,b)\longmapsto \big(q\longmapsto b B_q(u)\big),
 $$
 
-where $b$ is a row. Pairing the right side with $x$ gives $b(B_q(u)x)$. In particular the kernel in $b$ at fixed $u$ is the annihilator of the evaluation space. This elementary duality explains the passage between responses and column maps in [FullSecond](../FullSecond.lean#L12), [PhysicalColumns](../PhysicalColumns.lean#L17), [FourReadings](../FourReadings.lean#L14) and [ThreeFull40](../ThreeFull40.lean).
+where $b$ is a row. Pairing the right side with $x$ gives $b(B_q(u)x)$. In particular the kernel in $b$ at fixed $u$ is the annihilator of the evaluation space. This elementary duality explains the passage between responses and column maps in [FullSecond](../FullSecond.lean#L16), [PhysicalColumns](../PhysicalColumns.lean#L21), [FourReadings](../FourReadings.lean#L18) and [ThreeFull40](../ThreeFull40.lean).
 
 Finally, restricting any full column map to $U$ and applying the preceding symmetry shows
 

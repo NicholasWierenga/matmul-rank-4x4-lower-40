@@ -1,4 +1,8 @@
-import RankForty
+module
+
+public import RankForty
+
+public section
 
 /-! Exact complex tensor rank of four-by-four matrix multiplication.
 The theorem statement uses only Mathlib definitions. -/

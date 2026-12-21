@@ -1,4 +1,8 @@
-import CodimensionOne
+module
+
+public import CodimensionOne
+
+@[expose] public section
 
 /-! A multiplier preserving D acts by a scalar in the
 codimension-one case. -/

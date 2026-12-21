@@ -1,4 +1,8 @@
-import AfterEqual
+module
+
+public import AfterEqual
+
+@[expose] public section
 
 /-! Seven independent linear maps from a four-space to a three-space
 include a rank-one combination. This uses only the codimension-one

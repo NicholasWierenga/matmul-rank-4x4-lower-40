@@ -1,4 +1,8 @@
-import ColumnPencil
+module
+
+public import ColumnPencil
+
+@[expose] public section
 
 /-! A pencil of injective maps gives a transposed pencil of
 surjections. -/

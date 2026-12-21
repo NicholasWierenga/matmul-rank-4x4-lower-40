@@ -1,5 +1,9 @@
-import Pole40
-import PhysicalDiff40
+module
+
+public import Pole40
+public import PhysicalDiff40
+
+@[expose] public section
 
 /-! Motion of a two-dimensional image under a derivation. The equations
 on a kernel vector up to order three constrain the images of the first

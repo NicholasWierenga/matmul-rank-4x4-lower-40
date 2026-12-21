@@ -1,4 +1,8 @@
-import Sharper
+module
+
+public import Sharper
+
+@[expose] public section
 
 /-! Avoid both evaluated spans and column cores before choosing the
 normalizing row. This order permits the additional genericity hypotheses. -/

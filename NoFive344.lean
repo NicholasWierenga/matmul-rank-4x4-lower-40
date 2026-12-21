@@ -1,5 +1,9 @@
-import SimpleDrop344
-import Rays344
+module
+
+public import SimpleDrop344
+public import Rays344
+
+@[expose] public section
 
 /-! Five-dimensional column response contradicts the one-window incidence bound. -/
 namespace Rect33

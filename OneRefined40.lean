@@ -1,4 +1,8 @@
-import OneLabels40
+module
+
+public import OneLabels40
+
+@[expose] public section
 
 namespace Length39.Four.Relations.Global
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39
@@ -22,8 +26,15 @@ theorem refined (M N B : Submodule K (I → K)) (one : 1 ∈ M) (three : finrank
     (congrArg (· + finrank K L) (finrank_coordinateOrthogonal L)).trans
       (Nat.sub_add_cancel (L.finrank_le.trans_eq (finrank_pi K)))
   have n : finrank K U + finrank K (M * N) = Fintype.card I := orth _
-  have ge := finrank_conductor_growth_bound M (coordinateOrthogonal U) one
-  rw [three,← coordinateOrthogonal_mul] at ge
+  -- Apply the same inequality to the dual space with its full annihilator.
+  have ge : 3 * finrank K (coordinateOrthogonal U) ≤
+      finrank K (coordinateOrthogonal (M * U)) + 2 * finrank K (M * coordinateOrthogonal U) := by
+    let D := coordinateOrthogonal (M * coordinateOrthogonal U)
+    have pair := two_conductor_dimension_sum_bound M (coordinateOrthogonal U) D one three le_rfl
+    have small := Submodule.finrank_mono (conductor_le_of_one_mem D M one)
+    have card : finrank K D + finrank K (M * coordinateOrthogonal U) = Fintype.card I := orth _
+    rw [coordinateOrthogonal_mul M U]
+    omega
   have co := orth (M * coordinateOrthogonal U)
   rw [coordinateOrthogonal_mul, coordinateOrthogonal_involutive] at co
   have hi := orth (M * U)

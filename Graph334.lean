@@ -1,4 +1,8 @@
-import Six334
+module
+
+public import Six334
+
+@[expose] public section
 
 /-! A finite incidence lemma. For an active entry (a,b), delete
 the three neighbors of a and of b. In each surviving row one can

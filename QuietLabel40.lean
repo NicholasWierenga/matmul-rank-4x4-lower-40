@@ -1,4 +1,8 @@
-import RepresentationSix39
+module
+
+public import RepresentationSix39
+
+@[expose] public section
 
 /-! The correction is quiet. If a table vanishes, the correction
 is supported on a single multiplier class with at most four labels.

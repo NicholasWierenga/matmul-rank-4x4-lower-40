@@ -1,5 +1,9 @@
-import CommonFactor
-import CubicLine
+module
+
+public import CommonFactor
+public import CubicLine
+
+@[expose] public section
 
 /-! Extend the common-factor identity to every incident pair.
 The input row and annihilator are each moved linearly along

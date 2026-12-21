@@ -1,4 +1,8 @@
-import PlaneStrict
+module
+
+public import PlaneStrict
+
+@[expose] public section
 
 /-! A small second conductor forces every projected plane to
 have product dimension at least fifteen. -/

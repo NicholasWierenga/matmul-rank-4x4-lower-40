@@ -1,4 +1,8 @@
-import NoModule39
+module
+
+public import NoModule39
+
+@[expose] public section
 
 /-! At product dimension at most twice the conductor dimension,
 two nonzero multipliers must have intersecting active supports.

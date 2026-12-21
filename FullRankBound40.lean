@@ -1,4 +1,8 @@
-import Intertwine40
+module
+
+public import Intertwine40
+
+@[expose] public section
 
 /-! Rank estimates for full column maps. -/
 namespace Length39.Three

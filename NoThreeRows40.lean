@@ -1,4 +1,8 @@
-import CubicThree40
+module
+
+public import CubicThree40
+
+@[expose] public section
 
 /-! In a concise three-space of quadrics without cubic families of rank
 two, the arguments whose evaluations land on a fixed square direction

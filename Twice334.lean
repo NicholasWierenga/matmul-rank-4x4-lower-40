@@ -1,5 +1,9 @@
-import Once334
-import Shared334
+module
+
+public import Once334
+public import Shared334
+
+@[expose] public section
 
 /-! Apply the rank drop twice. At the first dropped value D, all
 contributing labels have the same kernel line. At a second dropped

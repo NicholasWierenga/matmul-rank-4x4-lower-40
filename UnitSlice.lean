@@ -1,4 +1,8 @@
-import DualEmbedding
+module
+
+public import DualEmbedding
+
+@[expose] public section
 
 /-! Testing at the unit and a nonzero middle row uses four
 dimensions of the dual physical span. -/

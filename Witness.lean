@@ -1,5 +1,9 @@
-import Quadratic
-import Mathlib.LinearAlgebra.Matrix.Dual
+module
+
+public import Quadratic
+public import Mathlib.LinearAlgebra.Matrix.Dual
+
+@[expose] public section
 
 /-! Any two nonzero full multiplier words have intersecting supports.
 Otherwise the products with the twelve-dimensional second space would

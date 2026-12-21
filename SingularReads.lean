@@ -1,5 +1,9 @@
-import RawCenter
-import AlongPoint
+module
+
+public import RawCenter
+public import AlongPoint
+
+@[expose] public section
 
 /-! Read the defects of a fixed full column on one active label. -/
 namespace Moving39

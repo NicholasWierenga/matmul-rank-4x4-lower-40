@@ -1,4 +1,8 @@
-import SymmetricLimit
+module
+
+public import SymmetricLimit
+
+@[expose] public section
 
 /-! If the second conductor has dimension at most seven,
 a vanishing projected first family would force too small a

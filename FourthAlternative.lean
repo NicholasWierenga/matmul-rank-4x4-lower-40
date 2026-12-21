@@ -1,4 +1,8 @@
-import SevenFamily
+module
+
+public import SevenFamily
+
+@[expose] public section
 
 /-! A nonzero rank-one correction gives a fixed fourth map. -/
 namespace Length39.Section

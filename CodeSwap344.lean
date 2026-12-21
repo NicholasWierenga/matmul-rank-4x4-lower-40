@@ -1,4 +1,8 @@
-import CodeBounds344
+module
+
+public import CodeBounds344
+
+@[expose] public section
 
 /-! Transferring a common coordinate shift through the two
 reconstruction identities. -/

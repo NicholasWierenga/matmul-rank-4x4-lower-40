@@ -1,5 +1,9 @@
-import RowCode344
-import Triad344
+module
+
+public import RowCode344
+public import Triad344
+
+@[expose] public section
 
 /-! At most two labels vanish on the whole argument plane. Their
 second coefficient rows lie in the removed line. -/

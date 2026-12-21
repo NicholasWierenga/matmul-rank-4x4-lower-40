@@ -1,5 +1,9 @@
-import HankelSpace40
-import FormRelations40
+module
+
+public import HankelSpace40
+public import FormRelations40
+
+@[expose] public section
 
 /-! The six anti-diagonals of a three-by-four Hankel matrix give
 quintic moments. Its symmetric prolongations have eight moments,

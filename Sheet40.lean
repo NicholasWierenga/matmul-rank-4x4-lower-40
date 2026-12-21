@@ -1,4 +1,9 @@
-import SheetBase40
+module
+
+public import SheetBase40
+
+@[expose] public section
+
 namespace Length39.Small
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 High39 Three SixLimit
 noncomputable section

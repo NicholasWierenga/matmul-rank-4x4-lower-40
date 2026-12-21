@@ -1,4 +1,8 @@
-import HighBounds344
+module
+
+public import HighBounds344
+
+@[expose] public section
 
 /-! Every nonzero simple test has at least six active labels. -/
 namespace Rect33

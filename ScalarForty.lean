@@ -1,4 +1,8 @@
-import RankBridge40
+module
+
+public import RankBridge40
+
+@[expose] public section
 
 /-! It suffices to work over uncountable algebraically closed fields.
 This purely algebraic extension avoids any analytic assumptions about the base. -/

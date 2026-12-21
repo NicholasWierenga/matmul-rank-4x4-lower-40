@@ -1,4 +1,8 @@
-import ChartPlanes39
+module
+
+public import ChartPlanes39
+
+@[expose] public section
 
 /-! At dual dimension 26 there can be only one independent
 kernel word supported on the zero set of a multiplier. -/

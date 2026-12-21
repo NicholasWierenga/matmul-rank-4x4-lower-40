@@ -1,4 +1,8 @@
-import FourFlags40
+module
+
+public import FourFlags40
+
+@[expose] public section
 
 /-! A family of five or more independent pure defects, with no
 common kernel, has constant values if its span has dimension at most

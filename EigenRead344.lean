@@ -1,4 +1,8 @@
-import NoGlobal344
+module
+
+public import NoGlobal344
+
+@[expose] public section
 
 /-! Evaluate a physical test at its leading row, then reconstruct
 against any two dual rows on the other sides. -/

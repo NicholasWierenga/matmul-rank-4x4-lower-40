@@ -1,9 +1,13 @@
-import ReductionForty
-import OneGlobal40
-import AxisPlane40
-import Stationary40
-import Steep40
-import PoleFlat40
+module
+
+public import ReductionForty
+public import OneGlobal40
+public import AxisPlane40
+public import Stationary40
+public import Steep40
+public import PoleFlat40
+
+@[expose] public section
 
 /-! The exact rank of four-by-four complex matrix multiplication is at least 40. -/
 

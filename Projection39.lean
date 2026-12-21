@@ -1,4 +1,8 @@
-import MatchTwo39
+module
+
+public import MatchTwo39
+
+@[expose] public section
 
 /-! The full second tests project into any space containing
 the base if its projection has dimension at most two, or

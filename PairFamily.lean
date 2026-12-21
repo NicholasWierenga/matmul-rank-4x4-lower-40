@@ -1,5 +1,9 @@
-import Decode
-import Discrepancy
+module
+
+public import Decode
+public import Discrepancy
+
+@[expose] public section
 
 /-! The eight-dimensional hyperplane of tests in the last step
 comes from two sources. If there are only four full tests, the

@@ -1,5 +1,9 @@
-import Projection39
-import Masked39
+module
+
+public import Projection39
+public import Masked39
+
+@[expose] public section
 
 /-! Expansion by all live second tests doubles the dimension
 at most, provided each large class has at most four labels. -/

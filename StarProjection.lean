@@ -1,5 +1,9 @@
-import SupportLabels
-import FullEvaluation
+module
+
+public import SupportLabels
+public import FullEvaluation
+
+@[expose] public section
 
 /-! When the full first-conductor dimensions are 3 and 6, projection
 retains the entire product space. An evaluation on the projected

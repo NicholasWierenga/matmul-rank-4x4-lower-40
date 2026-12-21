@@ -1,5 +1,9 @@
-import TwoRanks
-import SevenTests
+module
+
+public import TwoRanks
+public import SevenTests
+
+@[expose] public section
 
 /-! At a center containing a live bijective row and a rank-two
 row a simultaneous lift must already be full. This contradicts

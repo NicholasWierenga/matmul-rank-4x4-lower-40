@@ -1,5 +1,9 @@
-import Weight334
-import NoGraph334
+module
+
+public import Weight334
+public import NoGraph334
+
+@[expose] public section
 
 /-! The diagonal contraction produces a nonempty selected set. A
 zero off-diagonal contraction cannot have just one nonzero summand. -/

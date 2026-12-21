@@ -1,5 +1,9 @@
-import SharedRows
-import NoCommonBlock
+module
+
+public import SharedRows
+public import NoCommonBlock
+
+@[expose] public section
 
 /-! The fixed-space alternative contradicts the budget for
 symmetric maps of the projected family. -/

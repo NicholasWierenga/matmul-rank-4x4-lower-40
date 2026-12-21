@@ -1,5 +1,9 @@
-import NoLine334
-import Kill334
+module
+
+public import NoLine334
+public import Kill334
+
+@[expose] public section
 
 /-! When the parameter space has dimension four, two independent
 arguments cannot share a two-plane in their blocked spaces. -/

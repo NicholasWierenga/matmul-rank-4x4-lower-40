@@ -1,4 +1,8 @@
-import OneCorrection40
+module
+
+public import OneCorrection40
+
+@[expose] public section
 
 /-! Two independent full words require at least two physical maps. Some row evaluates the physical space with rank at least two. -/
 namespace Length39.Four

@@ -1,4 +1,8 @@
-import OutputControl
+module
+
+public import OutputControl
+
+@[expose] public section
 
 /-! When the output on the lifted space is nonzero, the part that
 answers only in a fixed row direction has dimension at most thirteen. -/

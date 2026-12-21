@@ -1,5 +1,9 @@
-import MovingFrame
-import Track
+module
+
+public import MovingFrame
+public import Track
+
+@[expose] public section
 
 /-! Polynomial coordinates of the normalized frame transition. -/
 namespace Rank39

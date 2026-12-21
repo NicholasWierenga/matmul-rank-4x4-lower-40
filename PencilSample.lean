@@ -1,5 +1,9 @@
-import HankelCurve
-import PropagationRows
+module
+
+public import HankelCurve
+public import PropagationRows
+
+@[expose] public section
 
 /-! Six sample coordinates identify the full physical space. -/
 namespace Square39

@@ -1,4 +1,8 @@
-import HankelRows
+module
+
+public import HankelRows
+
+@[expose] public section
 
 /-! Six readings determine every common symmetrizer. -/
 namespace Square39

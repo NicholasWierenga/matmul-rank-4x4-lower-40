@@ -1,5 +1,9 @@
-import Bracket
-import PlaneFill
+module
+
+public import Bracket
+public import PlaneFill
+
+@[expose] public section
 
 /-! When the distinguished kernel response has rank three, two
 charts have identical operators along their common directions.

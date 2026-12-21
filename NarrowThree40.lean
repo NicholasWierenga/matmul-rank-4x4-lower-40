@@ -1,5 +1,9 @@
-import ChartNoRow40
-import SimpleSignal40
+module
+
+public import ChartNoRow40
+public import SimpleSignal40
+
+@[expose] public section
 
 /-! On a generic section of a full three-space without a rank-one member, the projected first conductor spans exactly the three symmetrizers. -/
 namespace Length39.Four.Relations

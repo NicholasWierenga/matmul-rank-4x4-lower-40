@@ -1,4 +1,8 @@
-import Label344
+module
+
+public import Label344
+
+@[expose] public section
 
 /-! At labels in a given direction all diagonal coefficients are
 proportional. If the direction is pure they vanish. -/

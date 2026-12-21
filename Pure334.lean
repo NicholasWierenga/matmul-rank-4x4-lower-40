@@ -1,4 +1,8 @@
-import Injection334
+module
+
+public import Injection334
+
+@[expose] public section
 
 /-! In the codimension-one case, every compatible map times some
 nonzero row belongs to the physical second conductor. -/

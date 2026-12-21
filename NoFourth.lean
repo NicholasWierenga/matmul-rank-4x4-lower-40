@@ -1,4 +1,8 @@
-import ThreeMaps
+module
+
+public import ThreeMaps
+
+@[expose] public section
 
 /-! A family whose image modulo the full physical space has
 rank at most one must vanish there if its restriction remains

@@ -1,6 +1,10 @@
-import PlaneOpen344
-import RawResponse344
-import Light344
+module
+
+public import PlaneOpen344
+public import RawResponse344
+public import Light344
+
+@[expose] public section
 
 /-! Every nonempty polynomial open set contains a normalized
 window with second conductor dimension between four and six. -/

@@ -1,4 +1,8 @@
-import IndependentSupport
+module
+
+public import IndependentSupport
+
+@[expose] public section
 
 /-! Rule out full matrix modules with columns in a proper space.
 The projected and full stationarity calculations of the preceding

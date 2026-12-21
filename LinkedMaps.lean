@@ -1,5 +1,9 @@
-import LiftColumns
-import InjectiveRow
+module
+
+public import LiftColumns
+public import InjectiveRow
+
+@[expose] public section
 
 /-! Passing between restrictions to a hyperplane and the
 quotient by all simple maps with that hyperplane as kernel. -/

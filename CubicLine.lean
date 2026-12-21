@@ -1,4 +1,8 @@
-import FullReduction
+module
+
+public import FullReduction
+
+@[expose] public section
 
 /-! Specialize a trilinear identity along an affine line without
 dividing by small integers. -/

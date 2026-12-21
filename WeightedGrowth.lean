@@ -1,4 +1,8 @@
-import OrbitCode
+module
+
+public import OrbitCode
+
+@[expose] public section
 
 /-! A conic presentation of the three-dimensional factor
 then identifies its extremal product as a weighted evaluation code. -/

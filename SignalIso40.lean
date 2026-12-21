@@ -1,4 +1,8 @@
-import CommonSignal40
+module
+
+public import CommonSignal40
+
+@[expose] public section
 
 /-! A nonsingular symmetric family exists, and its rows span the three-dimensional space of symmetrizers. -/
 namespace Length39.Four.Relations

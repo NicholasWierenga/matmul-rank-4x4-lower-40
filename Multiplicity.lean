@@ -1,4 +1,8 @@
-import Ready
+module
+
+public import Ready
+
+@[expose] public section
 
 /-! Replace a repeated first coefficient by the four products for one
 rank-one input. Those four second coefficients are independent and

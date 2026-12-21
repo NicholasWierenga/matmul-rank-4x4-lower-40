@@ -1,5 +1,9 @@
-import SmallField40
-import FiveThreeOpen40
+module
+
+public import SmallField40
+public import FiveThreeOpen40
+
+@[expose] public section
 
 /-! A generic projected second conductor of dimension five has
 at least four full dimensions. -/

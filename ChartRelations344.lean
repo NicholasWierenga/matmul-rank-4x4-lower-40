@@ -1,4 +1,8 @@
-import ChartTrace344
+module
+
+public import ChartTrace344
+
+@[expose] public section
 
 /-! The two physical equations satisfied by every coefficient
 matrix, together with the predecessor condition on the conic. -/

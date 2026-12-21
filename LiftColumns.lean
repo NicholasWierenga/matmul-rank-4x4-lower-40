@@ -1,4 +1,8 @@
-import DefectSection
+module
+
+public import DefectSection
+
+@[expose] public section
 
 /-! Reading a column after a fixed defect lift gives a linear
 family of operators. The full physical space plus these maps

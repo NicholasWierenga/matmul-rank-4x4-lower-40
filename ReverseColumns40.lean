@@ -1,4 +1,8 @@
-import FourReadings
+module
+
+public import FourReadings
+
+@[expose] public section
 
 /-! The fixed column space has dimension at most the span of full row responses. -/
 namespace Length39.Four

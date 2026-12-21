@@ -1,4 +1,8 @@
-import OneGeneric40
+module
+
+public import OneGeneric40
+
+@[expose] public section
 
 /-! A normalized class meeting the exceptional column line has either
 independent second labels or only two labels. In the latter case the

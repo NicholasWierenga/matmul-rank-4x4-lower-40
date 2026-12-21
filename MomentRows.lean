@@ -1,4 +1,8 @@
-import HankelCurve
+module
+
+public import HankelCurve
+
+@[expose] public section
 
 /-! A linear row on the six samples which stays proportional to
 the cubic moment curve has a quadratic proportionality factor. -/

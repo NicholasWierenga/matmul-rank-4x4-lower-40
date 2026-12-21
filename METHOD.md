@@ -1,6 +1,6 @@
 # Proof guide for the bound of 40
 
-The theorem [`MatrixRankCertificate.exactLower40`](Solution.lean) rules out **every** exact complex decomposition with fewer than 40 terms. It places no restrictions on the ranks, supports, symmetries or fields of definition of individual coefficient arrays. It does not address border rank. The proof uses no numerical search or numerical certificate.
+The theorem [`MatrixRankCertificate.exactLower40`](Rank40Solution.lean) rules out **every** exact complex decomposition with fewer than 40 terms. It places no restrictions on the ranks, supports, symmetries or fields of definition of individual coefficient arrays. It does not address border rank. The proof uses no numerical search or numerical certificate.
 
 ## Reading the formal statement
 
@@ -59,4 +59,4 @@ Now take $α(h)=0$ and $p(w)=0$. Both $b$ and $b'$ kill $T_hw$. Applying the pre
 
 ## Dependencies and attribution
 
-The conductor method and formalization build on Andrey Ivanov's [MMRank](https://github.com/AIV5/mmrank21/tree/bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777). The proof uses the rectangular results of [YangBounds](https://github.com/Justus42/matmul-rank-n2m/tree/53e9608398bbeaaa7b9306d5b732f23ff6997171/lean). [The Lake manifest](lake-manifest.json) pins the dependency revisions. [source-map.json](source-map.json) records the development location of each proof module before assembly. The research and formalization used OpenAI Codex under human direction. A successful local check does not imply independent mathematical review or acceptance by Leaps in Bounds.
+The conductor method and formalization build on Andrey Ivanov's [MMRank](https://github.com/AIV5/mmrank21/tree/d61cecdb1893b34b582bf9ad34ba0e39385328a5). The proof uses the rectangular results of [YangBounds](https://github.com/Justus42/matmul-rank-n2m/tree/53e9608398bbeaaa7b9306d5b732f23ff6997171/lean). [The Lake manifest](lake-manifest.json) pins the dependency revisions. [source-map.json](source-map.json) records the development location of each proof module before assembly. The research and formalization used OpenAI Codex under human direction. A successful local check does not imply independent mathematical review or acceptance by Leaps in Bounds.

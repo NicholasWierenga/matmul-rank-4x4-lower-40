@@ -1,4 +1,8 @@
-import GlobalDefect
+module
+
+public import GlobalDefect
+
+@[expose] public section
 
 /-! On the three-space of centers through a live row the defects
 are linear in their center with a single common value space. -/

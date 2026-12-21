@@ -1,4 +1,8 @@
-import PairedPlanes40
+module
+
+public import PairedPlanes40
+
+@[expose] public section
 
 /-! A column of every represented product can be read by a linear decoder agreeing with the exact matrix on the base. -/
 namespace Length39.Four

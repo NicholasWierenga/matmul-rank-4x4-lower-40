@@ -1,4 +1,8 @@
-import SixDrop344
+module
+
+public import SixDrop344
+
+@[expose] public section
 
 /-! A whole plane of rank-two evaluations would impose joint
 symmetry on every test restricted to that plane. -/

@@ -1,4 +1,8 @@
-import Bound334
+module
+
+public import Bound334
+
+@[expose] public section
 
 /-! A rectangular analogue of the nonsingular-bilinear pencil bound.
 The observability argument generalizes the four-row proofs in IteratedRows,

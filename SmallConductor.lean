@@ -1,4 +1,8 @@
-import YGap
+module
+
+public import YGap
+
+@[expose] public section
 
 /-! If the second dimension is at most three and the symmetric
 families do not vanish on a plane, only the 5 by 6 case survives. -/

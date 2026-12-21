@@ -1,4 +1,8 @@
-import FourthAlternative
+module
+
+public import FourthAlternative
+
+@[expose] public section
 
 /-! A second use of the quotient ratio theorem for the
 three-dimensional full space on the variable seven branch. -/

@@ -1,4 +1,8 @@
-import HighBounds344
+module
+
+public import HighBounds344
+
+@[expose] public section
 
 /-! Ten quadratic monomials in four variables suffice to count
 a set separated by determinants of linear forms. -/

@@ -1,4 +1,8 @@
-import PointBox40
+module
+
+public import PointBox40
+
+@[expose] public section
 
 /-! Replace the correction vector by a point word. The adjusted tables evaluate in six dimensions at every nonzero row. -/
 namespace Length39.Four

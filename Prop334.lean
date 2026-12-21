@@ -1,4 +1,8 @@
-import Affine334
+module
+
+public import Affine334
+
+@[expose] public section
 
 /-! Three coincidences on a projective line determine one scalar
 multiple of the entire linear map. -/

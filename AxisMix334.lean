@@ -1,5 +1,9 @@
-import Mix334
-import Axis334
+module
+
+public import Mix334
+public import Axis334
+
+@[expose] public section
 
 /-! A rank-two pair on an axis gives a single linear dependence
 on the alternating test variable. The pencil parameter then maps

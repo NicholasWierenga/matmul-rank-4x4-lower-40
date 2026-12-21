@@ -1,5 +1,9 @@
-import NoDual26
-import NoThreeStrand40
+module
+
+public import NoDual26
+public import NoThreeStrand40
+
+@[expose] public section
 
 /-! If the projected column maps are obtained from full ones,
 then the dual tests must lose at least one dimension on this

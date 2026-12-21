@@ -1,4 +1,8 @@
-import TransposePencil
+module
+
+public import TransposePencil
+
+@[expose] public section
 
 /-! A cyclic vector in dimension three. -/
 namespace Square39

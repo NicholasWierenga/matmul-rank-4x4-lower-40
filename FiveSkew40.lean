@@ -1,5 +1,9 @@
-import FiveRowSpace40
-import PairedTest39
+module
+
+public import FiveRowSpace40
+public import PairedTest39
+
+@[expose] public section
 
 /-! A dependent row pair contributes three simple maps to the
 skew kernel. The support estimate limits their intersection with

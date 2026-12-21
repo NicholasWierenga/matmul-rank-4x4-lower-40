@@ -1,4 +1,8 @@
-import SixRowBudget40
+module
+
+public import SixRowBudget40
+
+@[expose] public section
 
 /-! The quotient argument from NextRank and ReadClass39 in
 dimension four. A common vanishing label leaves only one

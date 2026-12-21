@@ -1,8 +1,12 @@
-import NoDual26
-import NoDual27
-import ExactSix40
-import FreeLow40
-import SixRow40
+module
+
+public import NoDual26
+public import NoDual27
+public import ExactSix40
+public import FreeLow40
+public import SixRow40
+
+@[expose] public section
 
 /-! Completion of the six-dimensional branch. -/
 namespace Length39

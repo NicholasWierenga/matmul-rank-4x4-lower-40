@@ -1,4 +1,8 @@
-import Blocks
+module
+
+public import Blocks
+
+@[expose] public section
 
 /-! In pencil coordinates the two symmetry equations are the two
 overlapping symmetric three-by-three blocks of a Hankel matrix. -/

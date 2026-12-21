@@ -1,5 +1,9 @@
-import CodeIntersection
-import ScalarDirection
+module
+
+public import CodeIntersection
+public import ScalarDirection
+
+@[expose] public section
 
 /-! Exterior and interior support estimates for 31 labels in
 format (3,4,4), using the verified 26-product bound in format

@@ -1,5 +1,9 @@
-import Bound334
-import LargeZ
+module
+
+public import Bound334
+public import LargeZ
+
+@[expose] public section
 
 /-! At length 26 in format (3,3,4), the second conductor has dimension
 at most four. The three-dimensional column side changes the capacity

@@ -1,4 +1,8 @@
-import FullImage
+module
+
+public import FullImage
+
+@[expose] public section
 
 /-! Exact four by four matrix multiplication over every field needs
 at least 37 scalar multiplications of linear forms. -/

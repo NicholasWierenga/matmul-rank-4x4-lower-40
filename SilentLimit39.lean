@@ -1,4 +1,8 @@
-import Silent39
+module
+
+public import Silent39
+
+@[expose] public section
 
 /-! A projected first conductor with identically zero matrices
 has dimension at most one. Its own product support is ample,

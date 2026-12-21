@@ -1,5 +1,9 @@
-import Restore344
-import MMRank.RankOneHyperplanes
+module
+
+public import Restore344
+public import MMRank.RankOneHyperplanes
+
+@[expose] public section
 
 /-! Restoring an arbitrary number of scalar conditions on the
 three-by-four input costs at most three products per condition. -/

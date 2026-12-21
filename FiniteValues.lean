@@ -1,4 +1,8 @@
-import LabelPower
+module
+
+public import LabelPower
+
+@[expose] public section
 
 /-! A pointwise multiplier of a finite-dimensional code is an
 eigenvalue at every active coordinate. This gives a purely linear

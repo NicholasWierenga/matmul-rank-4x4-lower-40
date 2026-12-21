@@ -1,4 +1,8 @@
-import ExactColumn40
+module
+
+public import ExactColumn40
+
+@[expose] public section
 
 /-! Three redundant column directions are exactly the diagonal directions in the normalized gap. -/
 namespace Length39.Four

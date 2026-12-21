@@ -1,4 +1,8 @@
-import RegularFirst40
+module
+
+public import RegularFirst40
+
+@[expose] public section
 
 /-! Extending the commuting relations to every incident center in an open set. -/
 namespace Length39.Three

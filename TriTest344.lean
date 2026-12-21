@@ -1,4 +1,8 @@
-import ScaleLow344
+module
+
+public import ScaleLow344
+
+@[expose] public section
 
 /-! A three-linear test map from the first conductor. -/
 namespace Rect33.Low

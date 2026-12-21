@@ -1,5 +1,9 @@
-import CtrlFive40
-import FiveBlocked40
+module
+
+public import CtrlFive40
+public import FiveBlocked40
+
+@[expose] public section
 
 namespace Length39.FiveVar
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

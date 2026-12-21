@@ -1,5 +1,9 @@
-import Support
-import YangBounds.Transponiert444
+module
+
+public import Support
+public import YangBounds.Transponiert444
+
+@[expose] public section
 
 /-! Use Jeserigk's exact lower bound for the four by two by four format. -/
 namespace Projection44

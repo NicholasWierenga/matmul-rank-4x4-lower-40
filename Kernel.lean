@@ -1,4 +1,8 @@
-import StrongerChart
+module
+
+public import StrongerChart
+
+@[expose] public section
 
 /-! Projecting the first conductor families loses no dimensions. -/
 namespace Projection44
@@ -87,7 +91,11 @@ theorem small_radical (hη : η ≠ 0) (R : Test K) (hR : J*R=1)
   have hg := coordinate_product_growth_of_noZeroDivisors (M3 a η J) (B0 a η)
     (Submodule.one_le_finrank_iff.mp (by omega)) (Submodule.one_le_finrank_iff.mp (by omega))
     (fun _ hx => hnz _ (M_sub a η J hx))
-  have hc := finrank_product_add_le_of_orthogonal _ _ _ horth
+  -- Move the factor across the pairing, then count dimensions in the dual space.
+  have hc := Submodule.finrank_mono ((le_coordinateOrthogonal_mul_iff _ _ _).mpr horth)
+  rw [finrank_coordinateOrthogonal] at hc
+  have hambient := (M3 a η J * B0 a η).finrank_le
+  rw [Module.finrank_pi] at hambient
   have hs := Submodule.finrank_sup_add_finrank_inf_eq (radical a η J) a.toCoefficients.gamma.range
   rw [a.finrank_range_gamma,Fintype.card_fin] at hs
   omega

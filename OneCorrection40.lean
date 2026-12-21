@@ -1,4 +1,8 @@
-import TwoSections40
+module
+
+public import TwoSections40
+
+@[expose] public section
 
 /-! One common corrected column would force the conductor of a two-dimensional extension of the eight-dimensional core to have dimension at least eight. -/
 namespace Length39.Four

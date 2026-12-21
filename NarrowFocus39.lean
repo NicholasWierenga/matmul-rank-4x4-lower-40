@@ -1,4 +1,8 @@
-import ProjectedReadings
+module
+
+public import ProjectedReadings
+
+@[expose] public section
 
 /-! A rank increment of at most one forces all surviving zero
 labels onto an evaluated output line. -/

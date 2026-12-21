@@ -1,5 +1,9 @@
-import Evaluate344
-import Single344
+module
+
+public import Evaluate344
+public import Single344
+
+@[expose] public section
 
 /-! Evaluating at a single direction bounds the dimension of the full dual span. -/
 namespace Rect33

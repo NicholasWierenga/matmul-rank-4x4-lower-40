@@ -1,4 +1,8 @@
-import FlagProjective
+module
+
+public import FlagProjective
+
+@[expose] public section
 
 /-! At most four values in total. -/
 namespace High39

@@ -1,4 +1,8 @@
-import PairGrowth
+module
+
+public import PairGrowth
+
+@[expose] public section
 
 /-! In the dimension-eleven defect image, the exceptional
 three-dimensional value spaces coincide. -/

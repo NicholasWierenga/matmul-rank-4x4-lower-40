@@ -1,4 +1,8 @@
-import FiniteValues
+module
+
+public import FiniteValues
+
+@[expose] public section
 
 /-! Complete an injection into a square map by a fixed complement.
 A shear removes the upper-right block. -/

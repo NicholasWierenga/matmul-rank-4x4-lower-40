@@ -1,4 +1,8 @@
-import Rank38
+module
+
+public import Rank38
+
+@[expose] public section
 
 /-! A common eight-dimensional subcode of two generalized
 Reed–Solomon codes contains enough pairs differing by monomials. -/

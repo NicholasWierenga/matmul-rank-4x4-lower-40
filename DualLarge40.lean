@@ -1,4 +1,8 @@
-import DualGrowth40
+module
+
+public import DualGrowth40
+
+@[expose] public section
 
 /-! Transfer the projected kernel inequality to the full four directions. -/
 namespace Length39.DualGrowth

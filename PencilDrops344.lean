@@ -1,5 +1,9 @@
-import Mark344
-import EigenRange344
+module
+
+public import Mark344
+public import EigenRange344
+
+@[expose] public section
 
 /-! A line of the first plane carrying a square restriction of
 the response contributes the size of the pencil in simple drops. -/

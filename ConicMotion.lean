@@ -1,5 +1,9 @@
-import Secants
-import Columns39
+module
+
+public import Secants
+public import Columns39
+
+@[expose] public section
 
 /-! Matching parameters on two conics give a moving projective
 frame on at least 27 labels. -/

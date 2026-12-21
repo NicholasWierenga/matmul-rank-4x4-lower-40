@@ -1,5 +1,9 @@
-import NoGlobal344
-import ScaleLow344
+module
+
+public import NoGlobal344
+public import ScaleLow344
+
+@[expose] public section
 
 namespace Rect33.Low.Four
 open Matrix Module MMRank Projection44 Rank344 Rank39

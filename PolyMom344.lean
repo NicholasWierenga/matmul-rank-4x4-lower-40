@@ -1,4 +1,8 @@
-import Grid344
+module
+
+public import Grid344
+
+@[expose] public section
 
 /-! Every word in a six-term progression is a polynomial of degree
 at most five at each moment position. A quadratic comparison therefore

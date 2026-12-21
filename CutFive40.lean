@@ -1,5 +1,9 @@
-import VariableFour40
-import QuietTwo40
+module
+
+public import VariableFour40
+public import QuietTwo40
+
+@[expose] public section
 
 namespace Length39.FiveVar
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

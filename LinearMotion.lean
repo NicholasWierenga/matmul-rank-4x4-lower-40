@@ -1,4 +1,8 @@
-import ReduceFrame
+module
+
+public import ReduceFrame
+
+@[expose] public section
 
 /-! Linear transitions that move a projective configuration
 determine a single operator on all but three of its points. -/

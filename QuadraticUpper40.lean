@@ -1,5 +1,9 @@
-import NullPlane40
-import MovingChart40
+module
+
+public import NullPlane40
+public import MovingChart40
+
+@[expose] public section
 
 /-! A large subspace of the fifteen-dimensional quiet space gains at least three dimensions. -/
 namespace Length39.Null

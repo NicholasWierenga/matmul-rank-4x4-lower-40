@@ -1,4 +1,8 @@
-import ReadClass39
+module
+
+public import ReadClass39
+
+@[expose] public section
 
 /-! Any supported first-column direction must agree with each
 label direction if at most three labels lie outside that class. -/

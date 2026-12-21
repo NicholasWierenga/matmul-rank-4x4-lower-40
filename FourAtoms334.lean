@@ -1,5 +1,9 @@
-import FourGrowth334
-import MMRank.PointTestRecalibration
+module
+
+public import FourGrowth334
+public import MMRank.PointTestRecalibration
+
+@[expose] public section
 
 /-! Any 26-product formula for (3,3,4) over an algebraically closed
 field has at least four disjoint three-label atoms. No genericity or

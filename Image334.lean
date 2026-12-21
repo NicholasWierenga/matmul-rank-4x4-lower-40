@@ -1,4 +1,8 @@
-import Apply334
+module
+
+public import Apply334
+
+@[expose] public section
 
 /-! For every V two independent members D of the fixed pencil
 satisfy range(VD) = range(V). -/

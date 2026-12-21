@@ -1,4 +1,8 @@
-import FixedRatio
+module
+
+public import FixedRatio
+
+@[expose] public section
 
 /-! Rank bound on the corrected, global linear map. -/
 

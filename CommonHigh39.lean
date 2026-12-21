@@ -1,4 +1,8 @@
-import GenericSlice39
+module
+
+public import GenericSlice39
+
+@[expose] public section
 
 /-! The lifted constant-defect argument on two intersecting
 charts excludes n with z* in the narrow intermediate range. -/

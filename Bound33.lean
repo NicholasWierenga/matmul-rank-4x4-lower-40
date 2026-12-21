@@ -1,5 +1,9 @@
-import FourDone344
-import SixDone344
+module
+
+public import FourDone344
+public import SixDone344
+
+@[expose] public section
 
 /-! Exact multiplication of a three-by-four and a four-by-four matrix
 requires at least 33 products over any field of characteristic zero. -/

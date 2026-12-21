@@ -1,4 +1,8 @@
-import LineLimit40
+module
+
+public import LineLimit40
+
+@[expose] public section
 
 /-! Regard a column map through its family of scalar quadrics.
 The symmetry in the two arguments is valid also on projected hyperplanes. -/

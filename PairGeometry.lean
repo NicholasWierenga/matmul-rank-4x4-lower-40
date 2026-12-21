@@ -1,4 +1,8 @@
-import Rank37
+module
+
+public import Rank37
+
+@[expose] public section
 
 /-! Nonsingular two-direction families and the single row-reciprocity
 constraint satisfied by the first conductor. -/

@@ -1,4 +1,8 @@
-import CubicPin40
+module
+
+public import CubicPin40
+
+@[expose] public section
 
 /-! Two coprime cubics generate all forms of the required degrees.
 The rank conditions are used directly, without choosing a gcd. -/

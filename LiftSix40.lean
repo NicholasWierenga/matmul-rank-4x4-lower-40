@@ -1,6 +1,10 @@
-import Refined40
-import PencilCollapse
-import PhysicalRow40
+module
+
+public import Refined40
+public import PencilCollapse
+public import PhysicalRow40
+
+@[expose] public section
 
 namespace Length39.Small.LiftSix
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

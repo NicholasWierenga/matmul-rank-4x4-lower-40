@@ -1,5 +1,9 @@
-import CubicFit
-import CubicChange
+module
+
+public import CubicFit
+public import CubicChange
+
+@[expose] public section
 
 /-! Two reciprocal cubic fits force a projective linear change
 matching at least 23 of the 31 labels. -/

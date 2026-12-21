@@ -1,5 +1,9 @@
-import BlockedSpot
-import DiagonalCorrection
+module
+
+public import BlockedSpot
+public import DiagonalCorrection
+
+@[expose] public section
 
 /-! For each projected table and input column there is a nonzero
 test direction whose dual physical map lies in the combined space. -/

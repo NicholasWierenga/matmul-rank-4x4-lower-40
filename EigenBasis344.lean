@@ -1,4 +1,8 @@
-import OrbitStep344
+module
+
+public import OrbitStep344
+
+@[expose] public section
 
 /-! A cyclic operator with every left eigenfunctional nonzero
 on the corresponding eigenspace has a basis of distinct roots. -/

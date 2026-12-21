@@ -1,4 +1,8 @@
-import SeparatedDrop40
+module
+
+public import SeparatedDrop40
+
+@[expose] public section
 
 /-! Distinct defect lines make at least six lifts along a pencil of centers. On a live second row these lifts account for every evaluation at the rank drop. -/
 namespace Length39.Four

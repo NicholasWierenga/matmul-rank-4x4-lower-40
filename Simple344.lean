@@ -1,4 +1,8 @@
-import Budget344
+module
+
+public import Budget344
+
+@[expose] public section
 
 /-! Three supported tests with columns and rows in planes supply
 a nonzero simple test on every column direction of the first plane. -/

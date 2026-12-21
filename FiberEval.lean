@@ -1,5 +1,9 @@
-import EvaluationBound
-import CommonEigen
+module
+
+public import EvaluationBound
+public import CommonEigen
+
+@[expose] public section
 
 /-! When evaluation on the projected space has kernel of dimension
 at most one, the conductor has strictly smaller dimension. -/

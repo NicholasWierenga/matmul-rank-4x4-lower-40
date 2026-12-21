@@ -1,4 +1,8 @@
-import PlaneColumns40
+module
+
+public import PlaneColumns40
+
+@[expose] public section
 
 /-! A pair of linear families has constant kernel dimensions
 on a common nonempty open set. Apply this to the packed

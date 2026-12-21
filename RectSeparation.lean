@@ -1,6 +1,10 @@
-import RectMerge
-import RectWord
-import RectDirections
+module
+
+public import RectMerge
+public import RectWord
+public import RectDirections
+
+@[expose] public section
 
 /-! At equality, a repeated projected direction forces a repeated
 pair of inputs, contradicting the 31-product lower bound. -/

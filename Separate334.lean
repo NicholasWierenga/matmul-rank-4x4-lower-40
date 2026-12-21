@@ -1,4 +1,8 @@
-import Position334
+module
+
+public import Position334
+
+@[expose] public section
 
 /-! Any one of three last directions can be separated by a single
 column. Off the eighteen atom labels there are only eight equations

@@ -1,5 +1,9 @@
-import NoFlat40
-import NoFive40
+module
+
+public import NoFlat40
+public import NoFive40
+
+@[expose] public section
 
 /-! A nonscalar quotient of two full symmetrizers would act on the
 physical first product. Growth applied to kernel and image rules it out. -/

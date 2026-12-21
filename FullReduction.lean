@@ -1,5 +1,9 @@
-import ThinWindow
-import NoDouble
+module
+
+public import ThinWindow
+public import NoDouble
+
+@[expose] public section
 
 /-! On an open family of centers the full second conductor is
 nonzero. At projected dimension four it has exactly one dimension,

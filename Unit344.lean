@@ -1,4 +1,8 @@
-import Embedding344
+module
+
+public import Embedding344
+
+@[expose] public section
 
 /-! A nonzero row evaluation at the unit costs three dimensions. -/
 namespace Rect33

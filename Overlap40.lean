@@ -1,5 +1,9 @@
-import Incident40
-import LowFreedom40
+module
+
+public import Incident40
+public import LowFreedom40
+
+@[expose] public section
 
 /-! Differentiate the second chart while keeping its normal fixed.
 A row in the kernel of the projection to the first chart would yield

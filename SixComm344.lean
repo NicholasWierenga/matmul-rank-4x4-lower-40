@@ -1,5 +1,9 @@
-import TracePlane344
-import SixAction344
+module
+
+public import TracePlane344
+public import SixAction344
+
+@[expose] public section
 
 /-! The endomorphisms attached to the three-space commute. The
 argument avoids normal forms of pencils of binary quintics. -/

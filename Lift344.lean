@@ -1,4 +1,8 @@
-import CriticalSize344
+module
+
+public import CriticalSize344
+
+@[expose] public section
 
 /-! Symmetry gives a new rank-one functional on the product whose
 first factor annihilates every first word from the original column. -/

@@ -1,5 +1,9 @@
-import Apply334
-import Mathlib.LinearAlgebra.CrossProduct
+module
+
+public import Apply334
+public import Mathlib.LinearAlgebra.CrossProduct
+
+@[expose] public section
 
 /-! Alternating maps in dimension three are cross products, also
 in characteristic two. Nonzero ones have rank two. -/

@@ -1,5 +1,9 @@
-import Polar40
-import SecondAll40
+module
+
+public import Polar40
+public import SecondAll40
+
+@[expose] public section
 
 /-! Three full conductor words generating six physical tests force
 at least seven independent symmetric lifts. -/

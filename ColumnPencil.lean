@@ -1,4 +1,8 @@
-import ColumnFactor
+module
+
+public import ColumnFactor
+
+@[expose] public section
 
 /-! The one-dimensional alternative violates the crossed product
 rank bound. Thus the column family contains a regular pencil. -/

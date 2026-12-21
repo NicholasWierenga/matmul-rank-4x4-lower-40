@@ -1,4 +1,8 @@
-import DualFirst40
+module
+
+public import DualFirst40
+
+@[expose] public section
 
 /-!
 # Lower bounds on full physical columns

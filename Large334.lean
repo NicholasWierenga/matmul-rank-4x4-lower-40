@@ -1,4 +1,8 @@
-import RowBudget334
+module
+
+public import RowBudget334
+
+@[expose] public section
 
 /-! At z = 3, three last directions are independent by the row
 budget. Joint symmetry then gives three independent first directions

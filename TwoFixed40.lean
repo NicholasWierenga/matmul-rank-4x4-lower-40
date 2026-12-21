@@ -1,4 +1,8 @@
-import ThreeAlign40
+module
+
+public import ThreeAlign40
+
+@[expose] public section
 
 /-! A fixed three-space of physical maps drops rank on a hyperplane killing an active coordinate of the correction. This leaves room for fewer than eight dimensions of products. -/
 namespace Length39.Four

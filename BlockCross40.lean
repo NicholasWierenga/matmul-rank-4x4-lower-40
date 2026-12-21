@@ -1,5 +1,9 @@
-import FourValues40
-import Multiplicity39
+module
+
+public import FourValues40
+public import Multiplicity39
+
+@[expose] public section
 
 /-! A crossed rank bound for second words supported on rank-one first coefficients. -/
 namespace Length39.Four

@@ -1,4 +1,8 @@
-import Block344
+module
+
+public import Block344
+
+@[expose] public section
 
 /-! A two-dimensional space stable under coordinate multipliers
 is supported on the union of any two zero sets separating two

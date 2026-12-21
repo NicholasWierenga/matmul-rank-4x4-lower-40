@@ -1,4 +1,8 @@
-import PlaneFill
+module
+
+public import PlaneFill
+
+@[expose] public section
 
 /-! A linear extension of the projected operator fields would
 commute with a distinguished pair, an impossibility. -/

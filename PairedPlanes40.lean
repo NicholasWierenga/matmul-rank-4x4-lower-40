@@ -1,4 +1,8 @@
-import PlanesLift40
+module
+
+public import PlanesLift40
+
+@[expose] public section
 
 /-! Two distinct defects give nine independent words, with two scalar parameters decoding all of their products modulo the base. -/
 namespace Length39.Four

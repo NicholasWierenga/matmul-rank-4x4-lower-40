@@ -1,4 +1,8 @@
-import FirstRegular344
+module
+
+public import FirstRegular344
+
+@[expose] public section
 
 /-! The full second conductor injects into maps from the response
 span to the column hyperplane. -/

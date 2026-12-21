@@ -1,4 +1,8 @@
-import FixedGeneric40
+module
+
+public import FixedGeneric40
+
+@[expose] public section
 
 /-! The full system of three physical maps spans the whole output space. -/
 namespace Length39.Four.Relations

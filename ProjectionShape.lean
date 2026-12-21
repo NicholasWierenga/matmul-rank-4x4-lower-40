@@ -1,5 +1,9 @@
-import NoAnnihilator
-import PlaneAlternative
+module
+
+public import NoAnnihilator
+public import PlaneAlternative
+
+@[expose] public section
 
 /-! A three-space mapping to one fixed line would produce a
 nonzero second conductor element annihilating every projected row.

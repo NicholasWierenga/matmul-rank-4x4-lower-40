@@ -1,5 +1,9 @@
-import SixDiagonal344
-import SixSlots344
+module
+
+public import SixDiagonal344
+public import SixSlots344
+
+@[expose] public section
 
 /-! A blind vector recovers each first reading transverse to its
 root, using only the labels outside the conic. This conflicts

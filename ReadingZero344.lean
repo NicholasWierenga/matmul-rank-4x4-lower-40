@@ -1,4 +1,8 @@
-import RelationFive344
+module
+
+public import RelationFive344
+
+@[expose] public section
 
 /-! Each projected middle label has rank at most two. If every
 physical reading at its first plane vanishes, its rank is at most one. -/

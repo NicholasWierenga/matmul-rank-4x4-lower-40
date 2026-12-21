@@ -1,5 +1,9 @@
-import JumpFour39
-import SharpLines40
+module
+
+public import JumpFour39
+public import SharpLines40
+
+@[expose] public section
 
 /-! Rank growth along flags of centers, via the fibers of the defect
 operator in the case of four projected and at most two full dimensions. -/

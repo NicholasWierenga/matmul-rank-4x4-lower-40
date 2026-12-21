@@ -1,6 +1,10 @@
-import PlaneComponents40
-import RegularPoly40
-import RegularSparse40
+module
+
+public import PlaneComponents40
+public import RegularPoly40
+public import RegularSparse40
+
+@[expose] public section
 
 /-! A symmetric operator which maps a hyperplane to a line belongs to
 a pencil of two squares. We record an incidence bound for the hyperplanes

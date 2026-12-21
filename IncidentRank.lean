@@ -1,4 +1,8 @@
-import LocalLift
+module
+
+public import LocalLift
+
+@[expose] public section
 
 /-! At every nonzero center of the parameter plane, the lifted
 three-space and the full conductor give four independent words.

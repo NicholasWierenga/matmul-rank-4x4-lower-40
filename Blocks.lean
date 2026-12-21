@@ -1,4 +1,8 @@
-import PencilChain
+module
+
+public import PencilChain
+
+@[expose] public section
 
 /-! Coordinates for a pencil. -/
 namespace Square39

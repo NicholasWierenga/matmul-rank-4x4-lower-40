@@ -1,5 +1,9 @@
-import TestNine
-import PairFamily
+module
+
+public import TestNine
+public import PairFamily
+
+@[expose] public section
 
 /-! A single subspace of codimension at most one works on every
 row in the rank-two layer. -/

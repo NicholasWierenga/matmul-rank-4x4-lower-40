@@ -1,7 +1,11 @@
-import Defect344
-import PlaneNZ344
-import PlaneSeparate344
-import ManyWindows344
+module
+
+public import Defect344
+public import PlaneNZ344
+public import PlaneSeparate344
+public import ManyWindows344
+
+@[expose] public section
 
 /-! Choosing the second column and obtaining a contradiction to the
 crossed rank sum if every generic first column has high conductor. -/

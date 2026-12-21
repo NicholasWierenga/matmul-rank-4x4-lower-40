@@ -1,4 +1,8 @@
-import PointEnd40
+module
+
+public import PointEnd40
+
+@[expose] public section
 
 /-! With three full words and three fixed column maps, a projected fourth word must have a genuinely varying defect. -/
 namespace Length39.Four

@@ -1,5 +1,9 @@
-import ReadCap
-import BetaIndependent
+module
+
+public import ReadCap
+public import BetaIndependent
+
+@[expose] public section
 
 /-! All saturated components would be active and contain at
 most two labels, contrary to the length. -/

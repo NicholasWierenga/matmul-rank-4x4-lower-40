@@ -1,4 +1,8 @@
-import Injection334
+module
+
+public import Injection334
+
+@[expose] public section
 
 /-! The two-dimensional growing section contains no invariant line.
 It equals the whole kernel of evaluation at its annihilating argument. -/

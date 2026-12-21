@@ -1,6 +1,10 @@
-import Controlled
-import NoDiagonalCut
-import ThreeMeasurements
+module
+
+public import Controlled
+public import NoDiagonalCut
+public import ThreeMeasurements
+
+@[expose] public section
 
 /-! A generator in the combined space belongs to the readings
 alone. Its full matrix factors through the same five-space. -/

@@ -1,5 +1,9 @@
-import FreeCenter
-import NarrowSet
+module
+
+public import FreeCenter
+public import NarrowSet
+
+@[expose] public section
 
 /-! A hypothetical length-38 algorithm would therefore have
 exactly three full column maps. -/

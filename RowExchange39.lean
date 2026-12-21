@@ -1,4 +1,8 @@
-import Exchange39
+module
+
+public import Exchange39
+
+@[expose] public section
 
 /-! Each row of the decoded matrix imposes at most two
 constraints. The columns in that row kernel annihilate all

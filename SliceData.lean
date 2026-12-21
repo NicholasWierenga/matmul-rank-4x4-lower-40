@@ -1,4 +1,8 @@
-import PlaneBudget
+module
+
+public import PlaneBudget
+
+@[expose] public section
 
 /-! Two independent rows inside the projected row space. -/
 namespace Rank38

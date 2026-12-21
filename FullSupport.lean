@@ -1,5 +1,9 @@
-import Rank36
-import MMRank.StationaryConductorPlane
+module
+
+public import Rank36
+public import MMRank.StationaryConductorPlane
+
+@[expose] public section
 
 /-!
 Injectivity on tests supported on an independent set of first coefficients.

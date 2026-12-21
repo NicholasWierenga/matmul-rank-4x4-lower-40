@@ -1,4 +1,8 @@
-import FlatMoves40
+module
+
+public import FlatMoves40
+
+@[expose] public section
 
 /-! A second member with the same image would give a distinguished
 plane of arguments. On this plane each nonzero evaluation fills that

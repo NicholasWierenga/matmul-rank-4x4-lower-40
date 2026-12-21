@@ -1,4 +1,8 @@
-import ChartRank40
+module
+
+public import ChartRank40
+
+@[expose] public section
 
 /-!
 # A constant image at generic rank three

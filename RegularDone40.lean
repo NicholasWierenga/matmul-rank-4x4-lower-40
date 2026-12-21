@@ -1,4 +1,8 @@
-import RegularEdge40
+module
+
+public import RegularEdge40
+
+@[expose] public section
 
 /-! The defect forms fill the three-dimensional space. This forces a rank-three
 form into a space whose members have rank at most two. -/

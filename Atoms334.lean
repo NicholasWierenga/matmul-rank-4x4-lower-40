@@ -1,7 +1,11 @@
-import Cases334
-import MMRank.InvariantPhysicalAtoms
-import MMRank.ComponentStability
-import MMRank.ConductorComponentWords
+module
+
+public import Cases334
+public import MMRank.InvariantPhysicalAtoms
+public import MMRank.ComponentStability
+public import MMRank.ConductorComponentWords
+
+@[expose] public section
 
 /-! Turn invariant conductor sections into disjoint physical atoms
 using the sharp support estimate for the format (3,3,4). -/

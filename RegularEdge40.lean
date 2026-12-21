@@ -1,4 +1,8 @@
-import RegularImage40
+module
+
+public import RegularImage40
+
+@[expose] public section
 
 /-! The singular member of the defect pencil yields a family of symmetric forms. -/
 namespace Length39.Three

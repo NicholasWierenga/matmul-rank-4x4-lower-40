@@ -1,4 +1,8 @@
-import SixSpec344
+module
+
+public import SixSpec344
+
+@[expose] public section
 
 /-! The first matrices of a root pair have columns in its
 root direction. A blind vector isolates the pair in a reconstruction. -/

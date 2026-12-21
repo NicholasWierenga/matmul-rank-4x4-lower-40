@@ -1,4 +1,8 @@
-import BlockCross40
+module
+
+public import BlockCross40
+
+@[expose] public section
 
 /-! Counting the active classes of a quiet lifted space with small growth. -/
 namespace Length39.Four

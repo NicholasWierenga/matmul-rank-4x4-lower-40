@@ -1,4 +1,8 @@
-import CommonExchange39
+module
+
+public import CommonExchange39
+
+@[expose] public section
 
 /-! Exclude the remaining seven-dimensional branch at length 39. -/
 namespace Length39

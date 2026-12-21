@@ -1,4 +1,8 @@
-import RegularRank40
+module
+
+public import RegularRank40
+
+@[expose] public section
 
 /-! Dimension of the action on the joint kernel. Adapted from the TripleRead,
 Bracket and ThirdCenter arguments for the five-dimensional case. -/

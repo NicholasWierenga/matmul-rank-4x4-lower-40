@@ -1,4 +1,8 @@
-import DualColumns
+module
+
+public import DualColumns
+
+@[expose] public section
 
 /-! A one-dimensional column family would supply every product
 of a fixed injective column map with a row killing η. -/

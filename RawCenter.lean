@@ -1,4 +1,8 @@
-import Centers
+module
+
+public import Centers
+
+@[expose] public section
 
 /-! Work in the original coefficient coordinates while the
 projection and its scalar normalization vary. -/

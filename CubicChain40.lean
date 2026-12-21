@@ -1,4 +1,8 @@
-import CubicRepeated40
+module
+
+public import CubicRepeated40
+
+@[expose] public section
 
 /-! Three copies of a three-space inside a space of dimension
 at most ten. Compare the first two coordinate pairs of an

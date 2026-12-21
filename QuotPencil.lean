@@ -1,4 +1,8 @@
-import CommThree
+module
+
+public import CommThree
+
+@[expose] public section
 
 /-! A commuting family on a quotient still has an evaluation
 dropping two ranks. -/

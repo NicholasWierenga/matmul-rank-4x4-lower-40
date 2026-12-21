@@ -1,4 +1,8 @@
-import ProjectionShape
+module
+
+public import ProjectionShape
+
+@[expose] public section
 
 /-! A functional on a two-dimensional image can be represented by
 a single tensor factor whenever the source dimension exceeds the

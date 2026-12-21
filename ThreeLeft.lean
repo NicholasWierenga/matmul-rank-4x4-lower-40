@@ -1,6 +1,10 @@
-import TwoUnits
-import LiftRank
-import ComponentBound
+module
+
+public import TwoUnits
+public import LiftRank
+public import ComponentBound
+
+@[expose] public section
 
 /-! Common defects lift across the full four-dimensional row space.
 The resulting conductor is too large for the component bound. -/

@@ -1,6 +1,10 @@
-import Transverse
-import LinkedMaps
-import NinePool
+module
+
+public import Transverse
+public import LinkedMaps
+public import NinePool
+
+@[expose] public section
 
 /-! Application of the quotient ratio lemma. A nonzero rank-one
 correction would give a fixed fourth physical map. -/

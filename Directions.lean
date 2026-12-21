@@ -1,4 +1,8 @@
-import RowModel
+module
+
+public import RowModel
+
+@[expose] public section
 
 /-! The one-dimensional evaluation kernels on good rows give
 infinitely many distinct directions in the projected space. -/

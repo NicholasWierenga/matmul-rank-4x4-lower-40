@@ -1,5 +1,9 @@
-import OpenKernel
-import Captures
+module
+
+public import OpenKernel
+public import Captures
+
+@[expose] public section
 
 /-! A test for injectivity of evaluation on the joint symmetrizer,
 linear in the moving center and without a choice of basis on the

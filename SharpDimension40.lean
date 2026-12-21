@@ -1,5 +1,9 @@
-import FirstProduct40
-import ExtraProduct40
+module
+
+public import FirstProduct40
+public import ExtraProduct40
+
+@[expose] public section
 
 /-! A refinement of Projection44.strict_dimension when the annihilator loses one more dimension. -/
 namespace Length39.Small

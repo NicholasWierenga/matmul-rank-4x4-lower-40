@@ -1,4 +1,8 @@
-import NoCommonScalar
+module
+
+public import NoCommonScalar
+
+@[expose] public section
 
 /-! A hypothetical length-38 algorithm must have a generic
 projected second conductor of dimension at least six. -/

@@ -1,5 +1,9 @@
-import NoSharedImage
-import ImageTest
+module
+
+public import NoSharedImage
+public import ImageTest
+
+@[expose] public section
 
 /-! A chart with a plane of parameters sharing one blocked row
 either has a common blocked row or contains an injective response. -/

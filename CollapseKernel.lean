@@ -1,4 +1,8 @@
-import LargeKernel
+module
+
+public import LargeKernel
+
+@[expose] public section
 
 /-! The quotient by the common blocked plane would give a second
 rank-one family without a common kernel. Its image line contradicts

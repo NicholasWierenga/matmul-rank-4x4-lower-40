@@ -1,4 +1,8 @@
-import RectSupport
+module
+
+public import RectSupport
+
+@[expose] public section
 
 /-! Choose a generic evaluation so that a pair of first matrices
 with equal normalized evaluations must be equal. -/

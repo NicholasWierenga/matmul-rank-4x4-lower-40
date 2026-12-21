@@ -1,5 +1,9 @@
-import Rank38
-import Mathlib.RingTheory.EuclideanDomain
+module
+
+public import Rank38
+public import Mathlib.RingTheory.EuclideanDomain
+
+@[expose] public section
 
 /-! Elementary interpolation and reduction to coprime numerator
 and denominator. -/

@@ -1,5 +1,9 @@
-import FullSupport
-import RowKernel
+module
+
+public import FullSupport
+public import RowKernel
+
+@[expose] public section
 
 /-! Numerical restrictions on hypothetical formulas with 36 products. -/
 namespace Projection44

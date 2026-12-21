@@ -1,4 +1,8 @@
-import ZeroSupport39
+module
+
+public import ZeroSupport39
+
+@[expose] public section
 
 /-! In a five-dimensional full response, no more than three
 blocked labels can lie outside any chosen direction class. -/

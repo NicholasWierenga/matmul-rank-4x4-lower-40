@@ -1,5 +1,9 @@
-import ComponentPairs
-import OneException
+module
+
+public import ComponentPairs
+public import OneException
+
+@[expose] public section
 
 /-! Matching pairs suffice to force the prohibited four-dimensional
 answer on a row at a good center. -/

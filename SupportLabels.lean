@@ -1,4 +1,8 @@
-import FullOverlap
+module
+
+public import FullOverlap
+
+@[expose] public section
 
 /-! A support whose first matrices span the full space has at
 least eight distinct normalized evaluations. No minimality is needed. -/

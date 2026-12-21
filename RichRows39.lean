@@ -1,4 +1,8 @@
-import TwoRows39
+module
+
+public import TwoRows39
+
+@[expose] public section
 
 /-! Vary the incident rows inside the anchor hyperplane.
 Joint injectivity persists on an open set of centers. -/

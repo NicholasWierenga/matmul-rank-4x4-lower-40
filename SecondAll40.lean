@@ -1,6 +1,10 @@
-import Prolong40
-import FiveThree40
-import MovingChart40
+module
+
+public import Prolong40
+public import FiveThree40
+public import MovingChart40
+
+@[expose] public section
 
 /-! The physical span as a map on the three-dimensional hyperplane.
 Its kernel is the orthogonal of the first product. -/

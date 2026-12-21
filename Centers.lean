@@ -1,4 +1,8 @@
-import PencilRestriction
+module
+
+public import PencilRestriction
+
+@[expose] public section
 
 /-! A single polynomial certifies all the center conditions needed
 for the projected result, with term rescaling allowed to vary. -/

@@ -1,5 +1,9 @@
-import SelectTriple
-import OpenRank
+module
+
+public import SelectTriple
+public import OpenRank
+
+@[expose] public section
 
 /-! A high-rank label excludes a common plane on the generic
 hyperplane immediately. -/

@@ -1,4 +1,8 @@
-import ModuloDrop40
+module
+
+public import ModuloDrop40
+
+@[expose] public section
 
 /-! At each coordinate separately, choose a rank drop modulo the distinguished line. All words in the corresponding fixed line of matrices would then be supported on the point word. -/
 namespace Length39.Four

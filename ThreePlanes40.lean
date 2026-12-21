@@ -1,5 +1,9 @@
-import ActiveAll40
-import EqualityRead39
+module
+
+public import ActiveAll40
+public import EqualityRead39
+
+@[expose] public section
 
 /-!
 # Plane estimates for a three-dimensional second conductor

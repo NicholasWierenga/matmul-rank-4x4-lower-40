@@ -1,4 +1,8 @@
-import PlaneCode344
+module
+
+public import PlaneCode344
+
+@[expose] public section
 
 /-! Interchanging the two first directions. A conductor word
 whose first products are killed by both columns also gives words

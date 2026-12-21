@@ -1,5 +1,9 @@
-import Three334
-import MMRank.PhysicalAtomResidual
+module
+
+public import Three334
+public import MMRank.PhysicalAtomResidual
+
+@[expose] public section
 
 /-! A row plane of the V coefficients cannot contain all nine labels
 of three disjoint atoms. The tests supported on a union of atom groups

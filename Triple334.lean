@@ -1,4 +1,8 @@
-import Free334
+module
+
+public import Free334
+
+@[expose] public section
 
 /-! At z = 4 any two distinct atom word maps have kernels meeting
 in dimension at most one. Consequently any three last directions are

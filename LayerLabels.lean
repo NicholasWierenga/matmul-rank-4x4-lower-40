@@ -1,5 +1,9 @@
-import BlockedSmall
-import InactiveCount
+module
+
+public import BlockedSmall
+public import InactiveCount
+
+@[expose] public section
 
 /-! Two independent rows in the layer are available at each
 individual label. Their response kernels meet in at most a line. -/

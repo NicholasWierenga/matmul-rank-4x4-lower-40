@@ -1,5 +1,9 @@
-import NoModule
-import Ternary
+module
+
+public import NoModule
+public import Ternary
+
+@[expose] public section
 
 /-! The projected symmetric families place strong restrictions on a
 second conductor of dimension seven or more. -/

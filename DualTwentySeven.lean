@@ -1,7 +1,11 @@
-import OneAxis39
-import OneLine39
-import EqualityRead39
-import FullFive39
+module
+
+public import OneAxis39
+public import OneLine39
+public import EqualityRead39
+public import FullFive39
+
+@[expose] public section
 
 /-! If five full response values coexist with seven conductor
 dimensions, the full dual budget must be exhausted. -/

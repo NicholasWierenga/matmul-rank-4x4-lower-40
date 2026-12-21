@@ -1,14 +1,18 @@
-import AtMostFour40
-import QuadraticLower40
-import LowFive40
-import CommonLift40
-import RegularDone40
-import NoPositive40
-import NoFourWide40
-import ThreeFull40
-import OneGeneric40
-import Bound33
-import ScalarForty
+module
+
+public import AtMostFour40
+public import QuadraticLower40
+public import LowFive40
+public import CommonLift40
+public import RegularDone40
+public import NoPositive40
+public import NoFourWide40
+public import ThreeFull40
+public import OneGeneric40
+public import Bound33
+public import ScalarForty
+
+@[expose] public section
 
 /-! Choose one column on which all the needed open conditions hold.
 The differential argument also prescribes derivatives at this column. -/

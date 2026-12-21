@@ -1,4 +1,8 @@
-import SevenRatios
+module
+
+public import SevenRatios
+
+@[expose] public section
 
 /-! A fixed four-dimensional extension exists. If the ratio
 corrections all vanish modulo the full three-space, the surviving

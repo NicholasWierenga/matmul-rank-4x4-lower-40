@@ -1,4 +1,8 @@
-import FlagSteps
+module
+
+public import FlagSteps
+
+@[expose] public section
 
 /-! A codimension bound forces two-dimensional sets of centers
 to have at most two dimensions of values. -/

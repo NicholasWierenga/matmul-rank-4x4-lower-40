@@ -1,4 +1,8 @@
-import SamePoint
+module
+
+public import SamePoint
+
+@[expose] public section
 
 /-! A generic chart has no rank-two row whenever the full
 conductor has dimension at least six. -/

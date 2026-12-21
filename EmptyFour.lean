@@ -1,4 +1,8 @@
-import AfterEqual
+module
+
+public import AfterEqual
+
+@[expose] public section
 
 /-! Even four labels cannot support a nonzero simple third test.
 Equality in the first span count would put all four coefficient

@@ -1,4 +1,8 @@
-import AmpleReady
+module
+
+public import AmpleReady
+
+@[expose] public section
 
 /-! Every subspace of the projected second conductor of dimension
 at least two grows by at least three. -/

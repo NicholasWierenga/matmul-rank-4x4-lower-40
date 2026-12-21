@@ -1,5 +1,9 @@
-import FourNoAxis40
-import FourMixed40
+module
+
+public import FourNoAxis40
+public import FourMixed40
+
+@[expose] public section
 
 /-! Twenty-six dual dimensions are necessary for four projected column maps. -/
 namespace Length39.Four

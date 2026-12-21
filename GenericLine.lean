@@ -1,4 +1,8 @@
-import ColumnMatch
+module
+
+public import ColumnMatch
+
+@[expose] public section
 
 /-! Choose a second point generically and retain infinitely many
 points of the affine line in the same polynomial open set. -/

@@ -1,5 +1,9 @@
-import Bracket
-import QuotPencil
+module
+
+public import Bracket
+public import QuotPencil
+
+@[expose] public section
 
 /-! Responses on the distinguished kernel generate at least a plane. -/
 namespace Five39

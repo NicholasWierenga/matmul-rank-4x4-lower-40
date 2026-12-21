@@ -1,5 +1,9 @@
-import TransferEval
-import RangeLower
+module
+
+public import TransferEval
+public import RangeLower
+
+@[expose] public section
 
 /-! Choose one physical row and preserve it while varying the
 incident center. -/

@@ -1,4 +1,8 @@
-import FullRankBound40
+module
+
+public import FullRankBound40
+
+@[expose] public section
 
 /-! At the equality product of dimensions four and two, singular
 symmetrizers force the entire physical product to miss a row direction. -/

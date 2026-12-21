@@ -1,4 +1,8 @@
-import OpenRank
+module
+
+public import OpenRank
+
+@[expose] public section
 
 /-! For three distinct planes spanning four dimensions there is
 a hyperplane meeting their three lines independently. -/

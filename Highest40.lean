@@ -1,4 +1,8 @@
-import InverseSize40
+module
+
+public import InverseSize40
+
+@[expose] public section
 
 /-! At a center maximizing the rank of the inverse-space equations, no injective inverse relation lands in the center hyperplane. -/
 namespace Length39.Four.Relations

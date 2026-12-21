@@ -1,5 +1,9 @@
-import SixShift344
-import Mathlib.Data.Set.Card.Arithmetic
+module
+
+public import SixShift344
+public import Mathlib.Data.Set.Card.Arithmetic
+
+@[expose] public section
 
 /-! Deleting any nonroot position from the pencil leaves enough
 tests to span the entire second matrix space. -/

@@ -1,4 +1,8 @@
-import SliceData
+module
+
+public import SliceData
+
+@[expose] public section
 
 /-! Puncturing the second conductor can be avoided by working with
 its two products in the original twelve-dimensional code. -/

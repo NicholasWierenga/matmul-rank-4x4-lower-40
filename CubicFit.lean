@@ -1,4 +1,8 @@
-import RationalFit
+module
+
+public import RationalFit
+
+@[expose] public section
 
 /-! Repeating the comparison for squares and cubes improves the
 degree bound and preserves the small exceptional set. -/

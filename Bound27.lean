@@ -1,4 +1,8 @@
-import Selection334
+module
+
+public import Selection334
+
+@[expose] public section
 
 /-! Every exact three-by-three by three-by-four bilinear multiplication
 algorithm over any field uses at least 27 products of linear forms. -/

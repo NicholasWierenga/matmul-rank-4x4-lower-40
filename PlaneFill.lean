@@ -1,6 +1,10 @@
-import Anchor
-import OperatorField
-import Centralizer
+module
+
+public import Anchor
+public import OperatorField
+public import Centralizer
+
+@[expose] public section
 
 /-! Scalar or vector identities on the incident hyperplanes
 extend by addition in each argument. -/

@@ -16,7 +16,7 @@ subDir = "lean"
 [[require]]
 name = "MMRank"
 git = "https://github.com/AIV5/mmrank21.git"
-rev = "bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777"
+rev = "d61cecdb1893b34b582bf9ad34ba0e39385328a5"
 
 [[lean_lib]]
 name = "MatrixRankCertificate"
@@ -1096,7 +1096,7 @@ roots = [
   "SmallImage344",
   "SmallOperator",
   "SmallPencils",
-  "Solution",
+  "Rank40Solution",
   "SpanningWords",
   "Split334",
   "SplitAgain",
@@ -1226,3 +1226,6 @@ roots = [
   "ZeroDimension40",
   "ZeroSupport39",
 ]
+
+[[lean_lib]]
+name = "Rank40Challenge"

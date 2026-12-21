@@ -1,4 +1,8 @@
-import FlagGrowth
+module
+
+public import FlagGrowth
+
+@[expose] public section
 
 /-! Adjoining a center to a flag. -/
 namespace High39

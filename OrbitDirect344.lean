@@ -1,5 +1,9 @@
-import OrbitPre344
-import Mathlib.Tactic.Module
+module
+
+public import OrbitPre344
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-! The first four translates of the predecessor form a direct
 sum. Remove one linear factor at each step. Repeated eigenvalues

@@ -1,4 +1,8 @@
-import NoPure344
+module
+
+public import NoPure344
+
+@[expose] public section
 
 /-! A five-dimensional conductor is a hyperplane in the space
 of column readings. Its defining functional induces an injective

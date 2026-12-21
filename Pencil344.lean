@@ -1,4 +1,8 @@
-import NoFixed344
+module
+
+public import NoFixed344
+
+@[expose] public section
 
 /-! Bounds on spaces of bilinear maps on a three-space whose
 evaluations have small kernel. -/

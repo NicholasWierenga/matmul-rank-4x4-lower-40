@@ -1,4 +1,8 @@
-import ProjectedFour39
+module
+
+public import ProjectedFour39
+
+@[expose] public section
 
 /-! A constant defect on an open family of centers, with the
 projected rank-four bound. -/

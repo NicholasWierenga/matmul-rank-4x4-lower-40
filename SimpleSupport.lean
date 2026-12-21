@@ -1,5 +1,9 @@
-import EigenColumn
-import PointCore
+module
+
+public import EigenColumn
+public import PointCore
+
+@[expose] public section
 
 /-! A simple eigenpair tests only the labels killed by its eigenvalue. -/
 namespace Square39

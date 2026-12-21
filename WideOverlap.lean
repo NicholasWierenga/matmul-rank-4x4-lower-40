@@ -1,4 +1,8 @@
-import FourPlanes
+module
+
+public import FourPlanes
+
+@[expose] public section
 
 /-! A support condition weaker than intersection of every pair of
 hyperplane complements. Here the complement of each hyperplane need

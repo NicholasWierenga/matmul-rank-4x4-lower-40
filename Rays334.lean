@@ -1,5 +1,9 @@
-import Uniform334
-import Cross334
+module
+
+public import Uniform334
+public import Cross334
+
+@[expose] public section
 
 /-! Treat the three coordinates as fixed linear maps of the
 normalizing column. -/

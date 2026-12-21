@@ -1,4 +1,8 @@
-import EightForcesSeven
+module
+
+public import EightForcesSeven
+
+@[expose] public section
 
 /-! A point word in the kernel of the output combination cannot
 be supported on a class of identical first coefficients. -/

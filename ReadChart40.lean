@@ -1,4 +1,8 @@
-import TightBound40
+module
+
+public import TightBound40
+
+@[expose] public section
 
 /-! Contract projected physical generators by any row in the
 normalizing hyperplane. -/

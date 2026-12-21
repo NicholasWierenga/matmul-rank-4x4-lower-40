@@ -1,4 +1,8 @@
-import Coordinates334
+module
+
+public import Coordinates334
+
+@[expose] public section
 
 /-! At z = 4, any two of the four atom word maps jointly give
 coordinates on the whole second conductor. -/

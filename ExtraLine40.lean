@@ -1,4 +1,8 @@
-import JumpFour39
+module
+
+public import JumpFour39
+
+@[expose] public section
 
 /-! A variant of the flag bounds with one additional dimension
 in the generated space. First isolate the projective case,

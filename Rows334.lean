@@ -1,5 +1,9 @@
-import Skew334
-import Image334
+module
+
+public import Skew334
+public import Image334
+
+@[expose] public section
 
 /-! For a rank-two second coefficient, the kernel of each full
 pencil restriction is orthogonal to all columns of the first

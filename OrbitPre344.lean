@@ -1,4 +1,8 @@
-import OrbitStep344
+module
+
+public import OrbitStep344
+
+@[expose] public section
 
 /-! The predecessor of a space avoiding invariant planes has
 injective restriction to every eigenfunctional of a cyclic operator. -/

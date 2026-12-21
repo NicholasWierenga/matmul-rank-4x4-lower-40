@@ -1,5 +1,9 @@
-import RowTwo344
-import TwoSlots344
+module
+
+public import RowTwo344
+public import TwoSlots344
+
+@[expose] public section
 
 /-! A first-conductor block with one row is impossible. Weighted
 first coefficients have a two-dimensional kernel. Its support is

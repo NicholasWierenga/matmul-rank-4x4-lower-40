@@ -1,4 +1,8 @@
-import NoTwoStar40
+module
+
+public import NoTwoStar40
+
+@[expose] public section
 
 /-! The remaining positive full conductor cases have only one full
 first-conductor direction. At the numerical boundary the

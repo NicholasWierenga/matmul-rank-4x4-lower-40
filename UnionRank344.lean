@@ -1,6 +1,10 @@
-import MultiRestore344
-import Dark344
-import PairGroups344
+module
+
+public import MultiRestore344
+public import Dark344
+public import PairGroups344
+
+@[expose] public section
 
 /-! Three overlapping supports. Equality requires exactly two common
 labels and four additional labels on each support. -/

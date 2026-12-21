@@ -1,7 +1,11 @@
-import PlaneCoordinates
-import PlaneEquality
-import PointBudget
-import SmallConductor
+module
+
+public import PlaneCoordinates
+public import PlaneEquality
+public import PointBudget
+public import SmallConductor
+
+@[expose] public section
 
 /-! Small second conductors exclude a plane in the kernel of every
 nonzero projected symmetric family. In particular the second

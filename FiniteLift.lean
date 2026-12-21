@@ -1,4 +1,8 @@
-import FiniteValues
+module
+
+public import FiniteValues
+
+@[expose] public section
 
 /-! Linear lifts of a pointwise product take only finitely many
 values, even if the parameter rows form an arbitrary subset. -/

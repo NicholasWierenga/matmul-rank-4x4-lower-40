@@ -1,5 +1,9 @@
-import Fifteen39
-import FreeSeven39
+module
+
+public import Fifteen39
+public import FreeSeven39
+
+@[expose] public section
 
 /-! Seven projected dimensions force a full decomposable word
 on a chart with at most fifteen dual-kernel dimensions. -/

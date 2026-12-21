@@ -1,4 +1,8 @@
-import NoFive40
+module
+
+public import NoFive40
+
+@[expose] public section
 
 /-! Physical rank one in the projected second column space means
 that every multiplier is represented by a common column map times a

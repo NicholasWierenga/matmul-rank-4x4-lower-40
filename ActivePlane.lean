@@ -1,4 +1,8 @@
-import RankOneImage
+module
+
+public import RankOneImage
+
+@[expose] public section
 
 /-! Any two independent joint symmetrizers evaluate independently
 at some row when there is no common blocked line. -/

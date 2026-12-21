@@ -1,5 +1,9 @@
-import ProductBox
-import ShortTwo
+module
+
+public import ProductBox
+public import ShortTwo
+
+@[expose] public section
 
 /-! The three surviving words contradict the two-dimensional
 conductor bound, closing the last numerical case. -/

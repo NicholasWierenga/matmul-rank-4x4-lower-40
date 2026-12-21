@@ -1,4 +1,8 @@
-import NoReading40
+module
+
+public import NoReading40
+
+@[expose] public section
 
 /-! On each free plane the output family is diagonal. Two
 different such planes span a complement to the original column. -/

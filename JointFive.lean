@@ -1,5 +1,9 @@
-import GoodFive
-import FiveDirections
+module
+
+public import GoodFive
+public import FiveDirections
+
+@[expose] public section
 
 /-! At a center of second dimension five the first conductor has
 dimension three. Its projected physical span is the entire joint

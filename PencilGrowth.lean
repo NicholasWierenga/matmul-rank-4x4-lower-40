@@ -1,5 +1,9 @@
-import ComplementSize
-import PencilLabels
+module
+
+public import ComplementSize
+public import PencilLabels
+
+@[expose] public section
 
 /-! A full-support first pencil grows by at least three under
 projected multiplication. -/

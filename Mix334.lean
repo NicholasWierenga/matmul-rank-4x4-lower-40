@@ -1,4 +1,8 @@
-import Balance334
+module
+
+public import Balance334
+
+@[expose] public section
 
 /-! Restrict sandwich reconstruction to alternating three-by-three
 matrices followed by an arbitrary column map. -/

@@ -1,4 +1,8 @@
-import SimpleAxis40
+module
+
+public import SimpleAxis40
+
+@[expose] public section
 
 /-! Three diagonal row readings cannot persist on the generic chart.
 The derivative of a missing off-diagonal entry forces a second

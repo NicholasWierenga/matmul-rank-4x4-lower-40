@@ -1,4 +1,8 @@
-import NinePool
+module
+
+public import NinePool
+
+@[expose] public section
 
 /-! In a one-dimensional extension of a no-zero-divisor code,
 growth at most two permits only two conductor dimensions. -/

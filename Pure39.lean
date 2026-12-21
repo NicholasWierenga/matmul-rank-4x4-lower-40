@@ -1,5 +1,9 @@
-import Tables39
-import DropTwo39
+module
+
+public import Tables39
+public import DropTwo39
+
+@[expose] public section
 
 /-! Quotient the twelve-dimensional ambient space by the represented
 tables. Pure tables in the kernel of the resulting pencil come from

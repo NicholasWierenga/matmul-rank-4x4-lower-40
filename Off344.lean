@@ -1,4 +1,8 @@
-import Five344
+module
+
+public import Five344
+
+@[expose] public section
 
 /-! Off the active first labels, all rows of the supported tests
 lie in a single kernel line. Two such tests would force the full first plane. -/

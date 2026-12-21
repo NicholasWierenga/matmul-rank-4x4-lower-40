@@ -1,10 +1,14 @@
-import VanishFull40
-import NoDual26
-import NoDual27
-import HankelRows
-import NoSharedImage
-import Seventeen40
-import StarNozero40
+module
+
+public import VanishFull40
+public import NoDual26
+public import NoDual27
+public import HankelRows
+public import NoSharedImage
+public import Seventeen40
+public import StarNozero40
+
+@[expose] public section
 
 namespace Length39.Four.Relations.Global
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

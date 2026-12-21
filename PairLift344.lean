@@ -1,4 +1,8 @@
-import NoFive344
+module
+
+public import NoFive344
+
+@[expose] public section
 
 /-! A reading of rank one on a generic column hyperplane has the
 same image on the whole space. The rank on each single row is at most two. -/

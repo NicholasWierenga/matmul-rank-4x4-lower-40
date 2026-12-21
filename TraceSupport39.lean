@@ -1,5 +1,9 @@
-import TestSupport39
-import OutputLine39
+module
+
+public import TestSupport39
+public import OutputLine39
+
+@[expose] public section
 
 /-! At projected equality, a line of evaluated output columns
 among the zero labels contains at most three labels. -/

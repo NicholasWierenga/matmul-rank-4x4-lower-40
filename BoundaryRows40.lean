@@ -1,4 +1,8 @@
-import StarNozero40
+module
+
+public import StarNozero40
+
+@[expose] public section
 
 /-! Full first-product rows cannot be confined to a single line.
 Consequently a generic chart retains the full product. -/

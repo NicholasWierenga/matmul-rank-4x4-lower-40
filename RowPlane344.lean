@@ -1,5 +1,9 @@
-import QuotientRead344
-import Lost344
+module
+
+public import QuotientRead344
+public import Lost344
+
+@[expose] public section
 
 /-! A common kernel row over a two-dimensional argument plane. -/
 namespace Rect33.Eighteen

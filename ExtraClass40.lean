@@ -1,4 +1,8 @@
-import QuietCross40
+module
+
+public import QuietCross40
+
+@[expose] public section
 
 /-!
 # Two disjoint blocks

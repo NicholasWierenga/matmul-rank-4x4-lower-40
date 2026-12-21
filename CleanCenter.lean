@@ -1,4 +1,8 @@
-import FullReduction
+module
+
+public import FullReduction
+
+@[expose] public section
 
 /-! A generic projection cannot add a new row tensor along the
 single full column. -/

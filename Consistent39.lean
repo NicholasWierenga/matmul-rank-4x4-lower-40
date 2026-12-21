@@ -1,5 +1,9 @@
-import Compatible39
-import RichRows39
+module
+
+public import Compatible39
+public import RichRows39
+
+@[expose] public section
 
 /-! Lifted column readings admit fixed corrections whenever the
 projected family is fixed. A partial inverse chooses all corrections

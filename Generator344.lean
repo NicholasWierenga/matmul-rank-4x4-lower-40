@@ -1,4 +1,8 @@
-import WBudget344
+module
+
+public import WBudget344
+
+@[expose] public section
 
 /-! The generators through any drop are independent, and each is a reading
 plus a diagonal map. -/

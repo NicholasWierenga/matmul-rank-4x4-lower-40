@@ -1,5 +1,9 @@
-import SixRequired
-import Mathlib.RingTheory.Finiteness.Subalgebra
+module
+
+public import SixRequired
+public import Mathlib.RingTheory.Finiteness.Subalgebra
+
+@[expose] public section
 
 /-! If the columns active at every vector span a code A, any
 pointwise quotient by the label forms acts on the d-th power of

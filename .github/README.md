@@ -1,5 +1,7 @@
 # At least 40 products for 4 × 4 matrix multiplication
 
+**Verification branch.** See the [branch guide](../README.md), [independent statement](../Rank40Challenge.lean) and [proved theorem](../Rank40Solution.lean) for the Palomar-compatible layout. The links and checkout instructions below refer to the original proof.
+
 **Every exact bilinear algorithm for multiplying two complex 4 × 4 matrices uses at least 40 products of linear forms.** Products can be reused across all the outputs. The theorem places no restriction on the ranks, symmetries, or supports of the coefficient matrices.
 
 [Read the written proof](https://github.com/NicholasWierenga/matmul-rank-4x4-lower-40/blob/main/proof/README.md) · [Download the 74-page PDF](https://github.com/NicholasWierenga/matmul-rank-4x4-lower-40/raw/main/proof/rank40.pdf) · [See the Lean theorem](https://github.com/NicholasWierenga/matmul-rank-4x4-lower-40/blob/99503fa14d84ca96aa90f45268038457992a8260/Solution.lean)
@@ -20,7 +22,7 @@ The key step is to vary a three-dimensional space of input directions. This forc
 
 The written chapters present the argument using cited lemmas and link to their Lean proofs. The complete formal derivation is in Lean. The exposition was added after the checked proof commit.
 
-## Reproducing the proof
+## Reproducing the original proof commit
 
 With Git, Python 3.10 or later and [elan](https://github.com/leanprover/elan), run the following in a fresh directory.
 

@@ -1,4 +1,8 @@
-import SinglePoint39
+module
+
+public import SinglePoint39
+
+@[expose] public section
 
 /-! Remove a point word by a linear projection commuting with
 all multipliers. The lost dimension is at most one. -/

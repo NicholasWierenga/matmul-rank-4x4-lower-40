@@ -1,6 +1,10 @@
-import LinePencil
-import ProjectionLine
-import ExtraOne
+module
+
+public import LinePencil
+public import ProjectionLine
+public import ExtraOne
+
+@[expose] public section
 
 /-! A blocked line is impossible when the projected first and
 second conductors have dimensions at least three and four. -/

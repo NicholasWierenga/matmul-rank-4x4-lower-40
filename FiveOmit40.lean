@@ -1,5 +1,9 @@
-import SupportedOne40
-import DualTwentySeven
+module
+
+public import SupportedOne40
+public import DualTwentySeven
+
+@[expose] public section
 
 /-! A supported direction takes at least five labels. On the
 zero set of a projected argument with three omissions, no

@@ -1,5 +1,9 @@
-import PencilInvariant
-import CyclicThree
+module
+
+public import PencilInvariant
+public import CyclicThree
+
+@[expose] public section
 
 /-! A change of basis yielding the overlapping left and right
 three-coordinate projections in dimension four. -/

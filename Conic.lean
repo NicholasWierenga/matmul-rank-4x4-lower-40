@@ -1,4 +1,8 @@
-import Shorten
+module
+
+public import Shorten
+
+@[expose] public section
 
 /-!
 The pencil obtained by shortening forces a conic on six active points.

@@ -1,6 +1,10 @@
-import Commuting40
-import Mathlib.LinearAlgebra.Trace
-import SymmetrySize40
+module
+
+public import Commuting40
+public import Mathlib.LinearAlgebra.Trace
+public import SymmetrySize40
+
+@[expose] public section
 
 /-! The image of a rank-one commutator is killed by the commutator after either of its generators acts once or twice. -/
 namespace Length39.Four.Relations

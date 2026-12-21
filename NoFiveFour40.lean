@@ -1,5 +1,9 @@
-import ChartStrand40
-import FiveThreeOpen40
+module
+
+public import ChartStrand40
+public import FiveThreeOpen40
+
+@[expose] public section
 
 /-! Elimination of a jump from four full second words to
 five projected ones. -/

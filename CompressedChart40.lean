@@ -1,5 +1,9 @@
-import ReadChart40
-import StripLimits40
+module
+
+public import ReadChart40
+public import StripLimits40
+
+@[expose] public section
 
 /-! A six-dimensional space filling each row needs more than two
 extra dimensions to accommodate a moving restriction kernel. -/

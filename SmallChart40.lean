@@ -1,5 +1,9 @@
-import RowSpan40
-import ScaleFirst40
+module
+
+public import RowSpan40
+public import ScaleFirst40
+
+@[expose] public section
 
 /-! A chart with both row-span and physical restriction estimates.
 All dimensions are for the rescaled formula, with a common centre. -/

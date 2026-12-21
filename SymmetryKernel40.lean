@@ -1,5 +1,9 @@
-import ConcurrentDrop40
-import FourReadings
+module
+
+public import ConcurrentDrop40
+public import FourReadings
+
+@[expose] public section
 
 /-! Two independent reciprocal relations on three maps would force a one-dimensional evaluation. -/
 namespace Length39.Four.Chart

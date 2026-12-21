@@ -1,4 +1,8 @@
-import ThreeCharts40
+module
+
+public import ThreeCharts40
+
+@[expose] public section
 
 /-! On a fixed system of three maps, a pair of rows detects all maps. The two-row compatibility argument then supplies a simultaneous correction for each section. -/
 namespace Length39.Four

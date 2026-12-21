@@ -1,6 +1,10 @@
-import EigenLabels
-import CoreZero
-import SkewSharp
+module
+
+public import EigenLabels
+public import CoreZero
+public import SkewSharp
+
+@[expose] public section
 
 /-! No plane can have product dimension at most fourteen at
 projected second dimension five. At fifteen with full support, its

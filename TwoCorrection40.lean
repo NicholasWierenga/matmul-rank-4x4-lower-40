@@ -1,4 +1,8 @@
-import RankOneError40
+module
+
+public import RankOneError40
+
+@[expose] public section
 
 /-! The quotient ratio lemma makes at least three columns correctable on each section, so some column independent of the normalization is correctable on both. -/
 namespace Length39.Four

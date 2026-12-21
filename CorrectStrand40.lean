@@ -1,5 +1,9 @@
-import CenterChange40
-import StrandSize40
+module
+
+public import CenterChange40
+public import StrandSize40
+
+@[expose] public section
 
 /-! One corrected word works for the entire inverse image of
 each defect direction with a three-dimensional center space. -/

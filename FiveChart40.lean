@@ -1,4 +1,8 @@
-import CleanRows40
+module
+
+public import CleanRows40
+
+@[expose] public section
 
 /-! The generic-chart rank bound in the case of four physical maps. -/
 namespace Length39

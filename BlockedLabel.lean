@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! A saturated blocked row controls the same row line of every
 coefficient whose coordinate vanishes there. -/

@@ -1,4 +1,8 @@
-import ExactSeven39
+module
+
+public import ExactSeven39
+
+@[expose] public section
 
 /-! At seven full dimensions, some good center admits no blocked
 plane. Every first-conductor pencil vanishes on that chart. -/

@@ -1,4 +1,8 @@
-import Axes40
+module
+
+public import Axes40
+
+@[expose] public section
 
 /-! Exact charts span the whole parameter space. Their existence forces exactly three full maps. -/
 namespace Length39.Four

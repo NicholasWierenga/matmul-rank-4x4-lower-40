@@ -1,5 +1,9 @@
-import Lift344
-import Transfer344
+module
+
+public import Lift344
+public import Transfer344
+
+@[expose] public section
 
 /-! Changing the first column within a fixed plane preserves the
 six-space, the shared second code and the simultaneous kernel. -/

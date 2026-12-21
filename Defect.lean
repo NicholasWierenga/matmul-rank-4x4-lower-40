@@ -1,4 +1,8 @@
-import OpenLine
+module
+
+public import OpenLine
+
+@[expose] public section
 
 /-! Rank-one components of a linear family of defects carried by
 a hyperplane. -/

@@ -1,6 +1,10 @@
-import Generic
-import YangBridge
-import MMRank.ReciprocalColumnSpace
+module
+
+public import Generic
+public import YangBridge
+public import MMRank.ReciprocalColumnSpace
+
+@[expose] public section
 
 /-!
 Stationarity after restriction to a three-plane. We transfer the reciprocal

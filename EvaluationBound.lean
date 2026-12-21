@@ -1,4 +1,8 @@
-import WideEvaluation
+module
+
+public import WideEvaluation
+
+@[expose] public section
 
 /-! Two independent generators can be killed by a common row. This
 improves the one-row count by two dimensions at that row. -/

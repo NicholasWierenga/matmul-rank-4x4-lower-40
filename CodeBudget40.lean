@@ -1,5 +1,9 @@
-import FixedCode40
-import FixedRowSpace40
+module
+
+public import FixedCode40
+public import FixedRowSpace40
+
+@[expose] public section
 
 /-! The projection onto tests killing the common row space accounts
 for dimensions beyond the separable part of the chart. -/

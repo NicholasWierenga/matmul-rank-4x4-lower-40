@@ -1,4 +1,8 @@
-import DirectionLift40
+module
+
+public import DirectionLift40
+
+@[expose] public section
 
 /-! On the two-dimensional space of directions annihilating a firm
 row, four evaluations force the same representing vector. -/

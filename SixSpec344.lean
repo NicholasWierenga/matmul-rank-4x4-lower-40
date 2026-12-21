@@ -1,5 +1,9 @@
-import RootPair344
-import EigenBasis344
+module
+
+public import RootPair344
+public import EigenBasis344
+
+@[expose] public section
 
 /-! The four eigendirections, test and dual coordinates, and their
 physical values at all arguments. -/

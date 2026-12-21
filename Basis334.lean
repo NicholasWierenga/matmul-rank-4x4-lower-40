@@ -1,4 +1,8 @@
-import Triple334
+module
+
+public import Triple334
+
+@[expose] public section
 
 /-! Every four distinct atoms have a basis of last directions.
 The pair of word maps attached to any two in the frame is an

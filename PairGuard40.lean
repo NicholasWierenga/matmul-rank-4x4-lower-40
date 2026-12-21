@@ -1,5 +1,9 @@
-import AtMostSix39
-import SharpLines40
+module
+
+public import AtMostSix39
+public import SharpLines40
+
+@[expose] public section
 
 /-! On a plane through a generic column, at most two middle
 labels vanish on all matrices killing the plane. A generic word

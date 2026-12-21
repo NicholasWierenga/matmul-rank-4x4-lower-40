@@ -1,4 +1,8 @@
-import CubicFinish40
+module
+
+public import CubicFinish40
+
+@[expose] public section
 
 /-! A full first conductor of dimension two with product dimension
 five is incompatible with two projected second words. -/

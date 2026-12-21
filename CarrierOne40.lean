@@ -1,4 +1,8 @@
-import BasisTwelve40
+module
+
+public import BasisTwelve40
+
+@[expose] public section
 
 /-! A singular test on one more coordinate has very few active basis
 coordinates. The inactive coordinates all have rows in the image of

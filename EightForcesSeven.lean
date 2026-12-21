@@ -1,4 +1,8 @@
-import AfterSeven
+module
+
+public import AfterSeven
+
+@[expose] public section
 
 /-! Equality in the defect count at projected dimension eight
 would confine all products of the four-dimensional space with

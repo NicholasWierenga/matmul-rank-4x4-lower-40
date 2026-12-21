@@ -1,4 +1,8 @@
-import Projected
+module
+
+public import Projected
+
+@[expose] public section
 
 /-! Choose the quotient so that a previously normalized word remains normalized.
 The center can avoid every proper evaluated span at once, as none of these spans

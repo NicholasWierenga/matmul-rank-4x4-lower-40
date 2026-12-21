@@ -1,4 +1,8 @@
-import MixedConic
+module
+
+public import MixedConic
+
+@[expose] public section
 
 /-! A quadratic equation with nonzero mixed coefficients becomes
 the standard conic by an explicit linear change in any characteristic. -/

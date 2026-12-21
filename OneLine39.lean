@@ -1,4 +1,8 @@
-import ImageFour39
+module
+
+public import ImageFour39
+
+@[expose] public section
 
 /-! If all blocked labels have the same direction, the readings
 force their output coefficients onto one column line. -/

@@ -1,5 +1,9 @@
-import Good334
-import Prop334
+module
+
+public import Good334
+public import Prop334
+
+@[expose] public section
 
 /-! Each alternating sandwich is a fixed scalar multiple of the
 reference pencil, modulo scalar matrices. The multiplier does not

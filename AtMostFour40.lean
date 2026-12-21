@@ -1,8 +1,12 @@
-import FiveThree40
-import FiveMaps40
-import FiveFour40
-import FiveFullFour40
-import NoFiveFour40
+module
+
+public import FiveThree40
+public import FiveMaps40
+public import FiveFour40
+public import FiveFullFour40
+public import NoFiveFour40
+
+@[expose] public section
 
 /-! The two large dimensions of the length-39 case are impossible. -/
 namespace Length39

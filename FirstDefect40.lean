@@ -1,6 +1,10 @@
-import RichFlags40
-import ScaleFirst40
-import DualFirst40
+module
+
+public import RichFlags40
+public import ScaleFirst40
+public import DualFirst40
+
+@[expose] public section
 
 /-! First-conductor defects before choosing a normalizing row. -/
 namespace Length39

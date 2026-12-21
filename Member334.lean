@@ -1,4 +1,8 @@
-import Eval334
+module
+
+public import Eval334
+
+@[expose] public section
 
 /-! A three-dimensional space of maps from four dimensions to two
 with a common plane in the kernel contains a surjective member.

@@ -1,4 +1,8 @@
-import CubicOrbit40
+module
+
+public import CubicOrbit40
+
+@[expose] public section
 
 /-! The projected product bound for the restricted full space,
 adapted from CodeBudget40. -/

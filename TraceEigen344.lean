@@ -1,5 +1,9 @@
-import TraceWord344
-import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+module
+
+public import TraceWord344
+public import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+
+@[expose] public section
 
 /-! A pair with a nonzero rank-one commutator has a common
 left eigenvector vanishing on the commutator range. -/

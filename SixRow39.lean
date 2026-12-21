@@ -1,4 +1,8 @@
-import OccupiedCode39
+module
+
+public import OccupiedCode39
+
+@[expose] public section
 
 /-! Some input on each chart evaluates the physical maps with
 rank at least three. Otherwise a two-dimensional cut would

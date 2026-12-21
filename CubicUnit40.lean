@@ -1,4 +1,8 @@
-import CubicRepeated40
+module
+
+public import CubicRepeated40
+
+@[expose] public section
 
 /-! Dividing by the unit modulo the quintic gives a perfect
 pairing on the two four-spaces. -/

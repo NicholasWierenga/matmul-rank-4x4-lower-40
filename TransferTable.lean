@@ -1,4 +1,8 @@
-import ExtraDirection
+module
+
+public import ExtraDirection
+
+@[expose] public section
 
 /-! On every regular chart the matrices from the projected
 conductor are readings of the full response. -/

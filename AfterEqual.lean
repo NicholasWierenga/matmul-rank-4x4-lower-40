@@ -1,5 +1,9 @@
-import AvoidCommon
-import PencilFaithful
+module
+
+public import AvoidCommon
+public import PencilFaithful
+
+@[expose] public section
 
 /-! A full second conductor of dimension at least six forces
 the generic projected second conductor to have dimension at least seven. -/

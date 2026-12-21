@@ -1,4 +1,8 @@
-import PlaneSignal40
+module
+
+public import PlaneSignal40
+
+@[expose] public section
 
 /-! The inactive labels have row rank one, with a possible exception
 at one evaluated direction. Count their total rank in the crossed map. -/

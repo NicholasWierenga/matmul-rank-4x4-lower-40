@@ -1,4 +1,8 @@
-import AtMostSix39
+module
+
+public import AtMostSix39
+
+@[expose] public section
 
 /-! At most one component has multiplier rank two. Among
 the ordinary components all large nonconstant classes share

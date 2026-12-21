@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! Equality in a three-by-two product excludes three distinct
 active evaluation directions on a line. -/

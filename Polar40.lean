@@ -1,7 +1,11 @@
-import Multiplicity39
-import CommonHigh39
-import Controlled
-import Direction
+module
+
+public import Multiplicity39
+public import CommonHigh39
+public import Controlled
+public import Direction
+
+@[expose] public section
 
 /-! Generic inverse images of the distinguished column distinguish
 all projectively different invertible second factors. -/

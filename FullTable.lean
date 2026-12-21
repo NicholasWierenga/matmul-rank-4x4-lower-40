@@ -1,4 +1,8 @@
-import AfterEqual
+module
+
+public import AfterEqual
+
+@[expose] public section
 
 /-! Represent full second tests by matrices on the span of the
 response values. -/

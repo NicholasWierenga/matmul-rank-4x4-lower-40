@@ -1,4 +1,8 @@
-import SameImage40
+module
+
+public import SameImage40
+
+@[expose] public section
 
 /-! Removing the two-dimensional full first conductor by a rank-two
 column map on a chart where its rank is preserved. -/

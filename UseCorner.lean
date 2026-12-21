@@ -1,4 +1,8 @@
-import Corner
+module
+
+public import Corner
+
+@[expose] public section
 
 /-! At every good center choose an evaluation row with all
 coefficients nonzero. -/

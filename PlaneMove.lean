@@ -1,4 +1,8 @@
-import Commute
+module
+
+public import Commute
+
+@[expose] public section
 
 /-! The same coordinate operator acts on all second tests over the
 two-dimensional slice, including those that need not extend. -/

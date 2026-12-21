@@ -1,5 +1,9 @@
-import Hessian40
-import RegularAlgebra40
+module
+
+public import Hessian40
+public import RegularAlgebra40
+
+@[expose] public section
 
 /-! Restrict the second words to a pair consisting of a simple and
 an invertible first evaluation. The pair then has at most three words. -/

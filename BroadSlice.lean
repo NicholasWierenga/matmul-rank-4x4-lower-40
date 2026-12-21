@@ -1,4 +1,8 @@
-import GrowthFour
+module
+
+public import GrowthFour
+
+@[expose] public section
 
 /-! An open set inside a three-space with all centers scaled by
 a fixed transverse row. -/

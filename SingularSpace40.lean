@@ -1,4 +1,8 @@
-import SingularTables40
+module
+
+public import SingularTables40
+
+@[expose] public section
 
 /-! A six-dimensional subspace of tables taking values in three columns contains a singular table. -/
 namespace Length39.Four

@@ -1,4 +1,8 @@
-import CubicUnit40
+module
+
+public import CubicUnit40
+
+@[expose] public section
 
 /-! A single cubic divisor suffices. No distinction according
 to root multiplicity is needed. -/

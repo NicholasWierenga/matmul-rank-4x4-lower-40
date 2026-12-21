@@ -1,5 +1,9 @@
-import Anchor334
-import Affine334
+module
+
+public import Anchor334
+public import Affine334
+
+@[expose] public section
 
 /-! Infinitely many pencil values of the reference label are
 full rank on the image plane and move at least one line there. -/

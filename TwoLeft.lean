@@ -1,5 +1,9 @@
-import AllBlocked
-import NoPencil
+module
+
+public import AllBlocked
+public import NoPencil
+
+@[expose] public section
 
 /-! The full response at dimension seven cannot kill a fixed
 nonzero row on a three-space. Transport the conclusion back to

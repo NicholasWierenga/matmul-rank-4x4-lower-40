@@ -1,4 +1,8 @@
-import RankOneImage
+module
+
+public import RankOneImage
+
+@[expose] public section
 
 /-! Constant rank two, split according to whether two kernels are
 complementary. In the complementary case every map has the same image. -/

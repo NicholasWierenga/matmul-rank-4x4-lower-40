@@ -1,4 +1,8 @@
-import FixedCode40
+module
+
+public import FixedCode40
+
+@[expose] public section
 
 /-! Enough distinct directions on the active support. -/
 namespace Length39.Small

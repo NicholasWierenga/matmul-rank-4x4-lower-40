@@ -1,4 +1,8 @@
-import DenseLow40
+module
+
+public import DenseLow40
+
+@[expose] public section
 
 /-! Evaluation of the five-dimensional chart has rank at least three
 at each nonzero row, and is surjective at some row. -/

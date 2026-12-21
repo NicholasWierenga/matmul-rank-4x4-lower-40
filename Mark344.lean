@@ -1,4 +1,8 @@
-import HighBounds344
+module
+
+public import HighBounds344
+
+@[expose] public section
 
 /-! Dual evaluations at a rank-three point. -/
 namespace Rect33.Five

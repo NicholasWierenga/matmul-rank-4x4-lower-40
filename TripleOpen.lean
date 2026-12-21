@@ -1,4 +1,8 @@
-import RetainThree
+module
+
+public import RetainThree
+
+@[expose] public section
 
 /-! Simultaneous lifting of relations involving up to three
 coordinates of the second code. -/

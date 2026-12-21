@@ -1,4 +1,8 @@
-import FiniteLift
+module
+
+public import FiniteLift
+
+@[expose] public section
 
 /-! All second matrices supported on a rank-two response are
 obtained from the six-dimensional full conductor. -/

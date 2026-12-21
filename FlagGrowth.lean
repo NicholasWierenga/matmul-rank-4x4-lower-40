@@ -1,4 +1,8 @@
-import LastPair
+module
+
+public import LastPair
+
+@[expose] public section
 
 /-! Rank growth along flags of centers, via the fibers of the defect
 operator. No parametrization of the line of values is needed. -/

@@ -1,5 +1,9 @@
-import ProductLower40
-import ProjectedNoZero40
+module
+
+public import ProductLower40
+public import ProjectedNoZero40
+
+@[expose] public section
 
 /-! Every nonzero first word determines a nonzero symmetric family. -/
 namespace Length39.Small

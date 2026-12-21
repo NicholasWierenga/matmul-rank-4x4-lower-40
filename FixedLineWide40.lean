@@ -1,7 +1,11 @@
-import NoFlatWide40
-import WideSingular40
-import CodeSupport40
-import SecondAll40
+module
+
+public import NoFlatWide40
+public import WideSingular40
+public import CodeSupport40
+public import SecondAll40
+
+@[expose] public section
 
 /-! No extension by a single word of a fixed-row test space
 can have four independent full conductor words. -/

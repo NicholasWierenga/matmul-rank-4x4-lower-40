@@ -1,4 +1,8 @@
-import HighBounds344
+module
+
+public import HighBounds344
+
+@[expose] public section
 
 /-! A square pencil whose singular kernels are simple has enough
 distinct singular directions. The induction runs inside one fixed space. -/

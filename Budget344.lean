@@ -1,5 +1,9 @@
-import Rectangular32
-import Bound27
+module
+
+public import Rectangular32
+public import Bound27
+
+@[expose] public section
 
 /-! Support budgets at length 32, using the proved lower bounds
 in dimensions (3,3,4), (2,4,4) and (2,3,4). -/

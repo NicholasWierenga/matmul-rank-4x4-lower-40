@@ -1,4 +1,8 @@
-import Balance334
+module
+
+public import Balance334
+
+@[expose] public section
 
 /-! For a label of joint ranks (2,2), the preimages of the second
 kernel are a single line. This is the normal of the first image plane. -/

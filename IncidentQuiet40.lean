@@ -1,4 +1,8 @@
-import IncidentDefect40
+module
+
+public import IncidentDefect40
+
+@[expose] public section
 
 /-! At a projected rank-two evaluation shared by a fixed system, the full answer of every lift vanishes. No degree classification of defect lines is needed. -/
 namespace Length39.Four

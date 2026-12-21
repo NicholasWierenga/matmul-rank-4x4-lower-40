@@ -1,6 +1,10 @@
-import Mathlib.LinearAlgebra.Trace
-import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import Mathlib.LinearAlgebra.Trace
+public import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+@[expose] public section
 
 /-! A rank-one commutator vanishes on the joint orbit of its image.
 A simultaneous eigenfunctional then cuts that orbit down to the requested dimension. -/

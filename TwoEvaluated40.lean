@@ -1,4 +1,8 @@
-import RestoreLine40
+module
+
+public import RestoreLine40
+
+@[expose] public section
 
 /-! With a supported column direction, a two-dimensional evaluation forces either a common column plane or proportionality modulo the supported line. -/
 namespace Length39.Four

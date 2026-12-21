@@ -1,5 +1,9 @@
-import MovingTable40
-import PencilImage40
+module
+
+public import MovingTable40
+public import PencilImage40
+
+@[expose] public section
 
 /-! Almost every second row through a fixed center shares its block image with the lifted table. -/
 namespace Length39.Four

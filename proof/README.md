@@ -59,4 +59,4 @@ The multiplier space $M$ has dimension three. The conductors $D,Z$ have dimensio
 11. [The three-dimensional case](three.md)
 12. [Completing the proof](conclusion.md)
 
-[Download the typeset proof](rank40.pdf) · [Formal theorem](../Solution.lean) · [Reproduction instructions](../README.md)
+[Download the typeset proof](rank40.pdf) · [Formal theorem](../Rank40Solution.lean) · [Reproduction instructions](../README.md)

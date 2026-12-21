@@ -1,5 +1,9 @@
-import PoleLeft40
-import NoSharedPlane40
+module
+
+public import PoleLeft40
+public import NoSharedPlane40
+
+@[expose] public section
 
 /-! Three moving rows and their common annihilator. -/
 namespace Length39.Four.Relations

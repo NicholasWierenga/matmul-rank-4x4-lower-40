@@ -1,4 +1,8 @@
-import RatioCoefficients
+module
+
+public import RatioCoefficients
+
+@[expose] public section
 
 /-! The rank-one condition modulo a moving space is read by a wedge.
 On any transverse slice the first three coefficients suffice. -/

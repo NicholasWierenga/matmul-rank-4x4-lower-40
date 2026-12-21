@@ -1,4 +1,8 @@
-import NoFixed344
+module
+
+public import NoFixed344
+
+@[expose] public section
 
 /-! If two independent diagonal readings occur, their joint map
 surjects onto two copies of the three-space. At dimension six this

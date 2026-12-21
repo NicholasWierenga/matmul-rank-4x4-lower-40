@@ -1,4 +1,8 @@
-import NoLine334
+module
+
+public import NoLine334
+
+@[expose] public section
 
 /-! Two independent second-conductor words cannot both kill a fixed
 two-plane of rows, provided there are five physical symmetrizers. -/

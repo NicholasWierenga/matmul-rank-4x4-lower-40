@@ -1,4 +1,8 @@
-import LineQuotient
+module
+
+public import LineQuotient
+
+@[expose] public section
 
 /-! A singular nonzero symmetrizer in the quotient forces all
 symmetrizers to kill the same plane. -/

@@ -1,4 +1,8 @@
-import LeapsInBounds.Statements.MatMulRank
+module
+
+public import LeapsInBounds.Statements.MatMulRank
+
+public section
 
 /-! This file is independent of the proof library. -/
 theorem MatrixRankCertificate.sameStatement40 :

@@ -1,4 +1,8 @@
-import TraceTerms40
+module
+
+public import TraceTerms40
+
+@[expose] public section
 
 /-! Two noncommuting operators whose commutator has rank one, together with the identity, span a three-space. -/
 namespace Length39.Four.Relations

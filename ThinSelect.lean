@@ -1,4 +1,8 @@
-import InactiveCount
+module
+
+public import InactiveCount
+
+@[expose] public section
 
 /-! Thinness supplies a restricted middle coefficient of rank at
 least two on every plane of the middle hyperplane. -/

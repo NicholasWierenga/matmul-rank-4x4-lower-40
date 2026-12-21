@@ -1,5 +1,9 @@
-import FourPatch40
-import NoDual26
+module
+
+public import FourPatch40
+public import NoDual26
+
+@[expose] public section
 
 /-! The jumping four-word case has full dual rank exactly twenty-six. -/
 namespace Length39.Four

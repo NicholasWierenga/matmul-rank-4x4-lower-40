@@ -1,4 +1,8 @@
-import OneValue
+module
+
+public import OneValue
+
+@[expose] public section
 
 /-! Bilinear readings from a space of column maps. The row
 parameter can be a three-space or the full four-space. -/

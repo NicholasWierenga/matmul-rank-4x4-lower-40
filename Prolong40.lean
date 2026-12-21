@@ -1,4 +1,8 @@
-import Setup39
+module
+
+public import Setup39
+
+@[expose] public section
 
 /-! Symmetric first prolongation of a space of matrices. -/
 namespace Length39

@@ -1,5 +1,9 @@
-import Skew334
-import Image334
+module
+
+public import Skew334
+public import Image334
+
+@[expose] public section
 
 /-! At z = 3 no second coefficient can have rank three. Surjectivity
 would give two proportional nonzero alternating maps on the same

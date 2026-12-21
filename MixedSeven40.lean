@@ -1,4 +1,8 @@
-import SevenPool40
+module
+
+public import SevenPool40
+
+@[expose] public section
 
 /-! On any diagonal direction the full mixed output has rank at most three on the seven-dimensional pool. -/
 namespace Length39.Four

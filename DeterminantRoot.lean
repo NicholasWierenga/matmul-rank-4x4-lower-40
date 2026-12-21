@@ -1,5 +1,9 @@
-import IteratedRows
-import CubicLine
+module
+
+public import IteratedRows
+public import CubicLine
+
+@[expose] public section
 
 /-! A polynomial function on a plane with a zero at the origin has
 a nonzero zero over an algebraically closed field. Here one-variable

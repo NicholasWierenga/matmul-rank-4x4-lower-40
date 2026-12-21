@@ -1,4 +1,8 @@
-import AmpleBasis
+module
+
+public import AmpleBasis
+
+@[expose] public section
 
 /-! Choose a center simultaneously for all ample supports. -/
 namespace Square39

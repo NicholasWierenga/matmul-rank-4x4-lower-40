@@ -1,4 +1,8 @@
-import WideFive
+module
+
+public import WideFive
+
+@[expose] public section
 
 /-! Evaluation coordinates on symmetrizers and the three-dimensional
 hyperplane furnished by the first conductor. -/

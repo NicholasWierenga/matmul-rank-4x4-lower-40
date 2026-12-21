@@ -1,4 +1,8 @@
-import CodimensionPencil
+module
+
+public import CodimensionPencil
+
+@[expose] public section
 
 /-! A three-dimensional family of linear maps from dimension
 three to dimension at most four contains a noninjective map

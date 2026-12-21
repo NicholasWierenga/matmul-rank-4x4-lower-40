@@ -1,5 +1,9 @@
-import PencilSample
-import MomentRows
+module
+
+public import PencilSample
+public import MomentRows
+
+@[expose] public section
 
 /-! If the six-dimensional first conductor were compatible with
 the two columns, projection to three rows would force a fixed left

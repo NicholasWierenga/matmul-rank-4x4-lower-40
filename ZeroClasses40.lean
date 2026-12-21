@@ -1,4 +1,8 @@
-import PairSharp40
+module
+
+public import PairSharp40
+
+@[expose] public section
 
 /-! For each coordinate, a row can be chosen whose zero coordinates all belong to its multiplier class. Such a class carries no supported tests. -/
 namespace Length39.Four

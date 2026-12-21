@@ -1,6 +1,10 @@
-import HankelSpace40
-import HankelModel40
-import HankelCubicDivisor40
+module
+
+public import HankelSpace40
+public import HankelModel40
+public import HankelCubicDivisor40
+
+@[expose] public section
 
 namespace Length39.Hankel
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 High39 Polynomial

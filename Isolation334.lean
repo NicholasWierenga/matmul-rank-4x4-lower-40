@@ -1,4 +1,8 @@
-import Graph334
+module
+
+public import Graph334
+
+@[expose] public section
 
 /-! The surviving three-by-three rectangle of each active entry
 has an isolated edge. -/

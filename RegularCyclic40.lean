@@ -1,4 +1,8 @@
-import RegularSupport40
+module
+
+public import RegularSupport40
+
+@[expose] public section
 
 /-! The full first word supplies a cyclic vector and an invariant-plane argument. -/
 namespace Length39.Three

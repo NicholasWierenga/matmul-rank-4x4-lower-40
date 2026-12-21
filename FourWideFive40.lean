@@ -1,5 +1,9 @@
-import AtMostFour40
-import FourDual40
+module
+
+public import AtMostFour40
+public import FourDual40
+
+@[expose] public section
 
 /-! With five full column maps every good chart has high row rank.
 The first conductor then supplies a common annihilator. Every label

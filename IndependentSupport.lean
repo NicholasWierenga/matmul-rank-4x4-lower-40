@@ -1,4 +1,8 @@
-import Rank37
+module
+
+public import Rank37
+
+@[expose] public section
 
 /-! An independent set of first coefficients with columns in F supports
 strictly fewer than dim F independent tests in any length-37 scheme. -/

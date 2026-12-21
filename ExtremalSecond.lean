@@ -1,4 +1,8 @@
-import SecondGrowth
+module
+
+public import SecondGrowth
+
+@[expose] public section
 
 /-! At the dimension limit, the products with the second conductor
 fill all maps killing the proposed common line. At most two labels

@@ -1,4 +1,8 @@
-import PairSharp40
+module
+
+public import PairSharp40
+
+@[expose] public section
 
 /-! An overlap of the physical and diagonal readings would force a rank drop at every row. -/
 namespace Length39.Four

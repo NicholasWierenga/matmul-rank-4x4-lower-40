@@ -1,5 +1,9 @@
-import CrossedRect
-import TwoCodes
+module
+
+public import CrossedRect
+public import TwoCodes
+
+@[expose] public section
 
 /-! Two evaluations of the same middle coefficients share at least
 eight dimensions. A finite set of linear exclusions preserves

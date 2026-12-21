@@ -1,5 +1,9 @@
-import BudgetProfile
-import ChartBudget39
+module
+
+public import BudgetProfile
+public import ChartBudget39
+
+@[expose] public section
 
 /-! In the five-map equality case every plane of the chart
 contains a row with injective response. A blocked row would put

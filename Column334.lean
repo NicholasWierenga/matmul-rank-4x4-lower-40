@@ -1,4 +1,8 @@
-import Probe334
+module
+
+public import Probe334
+
+@[expose] public section
 
 /-! The compatible column maps form a nonsingular pencil when e = 6. -/
 namespace Rank334

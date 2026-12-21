@@ -1,5 +1,9 @@
-import IncidentData
-import RawBlock
+module
+
+public import IncidentData
+public import RawBlock
+
+@[expose] public section
 
 /-! Matrix readings of the incident lifts. -/
 namespace Moving39

@@ -1,5 +1,9 @@
-import GrowthFour
-import MMRank.ConnectivityCost
+module
+
+public import GrowthFour
+public import MMRank.ConnectivityCost
+
+@[expose] public section
 
 /-! In a code where each nonzero multiplier kills at most two
 dimensions, at most two independent point words can occur. -/

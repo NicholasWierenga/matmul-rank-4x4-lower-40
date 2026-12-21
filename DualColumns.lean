@@ -1,4 +1,8 @@
-import PlaneExclusion
+module
+
+public import PlaneExclusion
+
+@[expose] public section
 
 /-! The column maps from the second conductor are all injective
 unless zero, because each projected row evaluation is onto. -/

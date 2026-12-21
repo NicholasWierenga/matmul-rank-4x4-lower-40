@@ -1,4 +1,8 @@
-import Basis334
+module
+
+public import Basis334
+
+@[expose] public section
 
 /-! Coordinate choices attached to four distinct atoms. -/
 namespace Rank334

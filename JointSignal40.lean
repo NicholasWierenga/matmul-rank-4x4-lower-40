@@ -1,4 +1,8 @@
-import Signal40
+module
+
+public import Signal40
+
+@[expose] public section
 
 /-! Elementary restrictions on a singular family of symmetric pencils. -/
 namespace Length39.Four.Relations

@@ -1,5 +1,9 @@
-import CollapseSeven40
-import MixedSeven40
+module
+
+public import CollapseSeven40
+public import MixedSeven40
+
+@[expose] public section
 
 /-! Exclusion of the final jump from three full words to four projected words. Hence all four words are full. -/
 namespace Length39.Four

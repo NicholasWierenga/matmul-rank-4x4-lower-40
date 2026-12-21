@@ -1,4 +1,8 @@
-import Slice344
+module
+
+public import Slice344
+
+@[expose] public section
 
 /-! Deleting a row of the second input and restoring one rank-one correction. -/
 namespace Rect33

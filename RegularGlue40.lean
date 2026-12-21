@@ -1,4 +1,8 @@
-import RegularAnchor40
+module
+
+public import RegularAnchor40
+
+@[expose] public section
 
 /-! Gluing the chart operators on overlaps, possibly modulo a common kernel line. -/
 namespace Length39.Three

@@ -1,4 +1,8 @@
-import FourFull
+module
+
+public import FourFull
+
+@[expose] public section
 
 /-! The three-dimensional analogue of the rank-two evaluation
 argument excludes commuting three-spaces of order three when

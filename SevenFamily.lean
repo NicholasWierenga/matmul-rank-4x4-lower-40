@@ -1,6 +1,10 @@
-import Preserve39
-import FullSize39
-import SevenStart
+module
+
+public import Preserve39
+public import FullSize39
+public import SevenStart
+
+@[expose] public section
 
 /-! Every projected space has dimension four on this open set.
 An extra column relative to a three-dimensional full space

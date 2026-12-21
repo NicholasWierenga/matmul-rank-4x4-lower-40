@@ -1,4 +1,8 @@
-import SkewDimension
+module
+
+public import SkewDimension
+
+@[expose] public section
 
 /-! A dependent row pair forces an extra three-dimensional subspace
 inside the kernel of the skew constraint. -/

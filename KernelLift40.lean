@@ -1,5 +1,9 @@
-import MovingChart40
-import CompressedChart40
+module
+
+public import MovingChart40
+public import CompressedChart40
+
+@[expose] public section
 
 /-! A moving chart with a six-dimensional separable family and only
 two additional dimensions cannot lose any further kernel direction. -/

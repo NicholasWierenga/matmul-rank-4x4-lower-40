@@ -1,5 +1,9 @@
-import SignalIso40
-import FirstRows40
+module
+
+public import SignalIso40
+public import FirstRows40
+
+@[expose] public section
 
 /-! The full matrices of the projected first conductor enforce the rank condition in the signal argument. -/
 namespace Length39.Four.Relations

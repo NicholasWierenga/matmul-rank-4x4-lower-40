@@ -1,4 +1,8 @@
-import Passing40
+module
+
+public import Passing40
+
+@[expose] public section
 
 /-! Linear readouts and determinants commute with specialization. -/
 namespace Length39.Charts

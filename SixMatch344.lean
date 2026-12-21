@@ -1,5 +1,9 @@
-import SixSlots344
-import SixCoords344
+module
+
+public import SixSlots344
+public import SixCoords344
+
+@[expose] public section
 
 /-! Fix one label for each root and the finite incidence data.
 The roots then have the same row lines and direction lines at

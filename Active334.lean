@@ -1,5 +1,9 @@
-import Coeffs334
-import Pairs334
+module
+
+public import Coeffs334
+public import Pairs334
+
+@[expose] public section
 
 /-! All four projections of every residual second coefficient are
 nonzero on the conductor. -/

@@ -1,4 +1,8 @@
-import RankDrop
+module
+
+public import RankDrop
+
+@[expose] public section
 
 /-! With no common blocked line and blocked dimension at most
 one everywhere, symmetric pencils form at most a line. -/

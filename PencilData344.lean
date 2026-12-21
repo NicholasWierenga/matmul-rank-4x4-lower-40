@@ -1,4 +1,8 @@
-import LowPlane344
+module
+
+public import LowPlane344
+
+@[expose] public section
 
 /-! Physical decoding of a column pencil. Each response map in
 the pencil is injective on the three-space. -/

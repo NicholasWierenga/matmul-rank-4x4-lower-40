@@ -1,6 +1,10 @@
-import Rank39
-import Mathlib.Basic.Complex.Basic
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Rank39
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Algebra.BigOperators.Fin
+
+@[expose] public section
 
 /-!
 A coefficient-level interface to the matrix multiplication rank problem.

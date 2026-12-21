@@ -1,5 +1,9 @@
-import Coupled
-import RankOneImage
+module
+
+public import Coupled
+public import RankOneImage
+
+@[expose] public section
 
 /-! If three independent first tests vanish on a row, then on its
 blocked plane the entire second family has image on one fixed line. -/

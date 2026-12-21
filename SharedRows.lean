@@ -1,4 +1,8 @@
-import Occupied
+module
+
+public import Occupied
+
+@[expose] public section
 
 /-! If the projected spaces are restrictions of a fixed space,
 any row on a common center inherits a common annihilator. -/

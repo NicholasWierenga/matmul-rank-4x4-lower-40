@@ -1,4 +1,8 @@
-import FourReadings
+module
+
+public import FourReadings
+
+@[expose] public section
 
 /-! A family with rank at least three on every nonzero row
 and at most four independent column maps has no common blocker. -/

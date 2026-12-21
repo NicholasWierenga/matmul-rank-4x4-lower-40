@@ -1,4 +1,8 @@
-import PuncturedLift40
+module
+
+public import PuncturedLift40
+
+@[expose] public section
 
 /-!
 # Filling a missing label in a cyclic rotation

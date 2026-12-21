@@ -1,4 +1,8 @@
-import ColumnPlane
+module
+
+public import ColumnPlane
+
+@[expose] public section
 
 /-! A fixed space of nine tests, acting on all full response
 values. The compatibility equation is linear in the row. -/

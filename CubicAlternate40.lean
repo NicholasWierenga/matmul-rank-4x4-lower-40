@@ -1,4 +1,8 @@
-import CubicSplit40
+module
+
+public import CubicSplit40
+
+@[expose] public section
 
 /-! The two families of alternating relations used in the
 nine-dimensional comparison. -/

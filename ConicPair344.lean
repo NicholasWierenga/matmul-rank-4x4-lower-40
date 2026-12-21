@@ -1,4 +1,8 @@
-import ThreeChain344
+module
+
+public import ThreeChain344
+
+@[expose] public section
 
 /-! Three first directions and a critical pair of conductor
 words put the surviving labels on a conic. -/

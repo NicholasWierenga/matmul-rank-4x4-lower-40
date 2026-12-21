@@ -1,4 +1,8 @@
-import TwoRows
+module
+
+public import TwoRows
+
+@[expose] public section
 
 /-! The span of the physical contractions on a row plane has
 dimension at most eight plus the product with the second word

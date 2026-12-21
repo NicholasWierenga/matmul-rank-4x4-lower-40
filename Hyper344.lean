@@ -1,4 +1,8 @@
-import Mark344
+module
+
+public import Mark344
+
+@[expose] public section
 
 /-! A basis of a two-dimensional annihilator gives a nonzero two-by-two minor.
 On the common annihilator of two independent vectors every such minor vanishes. -/

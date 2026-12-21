@@ -1,4 +1,8 @@
-import PlanePhysical
+module
+
+public import PlanePhysical
+
+@[expose] public section
 
 /-! Coordinates for a plane inside the projected three-space. -/
 namespace Square39

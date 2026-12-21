@@ -1,4 +1,8 @@
-import Corrections
+module
+
+public import Corrections
+
+@[expose] public section
 
 /-! Choose two corrected columns which, together with the anchor
 column and the distinguished column, still form a basis. -/

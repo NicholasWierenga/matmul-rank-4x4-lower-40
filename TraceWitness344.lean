@@ -1,5 +1,9 @@
-import TraceEigen344
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import TraceEigen344
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+@[expose] public section
 
 /-! A three-space containing the identity and commuting after
 a projection with at most one-dimensional kernel either commutes

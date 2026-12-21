@@ -1,5 +1,9 @@
-import PolynomialFull40
-import Prolong40
+module
+
+public import PolynomialFull40
+public import Prolong40
+
+@[expose] public section
 
 /-! Binary forms, written in one affine coordinate. The ambient
 degree is retained, so linear factors at infinity are allowed. -/

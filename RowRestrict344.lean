@@ -1,4 +1,8 @@
-import NoFive344
+module
+
+public import NoFive344
+
+@[expose] public section
 
 /-! Restricting the dual span to the plane and reading at the common
 kernel row leaves three parameters. One evaluation identifies this

@@ -1,4 +1,8 @@
-import SharpLines40
+module
+
+public import SharpLines40
+
+@[expose] public section
 
 /-! Use the common rank-one correction for repeated first factors. -/
 namespace Length39

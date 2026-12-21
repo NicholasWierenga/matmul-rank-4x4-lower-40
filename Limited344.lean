@@ -1,5 +1,9 @@
-import Safe344
-import Off344
+module
+
+public import Safe344
+public import Off344
+
+@[expose] public section
 
 /-! When all supported rows lie in a common line, the second
 conductor embeds into the kernel of the deleted reading on the hyperplane. -/

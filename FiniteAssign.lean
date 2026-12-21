@@ -1,4 +1,8 @@
-import ResponseRows
+module
+
+public import ResponseRows
+
+@[expose] public section
 
 /-! A finite family of linear maps accounts for every rank-two row.
 All matrices read at rows assigned the same map have a common lift. -/

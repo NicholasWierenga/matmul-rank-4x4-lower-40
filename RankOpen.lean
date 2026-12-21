@@ -1,4 +1,8 @@
-import Resolvent
+module
+
+public import Resolvent
+
+@[expose] public section
 
 /-! Elementary rank avoidance over an infinite field. No topology or
 characteristic restriction is needed. -/

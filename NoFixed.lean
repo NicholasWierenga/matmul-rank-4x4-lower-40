@@ -1,4 +1,8 @@
-import ThreeQuotient
+module
+
+public import ThreeQuotient
+
+@[expose] public section
 
 /-! No nonzero vector is blocked at every row. -/
 namespace Rank38

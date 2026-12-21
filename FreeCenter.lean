@@ -1,4 +1,8 @@
-import Occupied
+module
+
+public import Occupied
+
+@[expose] public section
 
 /-! Restriction to a generic hyperplane preserves any fixed
 space of at most four maps containing all full-conductor columns. -/

@@ -1,4 +1,8 @@
-import NoModule39
+module
+
+public import NoModule39
+
+@[expose] public section
 
 /-! At most three labels can disappear on a projected plane. -/
 namespace Square39

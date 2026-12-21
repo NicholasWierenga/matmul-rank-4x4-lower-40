@@ -1,5 +1,9 @@
-import SixDirections
-import GoodRow
+module
+
+public import SixDirections
+public import GoodRow
+
+@[expose] public section
 
 /-! Field-independent exact 4 by 4 matrix multiplication needs at
 least 38 scalar multiplications of linear forms. -/

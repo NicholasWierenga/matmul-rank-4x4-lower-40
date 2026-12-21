@@ -1,6 +1,10 @@
-import ThinSelect
-import LayerLabels
-import CommonScalar
+module
+
+public import ThinSelect
+public import LayerLabels
+public import CommonScalar
+
+@[expose] public section
 
 /-! On the rank-two layer the common scalar equation contradicts
 thinness or the restricted crossed rank sum. -/

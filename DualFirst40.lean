@@ -1,5 +1,9 @@
-import ExtraClass40
-import DualLarge40
+module
+
+public import ExtraClass40
+public import DualLarge40
+
+@[expose] public section
 
 /-! The full dual kernel is at most fifteen-dimensional as soon as
 there are at most four projected first-conductor words. -/

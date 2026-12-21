@@ -1,4 +1,8 @@
-import SymmetryCap40
+module
+
+public import SymmetryCap40
+
+@[expose] public section
 
 /-! On a length-39 chart with four second words, three projected column maps force at most four first words. -/
 namespace Length39.Four.Chart

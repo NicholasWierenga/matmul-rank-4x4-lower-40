@@ -1,4 +1,8 @@
-import Deletion344
+module
+
+public import Deletion344
+
+@[expose] public section
 
 /-! Restricting a low-dimensional reading to a generic column
 hyperplane preserves its entire image. -/

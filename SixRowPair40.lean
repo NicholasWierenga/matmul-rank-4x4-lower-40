@@ -1,5 +1,9 @@
-import SixRowRead40
-import PairSharp40
+module
+
+public import SixRowRead40
+public import PairSharp40
+
+@[expose] public section
 
 /-! Evaluation on two independent blocked vectors uses exactly
 seven dimensions. The zero labels therefore give actual readings. -/

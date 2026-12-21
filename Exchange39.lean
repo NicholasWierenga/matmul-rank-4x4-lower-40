@@ -1,4 +1,8 @@
-import Weighted39
+module
+
+public import Weighted39
+
+@[expose] public section
 
 /-! The preimage of the base has codimension at most three.
 Decode it into matrices satisfying the exchange identity. -/

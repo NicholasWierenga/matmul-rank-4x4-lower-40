@@ -1,4 +1,8 @@
-import AllRows40
+module
+
+public import AllRows40
+
+@[expose] public section
 
 /-! Every rank-drop hyperplane supports a linear lift of one defect direction, with simultaneous corrections of all columns. -/
 namespace Length39.Four

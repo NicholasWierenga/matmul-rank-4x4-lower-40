@@ -1,4 +1,8 @@
-import RankObstruction40
+module
+
+public import RankObstruction40
+
+@[expose] public section
 
 /-! Applying the symmetrizer obstruction on a normalized chart. -/
 namespace Length39.Three

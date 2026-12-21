@@ -1,4 +1,8 @@
-import SixSpec344
+module
+
+public import SixSpec344
+
+@[expose] public section
 
 /-! Plane coordinates with root directions given by the three
 coordinate forms and their sum. -/

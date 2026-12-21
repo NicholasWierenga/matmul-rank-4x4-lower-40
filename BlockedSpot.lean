@@ -1,4 +1,8 @@
-import FewZeros
+module
+
+public import FewZeros
+
+@[expose] public section
 
 /-! Every chart of projected dimension seven supplies a blocked
 row and a full four-dimensional evaluation. -/

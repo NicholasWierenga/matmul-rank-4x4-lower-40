@@ -1,5 +1,9 @@
-import Collision39
-import Projection39
+module
+
+public import Collision39
+public import Projection39
+
+@[expose] public section
 
 /-! A saturated product with growth at most one cannot equal
 the whole lifted space when all output readings vanish. -/

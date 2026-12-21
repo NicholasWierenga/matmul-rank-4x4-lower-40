@@ -1,5 +1,9 @@
-import RescaledCenter
-import OpenRank
+module
+
+public import RescaledCenter
+public import OpenRank
+
+@[expose] public section
 
 /-! Intersect any open set of centers with a chart on which the
 projected conductor cannot grow. -/

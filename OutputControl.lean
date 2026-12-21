@@ -1,4 +1,8 @@
-import FourValues
+module
+
+public import FourValues
+
+@[expose] public section
 
 /-! Evaluation of the output combination after a multiplier. -/
 namespace High39.Last

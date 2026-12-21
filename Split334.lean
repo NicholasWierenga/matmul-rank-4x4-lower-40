@@ -1,6 +1,10 @@
-import Cases334
-import MMRank.ComponentStability
-import MMRank.ConductorComponentWords
+module
+
+public import Cases334
+public import MMRank.ComponentStability
+public import MMRank.ConductorComponentWords
+
+@[expose] public section
 
 /-! When the first conductor grows by one, one active block has
 multiplier rank two. All others generate an invariant subspace. -/

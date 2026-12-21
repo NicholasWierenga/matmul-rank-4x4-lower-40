@@ -1,4 +1,8 @@
-import RawCenter
+module
+
+public import RawCenter
+
+@[expose] public section
 
 /-! Identify the normalized and unnormalized second conductors. -/
 namespace Moving39

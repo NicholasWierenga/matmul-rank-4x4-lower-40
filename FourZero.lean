@@ -1,4 +1,8 @@
-import NextRank
+module
+
+public import NextRank
+
+@[expose] public section
 
 /-! At most two columns survive off any selected label direction.
 Two different directions suffice to cover the zero set. -/

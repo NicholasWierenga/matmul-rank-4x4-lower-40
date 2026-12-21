@@ -1,5 +1,9 @@
-import NoPlane40
-import FullColumns40
+module
+
+public import NoPlane40
+public import FullColumns40
+
+@[expose] public section
 
 /-! The four-dimensional regular case on a chart. -/
 namespace Length39.Three

@@ -1,4 +1,8 @@
-import RankOpen
+module
+
+public import RankOpen
+
+@[expose] public section
 
 /-! An abstract form of the remaining incidence problem. The two
 spaces controlling exceptional directions are the blocked space and

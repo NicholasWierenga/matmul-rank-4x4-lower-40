@@ -1,4 +1,8 @@
-import PointWords40
+module
+
+public import PointWords40
+
+@[expose] public section
 
 /-! If a three-dimensional operator space contains a rank-one operator, each hyperplane has a row where all evaluations and that line together fit in two dimensions. -/
 namespace Length39.Four

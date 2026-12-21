@@ -1,5 +1,9 @@
-import Rank35
-import MMRank.SupportedTestBudgets
+module
+
+public import Rank35
+public import MMRank.SupportedTestBudgets
+
+@[expose] public section
 
 /-!
 Support restrictions in a square formula, with a parameter for the lower

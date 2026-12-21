@@ -1,5 +1,9 @@
-import RegularSaturation40
-import NoDual27
+module
+
+public import RegularSaturation40
+public import NoDual27
+
+@[expose] public section
 
 /-! Full responses at the saturated pair give a commuting action on the whole row space. -/
 namespace Length39.Three

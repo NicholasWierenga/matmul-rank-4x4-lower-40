@@ -1,5 +1,9 @@
-import AtMostOneDiag
-import FiveClear
+module
+
+public import AtMostOneDiag
+public import FiveClear
+
+@[expose] public section
 
 /-! Equality in the projected budget. -/
 namespace Length39.Projected

@@ -1,4 +1,8 @@
-import MaxRows
+module
+
+public import MaxRows
+
+@[expose] public section
 
 /-! Impose all maximal column ranks simultaneously with the
 previous normalization and kernel-plane tests. -/

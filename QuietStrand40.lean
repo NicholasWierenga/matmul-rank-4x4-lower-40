@@ -1,4 +1,8 @@
-import OutputJump40
+module
+
+public import OutputJump40
+
+@[expose] public section
 
 /-! The bound on defect values forces the lifted space into
 the kernel of all dual tests. -/

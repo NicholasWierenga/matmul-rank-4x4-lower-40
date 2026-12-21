@@ -1,6 +1,10 @@
-import ThinRows
-import ProbePlanes
-import Window
+module
+
+public import ThinRows
+public import ProbePlanes
+public import Window
+
+@[expose] public section
 
 /-! Include the three-plane test in the choice of the normalizing
 column for every prospective length-38 formula. -/

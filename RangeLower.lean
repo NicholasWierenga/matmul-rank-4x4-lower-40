@@ -1,4 +1,8 @@
-import Captures
+module
+
+public import Captures
+
+@[expose] public section
 
 /-! The full response has rank at least two in every direction
 and rank at least three in a direction capturing all values. -/

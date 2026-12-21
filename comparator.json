@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Rank40Challenge",
+  "solution_module": "Rank40Solution",
+  "theorem_names": [
+    "MatrixRankCertificate.exactLower40"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

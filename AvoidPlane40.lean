@@ -1,5 +1,9 @@
-import SingularPlane40
-import FiniteNormals40
+module
+
+public import SingularPlane40
+public import FiniteNormals40
+
+@[expose] public section
 
 /-! Exclude a nine-dimensional table span. -/
 namespace Length39.Section

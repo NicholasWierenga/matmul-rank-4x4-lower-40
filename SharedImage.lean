@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! Two independent maps from at least five dimensions to three
 with no common kernel admit a two-space with common image line. -/

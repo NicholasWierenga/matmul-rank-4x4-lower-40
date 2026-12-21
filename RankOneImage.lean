@@ -1,4 +1,8 @@
-import FourPlanes
+module
+
+public import FourPlanes
+
+@[expose] public section
 
 /-! A linear family of maps of rank at most one with no common
 kernel has a common image line. -/

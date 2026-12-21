@@ -1,5 +1,9 @@
-import WideSingular40
-import StarNozero40
+module
+
+public import WideSingular40
+public import StarNozero40
+
+@[expose] public section
 
 /-! A pencil from dimension four to dimension three with trivial
 common kernel and no common proper image has a surjective member. -/

@@ -1,4 +1,8 @@
-import OutputJump40
+module
+
+public import OutputJump40
+
+@[expose] public section
 
 /-! The inverse image of a line of defect values consists of
 one-argument defects. A plane of values restricts this inverse

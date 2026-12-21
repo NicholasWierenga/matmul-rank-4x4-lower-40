@@ -1,4 +1,8 @@
-import OneValue
+module
+
+public import OneValue
+
+@[expose] public section
 
 /-! Constancy of the defect line saves a dimension in the dual
 physical budget. The axis flag would grow too much if the common

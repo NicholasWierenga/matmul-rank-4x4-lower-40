@@ -1,4 +1,8 @@
-import FourDual40
+module
+
+public import FourDual40
+
+@[expose] public section
 
 /-! Two independent defects give a ten-dimensional space of lifted words. Correcting a single common column into two full maps would leave eight dimensions of conductor with growth at most two. -/
 namespace Length39.Four

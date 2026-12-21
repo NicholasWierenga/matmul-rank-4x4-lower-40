@@ -1,5 +1,9 @@
-import PlanePoint40
-import LowEval40
+module
+
+public import PlanePoint40
+public import LowEval40
+
+@[expose] public section
 
 /-! On a dense family of planes in each low chart the column space
 has dimension at least three. -/

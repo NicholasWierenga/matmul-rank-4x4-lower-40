@@ -1,6 +1,10 @@
-import NarrowFocus39
-import SecondRow39
-import PairFree39
+module
+
+public import NarrowFocus39
+public import SecondRow39
+public import PairFree39
+
+@[expose] public section
 
 /-! The blocked direction classes have small complements. A
 supported column direction would put all blocked labels on a

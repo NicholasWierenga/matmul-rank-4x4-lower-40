@@ -1,5 +1,9 @@
-import ReadingZero344
-import CombinedColumns344
+module
+
+public import ReadingZero344
+public import CombinedColumns344
+
+@[expose] public section
 
 /-! A five-space in a pencil would concentrate every middle label
 of rank at least two on a common column plane. -/

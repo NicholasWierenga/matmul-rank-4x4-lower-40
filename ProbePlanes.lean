@@ -1,4 +1,8 @@
-import ProbeRank
+module
+
+public import ProbeRank
+
+@[expose] public section
 
 /-! An injective probe precludes a plane in the hyperplane
 meeting all three kernel planes nontrivially. -/

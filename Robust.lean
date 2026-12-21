@@ -1,4 +1,8 @@
-import Rank37
+module
+
+public import Rank37
+
+@[expose] public section
 
 /-! The six-point construction simultaneously on many supports. -/
 namespace Rank38

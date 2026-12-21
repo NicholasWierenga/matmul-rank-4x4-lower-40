@@ -1,4 +1,8 @@
-import PlaneOperators40
+module
+
+public import PlaneOperators40
+
+@[expose] public section
 
 /-! Associate a rank-at-most-two map to every label by alternating
 its evaluated direction against a fixed pencil of column maps. -/

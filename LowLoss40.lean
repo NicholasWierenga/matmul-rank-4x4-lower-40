@@ -1,5 +1,9 @@
-import LowComm40
-import LowOperators40
+module
+
+public import LowComm40
+public import LowOperators40
+
+@[expose] public section
 
 /-! Rank loss from a commuting invariant subspace of the operator pencil. -/
 namespace Length39.LowComm

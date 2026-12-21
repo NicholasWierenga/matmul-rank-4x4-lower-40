@@ -1,5 +1,9 @@
-import ComponentDescent40
-import InsideSupport40
+module
+
+public import ComponentDescent40
+public import InsideSupport40
+
+@[expose] public section
 
 /-! Two component estimates rule out four independent lifts supported on a second column direction. -/
 namespace Length39.Four

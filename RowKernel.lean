@@ -1,5 +1,9 @@
-import StrictDimension
-import Regular
+module
+
+public import StrictDimension
+public import Regular
+
+@[expose] public section
 
 /-!
 If the row annihilator had the full number of dimensions allowed by

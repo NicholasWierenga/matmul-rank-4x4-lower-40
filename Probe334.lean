@@ -1,5 +1,9 @@
-import Window334
-import RectPencil
+module
+
+public import Window334
+public import RectPencil
+
+@[expose] public section
 
 /-! At e=6 the annihilator cannot contain any two-dimensional space
 consisting entirely of rank-one tests. Such a space would produce a

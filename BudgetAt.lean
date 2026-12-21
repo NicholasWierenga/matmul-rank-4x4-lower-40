@@ -1,4 +1,8 @@
-import AfterEqual
+module
+
+public import AfterEqual
+
+@[expose] public section
 
 /-! At a nonzero projected parameter, evaluation against a nonzero
 middle row has rank at least three. -/

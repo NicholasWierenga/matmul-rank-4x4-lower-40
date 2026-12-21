@@ -1,5 +1,9 @@
-import TraceEigen344
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import TraceEigen344
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+@[expose] public section
 
 /-! Invariant subspaces of a cyclic four-space. -/
 namespace Rect33.Orbit

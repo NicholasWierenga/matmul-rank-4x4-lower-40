@@ -1,4 +1,8 @@
-import Adjusted39
+module
+
+public import Adjusted39
+
+@[expose] public section
 
 /-! The adjusted tables annihilate the common input column.
 One good center already determines this correction. -/

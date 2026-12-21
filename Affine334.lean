@@ -1,5 +1,9 @@
-import Proportion334
-import Dependent334
+module
+
+public import Proportion334
+public import Dependent334
+
+@[expose] public section
 
 /-! Reflexivity of the pencil spanned by the identity and a
 rank-two operator acting nonscalarly on its image. -/

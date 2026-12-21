@@ -1,4 +1,8 @@
-import IteratedRows
+module
+
+public import IteratedRows
+
+@[expose] public section
 
 /-! A singular four-row observability matrix produces an eigenrow
 in the initial hyperplane. -/

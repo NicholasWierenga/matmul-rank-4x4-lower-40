@@ -1,4 +1,8 @@
-import FourReadings
+module
+
+public import FourReadings
+
+@[expose] public section
 
 /-! Block evaluation is injective on a pool with a common live
 row. This transfers annihilator dimensions to the physical maps. -/

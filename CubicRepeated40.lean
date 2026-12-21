@@ -1,4 +1,8 @@
-import CubicRoots40
+module
+
+public import CubicRoots40
+
+@[expose] public section
 
 /-! A triple root supplies an independent contraction even if
 there is no disjoint quadratic divisor. -/

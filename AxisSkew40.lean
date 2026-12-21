@@ -1,4 +1,8 @@
-import SimpleAxis40
+module
+
+public import SimpleAxis40
+
+@[expose] public section
 
 /-! Two independent symmetrizers vanishing at a rank-two point force a
     nonzero operator with image in its evaluation plane. -/

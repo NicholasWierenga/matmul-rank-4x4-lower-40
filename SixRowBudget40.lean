@@ -1,6 +1,10 @@
-import SupportedOne40
-import WideChart
-import DualTwentySeven
+module
+
+public import SupportedOne40
+public import WideChart
+public import DualTwentySeven
+
+@[expose] public section
 
 /-! At a low full row, the vanishing labels have second rows in a
 plane. Seven labels allow at most one independent supported test. -/

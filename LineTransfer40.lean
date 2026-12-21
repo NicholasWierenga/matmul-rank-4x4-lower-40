@@ -1,4 +1,8 @@
-import ProjectedNormal40
+module
+
+public import ProjectedNormal40
+
+@[expose] public section
 
 /-! Column maps modulo a missing row direction. Every nonzero
 symmetrizer modulo that direction will have to be injective. -/

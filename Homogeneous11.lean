@@ -1,4 +1,8 @@
-import PairSamples
+module
+
+public import PairSamples
+
+@[expose] public section
 
 /-! Evaluate degree-eleven homogeneous polynomials at the numerator
 and denominator of a linear rational function, allowing a pole. -/

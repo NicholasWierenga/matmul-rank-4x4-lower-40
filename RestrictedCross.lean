@@ -1,4 +1,8 @@
-import PencilRestriction
+module
+
+public import PencilRestriction
+
+@[expose] public section
 
 /-! A crossed rank sum on any row subspace in the middle slot. -/
 namespace Moving39

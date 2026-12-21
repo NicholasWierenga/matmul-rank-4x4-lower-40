@@ -1,4 +1,8 @@
-import WideChart
+module
+
+public import WideChart
+
+@[expose] public section
 
 /-! The dual physical span contains the multiplication tests and
 has dimension at most 26 at length 38. -/

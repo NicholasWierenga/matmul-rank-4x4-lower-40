@@ -1,4 +1,8 @@
-import OrbitDirect344
+module
+
+public import OrbitDirect344
+
+@[expose] public section
 
 /-! Split residuals force a conic. When the predecessor has
 dimension three, every residual splits. -/

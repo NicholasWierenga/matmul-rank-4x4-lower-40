@@ -1,5 +1,9 @@
-import Diag344
-import Hyper344
+module
+
+public import Diag344
+public import Hyper344
+
+@[expose] public section
 
 /-! Three pure lines through one drop would force their output
 matrices to share one column line. -/

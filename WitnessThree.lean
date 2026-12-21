@@ -1,4 +1,8 @@
-import OneClass
+module
+
+public import OneClass
+
+@[expose] public section
 
 /-! Every triple of scalar matrix readings has full image on
 matrices killing some nonzero vector. -/

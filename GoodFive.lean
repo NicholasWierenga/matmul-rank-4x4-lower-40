@@ -1,6 +1,10 @@
-import AllPlanes
-import NoCommonFive
-import NoPlaneFive
+module
+
+public import AllPlanes
+public import NoCommonFive
+public import NoPlaneFive
+
+@[expose] public section
 
 /-! Some row leaves a blocked space of dimension at most one. -/
 namespace Five39

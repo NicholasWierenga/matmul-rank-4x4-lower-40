@@ -1,4 +1,8 @@
-import Label344
+module
+
+public import Label344
+
+@[expose] public section
 
 /-! An output column line among labels missed by one first direction
 has no second test and hence has size at most two. -/

@@ -1,7 +1,11 @@
-import RectSupport
-import Saturation
-import Rank35
-import YangBounds.YangN3
+module
+
+public import RectSupport
+public import Saturation
+public import Rank35
+public import YangBounds.YangN3
+
+@[expose] public section
 
 /-! Over any field a bilinear formula for format (3,3,4) needs at least
 26 products. The conductor infrastructure is imported from MMRank and

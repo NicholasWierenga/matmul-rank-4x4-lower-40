@@ -1,4 +1,8 @@
-import Representation39
+module
+
+public import Representation39
+
+@[expose] public section
 
 /-! A bilinear map from dimensions three and four to a
 space of dimension at most three loses two dimensions somewhere. -/

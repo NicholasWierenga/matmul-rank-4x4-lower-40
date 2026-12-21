@@ -1,4 +1,8 @@
-import CyclicOps344
+module
+
+public import CyclicOps344
+
+@[expose] public section
 
 /-! Dual coordinates of the second conductor at the leading square. -/
 namespace Rect33.Low.Six

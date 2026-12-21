@@ -1,4 +1,8 @@
-import SingleBase40
+module
+
+public import SingleBase40
+
+@[expose] public section
 
 /-! Tangents to a generic choice of the center. Scalar changes of the
 first family are retained as part of the derivative of the multiplier. -/

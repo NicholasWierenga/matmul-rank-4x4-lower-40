@@ -1,5 +1,9 @@
-import CubicDual40
-import CubicPencil40
+module
+
+public import CubicDual40
+public import CubicPencil40
+
+@[expose] public section
 
 /-! Three pairs of row arguments force at least eight
 independent relations in a single evaluation kernel. -/

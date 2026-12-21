@@ -1,5 +1,9 @@
-import NoCommonSix344
-import FiveDirections
+module
+
+public import NoCommonSix344
+public import FiveDirections
+
+@[expose] public section
 
 /-! A good direction exists for the six-word second conductor. -/
 namespace Rect33.Low.Six

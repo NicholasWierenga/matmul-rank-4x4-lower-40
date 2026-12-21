@@ -1,4 +1,8 @@
-import SignalIso40
+module
+
+public import SignalIso40
+
+@[expose] public section
 
 /-! A second independent symmetric family gives a simple member of the three-dimensional symmetrizer space. -/
 namespace Length39.Four.Relations

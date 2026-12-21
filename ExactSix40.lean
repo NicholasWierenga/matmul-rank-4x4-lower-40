@@ -1,5 +1,9 @@
-import AvoidPlane40
-import NoEight40
+module
+
+public import AvoidPlane40
+public import NoEight40
+
+@[expose] public section
 
 /-! Exclusion of a six-dimensional projected second conductor
 with five-dimensional full second conductor at length 39. -/

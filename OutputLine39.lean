@@ -1,4 +1,8 @@
-import ConstantSeven
+module
+
+public import ConstantSeven
+
+@[expose] public section
 
 /-! Generic evaluation of the output labels detects collinearity.
 An evaluated line comes either from proportional matrices or

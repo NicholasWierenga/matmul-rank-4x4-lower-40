@@ -1,5 +1,9 @@
-import NoFixed
-import WideLabel
+module
+
+public import NoFixed
+public import WideLabel
+
+@[expose] public section
 
 /-! At least one row has a blocked space of dimension at most one.
 Otherwise a wide middle coefficient would be blocked on a plane. -/

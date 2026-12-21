@@ -1,4 +1,8 @@
-import DualTwentySeven
+module
+
+public import DualTwentySeven
+
+@[expose] public section
 
 /-! Any prepared column can be extended to a two-plane with
 the no-zero-divisor property. For each possible support choose

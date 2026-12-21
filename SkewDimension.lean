@@ -1,4 +1,8 @@
-import FourRequired
+module
+
+public import FourRequired
+
+@[expose] public section
 
 /-! One injective linear combination of the two row projections
 controls the dimension of the skew constraint. -/

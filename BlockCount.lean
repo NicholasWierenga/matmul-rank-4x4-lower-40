@@ -1,4 +1,8 @@
-import PlaneMove
+module
+
+public import PlaneMove
+
+@[expose] public section
 
 /-! Count the possible second tests over a fixed pair of rows. -/
 namespace Five39

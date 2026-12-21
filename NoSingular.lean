@@ -1,5 +1,9 @@
-import SingularReads
-import CommonLines
+module
+
+public import SingularReads
+public import CommonLines
+
+@[expose] public section
 
 /-! A full column which factors on an open set of projections is
 either zero or invertible. -/

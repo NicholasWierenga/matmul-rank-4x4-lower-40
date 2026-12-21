@@ -1,5 +1,9 @@
-import AmpleCut40
-import KernelLift40
+module
+
+public import AmpleCut40
+public import KernelLift40
+
+@[expose] public section
 
 /-! The part of the second space annihilated by a common row space,
 and the product budget obtained by pairing it with projected tests. -/

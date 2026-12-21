@@ -1,5 +1,9 @@
-import Prolong40
-import SecondAll40
+module
+
+public import Prolong40
+public import SecondAll40
+
+@[expose] public section
 
 /-! Two evaluations suffice on a seven-dimensional symmetric space
 with surjective evaluation at every nonzero row. -/

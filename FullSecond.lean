@@ -1,4 +1,8 @@
-import Window
+module
+
+public import Window
+
+@[expose] public section
 
 /-! Matrix realizations of the unprojected second conductor,
 and comparison to any normalized chart. -/

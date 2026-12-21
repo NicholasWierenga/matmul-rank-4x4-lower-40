@@ -1,4 +1,8 @@
-import PlaneFive
+module
+
+public import PlaneFive
+
+@[expose] public section
 
 /-! At projected second dimension five all nonzero projected first
 families have image of dimension at least two. -/

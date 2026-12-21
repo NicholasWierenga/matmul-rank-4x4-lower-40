@@ -1,4 +1,8 @@
-import ProjectedReadings
+module
+
+public import ProjectedReadings
+
+@[expose] public section
 
 /-! Every direction cut in the chart meets an injective row
 outside the chosen blocked direction. -/

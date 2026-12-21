@@ -1,4 +1,8 @@
-import PlaneRank40
+module
+
+public import PlaneRank40
+
+@[expose] public section
 
 /-! A two-dimensional plane column space forces a two-dimensional
 pointwise image of the alternating label operators. -/

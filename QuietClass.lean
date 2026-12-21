@@ -1,4 +1,8 @@
-import OutputControl
+module
+
+public import OutputControl
+
+@[expose] public section
 
 /-! On a single multiplier class, quiet words occupy at most
 one dimension. -/

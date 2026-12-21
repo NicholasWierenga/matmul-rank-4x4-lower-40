@@ -1,4 +1,8 @@
-import SharedImage
+module
+
+public import SharedImage
+
+@[expose] public section
 
 /-! All projected evaluations cannot have rank two when the
 second conductor has dimension at least five. -/

@@ -1,5 +1,9 @@
-import FourFamily
-import KernelLoss39
+module
+
+public import FourFamily
+public import KernelLoss39
+
+@[expose] public section
 
 /-! A full column space with dimension at least five would
 lose at least one dimension at every center. Three incident

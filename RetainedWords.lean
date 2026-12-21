@@ -1,4 +1,8 @@
-import DualTwentySeven
+module
+
+public import DualTwentySeven
+
+@[expose] public section
 
 /-! Contracting full tables with a second column leaves at least
 z* - t* words. At dual rank 27 the kernel of the dual map is

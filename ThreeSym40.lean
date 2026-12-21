@@ -1,5 +1,9 @@
-import Highest40
-import RankMotion40
+module
+
+public import Highest40
+public import RankMotion40
+
+@[expose] public section
 
 /-! Without a rank-one map, a generic chart has at most three independent symmetrizers. -/
 namespace Length39.Four.Relations

@@ -1,6 +1,10 @@
-import Scale334
-import Impossible334
-import Dense334
+module
+
+public import Scale334
+public import Impossible334
+public import Dense334
+
+@[expose] public section
 
 /-! A dense set of normalizations of a 26-product algorithm has
 second conductor dimension at most three. -/

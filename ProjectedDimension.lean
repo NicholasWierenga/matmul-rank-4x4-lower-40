@@ -1,4 +1,8 @@
-import Projected
+module
+
+public import Projected
+
+@[expose] public section
 
 /-!
 Project the test matrices along J, keeping the full four-dimensional

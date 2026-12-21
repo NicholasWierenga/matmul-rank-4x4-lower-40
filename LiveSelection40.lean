@@ -1,4 +1,8 @@
-import DistinctPair40
+module
+
+public import DistinctPair40
+
+@[expose] public section
 
 /-! Select an injective evaluation pencil with one live direction and a second direction orthogonal to the tested center. -/
 namespace Length39.Four

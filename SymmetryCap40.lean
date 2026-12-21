@@ -1,4 +1,8 @@
-import FirstRows40
+module
+
+public import FirstRows40
+
+@[expose] public section
 
 /-! The local first conductor has dimension at most four when three physical maps have all evaluations of rank at least two. -/
 namespace Length39.Four.Chart

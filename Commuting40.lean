@@ -1,4 +1,8 @@
-import DataOnOpen40
+module
+
+public import DataOnOpen40
+
+@[expose] public section
 
 /-! An invertible second column map identifies all the other column maps
 with endomorphisms. Moving the arguments of a symmetric trilinear form

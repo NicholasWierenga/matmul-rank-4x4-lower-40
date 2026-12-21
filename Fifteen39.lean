@@ -1,4 +1,8 @@
-import SilentLimit39
+module
+
+public import SilentLimit39
+
+@[expose] public section
 
 /-! One projected first-conductor dimension suffices for the
 full dual kernel to have dimension at most fifteen. -/

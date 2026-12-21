@@ -1,4 +1,8 @@
-import ResponseRows
+module
+
+public import ResponseRows
+
+@[expose] public section
 
 /-! Vanishing on every matrix read at a row forces the entire
 middle coefficient into the response kernel there. -/

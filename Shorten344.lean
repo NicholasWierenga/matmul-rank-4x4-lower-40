@@ -1,4 +1,8 @@
-import PlaneCode344
+module
+
+public import PlaneCode344
+
+@[expose] public section
 
 /-! Shortening a minimal product by one coordinate preserves all
 positions distinguished by the other factor. We also allow a formal

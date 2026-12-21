@@ -1,4 +1,8 @@
-import NoFive
+module
+
+public import NoFive
+
+@[expose] public section
 
 /-! The concrete physical space is spanned by columns of the
 matrix blocks. Every linear reading is obtained from the dual tests. -/

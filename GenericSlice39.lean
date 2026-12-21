@@ -1,4 +1,8 @@
-import GrowthAt39
+module
+
+public import GrowthAt39
+
+@[expose] public section
 
 /-! Broad slices at length 39, including dimension nine. -/
 namespace Length39

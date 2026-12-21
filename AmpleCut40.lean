@@ -1,4 +1,8 @@
-import TightBound40
+module
+
+public import TightBound40
+
+@[expose] public section
 
 /-! At minimum growth a zero of a projected multiplier cannot cover
 all active positions above a nonzero full multiplier. -/

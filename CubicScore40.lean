@@ -1,4 +1,8 @@
-import CubicPair40
+module
+
+public import CubicPair40
+
+@[expose] public section
 
 /-! Count the possible observations of symmetrizers on the
 moment space by annihilating the cubic multiples of its kernel. -/

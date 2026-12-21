@@ -1,4 +1,8 @@
-import TwoReduction40
+module
+
+public import TwoReduction40
+
+@[expose] public section
 
 /-! In a fixed five-space lifting the projected conductor, no row can kill
 three independent members. Add all separated copies of the lift before

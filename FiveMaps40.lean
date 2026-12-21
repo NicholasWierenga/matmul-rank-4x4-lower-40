@@ -1,5 +1,9 @@
-import AtMostFive40
-import FiveChart40
+module
+
+public import AtMostFive40
+public import FiveChart40
+
+@[expose] public section
 
 /-! If five physical maps coexist with a dual span of size at most 26,
 a clean label hyperplane provides an invertible reading. At a singular

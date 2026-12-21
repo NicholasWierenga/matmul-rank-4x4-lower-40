@@ -1,4 +1,8 @@
-import Progression344
+module
+
+public import Progression344
+
+@[expose] public section
 
 /-! A progression chart for all but two positions of a critical
 product, including any given additional rank-one functional. -/

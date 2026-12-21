@@ -1,6 +1,10 @@
-import Inconsistent
-import ThirdCenter
-import AtLeastTwo
+module
+
+public import Inconsistent
+public import ThirdCenter
+public import AtLeastTwo
+
+@[expose] public section
 
 /-! The full responses of the unique kernel line generate a
 two-dimensional plane. -/

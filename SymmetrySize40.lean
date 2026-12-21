@@ -1,4 +1,8 @@
-import SymmetryKernel40
+module
+
+public import SymmetryKernel40
+
+@[expose] public section
 
 /-! The alternating equations are transposes of the reciprocal equations on three maps. -/
 namespace Length39.Four.Chart

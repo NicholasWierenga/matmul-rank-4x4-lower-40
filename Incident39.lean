@@ -1,4 +1,8 @@
-import Varying39
+module
+
+public import Varying39
+
+@[expose] public section
 
 /-! Four strict axis extensions leave no silent lift outside
 the base. Centers incident to one live row then give three

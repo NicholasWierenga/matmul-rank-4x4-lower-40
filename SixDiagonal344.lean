@@ -1,4 +1,8 @@
-import SixFactor344
+module
+
+public import SixFactor344
+
+@[expose] public section
 
 /-! Equal cross-ratios for a surjective linear image force every
 other image to preserve the three diagonal lines of the frame. -/

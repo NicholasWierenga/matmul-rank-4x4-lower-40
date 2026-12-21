@@ -1,4 +1,8 @@
-import RootDetect344
+module
+
+public import RootDetect344
+
+@[expose] public section
 
 /-! Exactly two labels occur at each eigenvalue, both active.
 The projected predecessor has dimension two. -/

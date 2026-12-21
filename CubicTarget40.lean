@@ -1,5 +1,9 @@
-import CubicCost40
-import OccupiedCode39
+module
+
+public import CubicCost40
+public import OccupiedCode39
+
+@[expose] public section
 
 /-! The moments span at least three output rows. A chart must
 detect at least one column through these rows. -/

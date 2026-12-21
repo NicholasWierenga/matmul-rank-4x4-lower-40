@@ -1,4 +1,8 @@
-import ThreeLeft
+module
+
+public import ThreeLeft
+
+@[expose] public section
 
 /-! An injective pencil over an algebraically closed field has
 zero intersection of all its images. -/

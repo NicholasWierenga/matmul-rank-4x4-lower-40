@@ -1,5 +1,9 @@
-import Pole40
-import AxisBinary40
+module
+
+public import Pole40
+public import AxisBinary40
+
+@[expose] public section
 
 /-! An isotropic simple symmetrizer produces a rank-two evaluation
     plane and an operator mapping the section onto that plane. -/

@@ -1,4 +1,8 @@
-import MaxRows
+module
+
+public import MaxRows
+
+@[expose] public section
 
 /-! Twelve independent first labels have evaluations spanning
 all four dimensions at the chosen column. -/

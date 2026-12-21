@@ -1,4 +1,8 @@
-import ChartInj
+module
+
+public import ChartInj
+
+@[expose] public section
 
 /-! At projected dimension seven, the first conductor supplies
 a two-space of parameters with a common blocked row. -/

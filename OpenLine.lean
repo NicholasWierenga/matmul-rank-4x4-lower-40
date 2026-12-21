@@ -1,4 +1,8 @@
-import PencilRestriction
+module
+
+public import PencilRestriction
+
+@[expose] public section
 
 /-! Only finiteness of exceptional points along affine lines is
 needed to choose the auxiliary projections. -/

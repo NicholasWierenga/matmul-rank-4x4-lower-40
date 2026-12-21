@@ -1,4 +1,8 @@
-import PencilCases334
+module
+
+public import PencilCases334
+
+@[expose] public section
 
 /-! At z = 3, each member of the fixed pencil supplies a row
 annihilating the normalizing column. At every label we obtain a

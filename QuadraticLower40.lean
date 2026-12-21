@@ -1,5 +1,9 @@
-import QuadraticUpper40
-import WordDerivation40
+module
+
+public import QuadraticUpper40
+public import WordDerivation40
+
+@[expose] public section
 
 namespace Length39.Null
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

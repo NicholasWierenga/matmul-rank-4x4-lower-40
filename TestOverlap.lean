@@ -1,4 +1,8 @@
-import MatrixTests
+module
+
+public import MatrixTests
+
+@[expose] public section
 
 /-! Five independent column maps allow at most one independent
 diagonal among their coordinate readings. -/

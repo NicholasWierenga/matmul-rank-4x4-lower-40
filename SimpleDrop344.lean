@@ -1,5 +1,9 @@
-import Generator344
-import SixSimple344
+module
+
+public import Generator344
+public import SixSimple344
+
+@[expose] public section
 
 /-! A missing rank-one test supplies generators separating the two
 dual directions annihilating the image at the drop. -/

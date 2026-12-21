@@ -1,5 +1,9 @@
-import VariableFour40
-import PencilFaithful40
+module
+
+public import VariableFour40
+public import PencilFaithful40
+
+@[expose] public section
 
 /-! A projected system of at most four physical maps has an evaluation of rank at most two. -/
 namespace Length39.Four

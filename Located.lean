@@ -1,6 +1,10 @@
-import UseCorner
-import PairUpper
-import SmallOperator
+module
+
+public import UseCorner
+public import PairUpper
+public import SmallOperator
+
+@[expose] public section
 
 /-! Physical rows, the associated test operators, and a fixed
 normalization can all be chosen on each good hyperplane. -/

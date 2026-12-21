@@ -1,5 +1,9 @@
-import StrongLow40
-import GlueOpen40
+module
+
+public import StrongLow40
+public import GlueOpen40
+
+@[expose] public section
 
 /-! A linear variation which is represented by a pure tensor in its
 own direction is represented by a common row in every direction. -/

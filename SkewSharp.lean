@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! At three independent row pairs with everywhere-injective
 evaluation, the skew constraint is onto the whole four-space. -/

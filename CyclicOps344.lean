@@ -1,4 +1,8 @@
-import BaseConic344
+module
+
+public import BaseConic344
+
+@[expose] public section
 
 /-! A cyclic endomorphism controls the three evaluations and the
 four test rows. -/

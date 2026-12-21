@@ -1,4 +1,8 @@
-import Strict334
+module
+
+public import Strict334
+
+@[expose] public section
 
 /-! Choose a generic hyperplane and unit normalization for the hypothetical
 length-26 case. All inequalities in the resulting window are unconditional. -/

@@ -1,4 +1,8 @@
-import RegularCyclic40
+module
+
+public import RegularCyclic40
+
+@[expose] public section
 
 /-! Defect rows with multiplication rank at most two give a forbidden family of supported lifts. -/
 namespace Length39.Three

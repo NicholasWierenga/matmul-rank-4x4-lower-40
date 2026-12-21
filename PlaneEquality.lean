@@ -1,4 +1,8 @@
-import PlaneFifteen
+module
+
+public import PlaneFifteen
+
+@[expose] public section
 
 /-! Vanishing of a family on a plane forces exact product dimension
 fifteen and full support on the plane. -/

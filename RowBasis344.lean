@@ -1,5 +1,9 @@
-import RowRestrict344
-import MMRank.RankOneHyperplanes
+module
+
+public import RowRestrict344
+public import MMRank.RankOneHyperplanes
+
+@[expose] public section
 
 /-! A basis consisting of label values yields three simple tests.
 Each test vanishes off the labels missed by one direction in H. -/

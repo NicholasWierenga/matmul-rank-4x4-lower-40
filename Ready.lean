@@ -1,5 +1,9 @@
-import ExtremalSecond
-import Robust
+module
+
+public import ExtremalSecond
+public import Robust
+
+@[expose] public section
 
 /-! Simultaneous normalization and projection with robust point tests. -/
 namespace Rank38

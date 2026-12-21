@@ -1,4 +1,8 @@
-import Varying39
+module
+
+public import Varying39
+
+@[expose] public section
 
 /-! In the remaining case every component is live and has
 dimension one. The saturated space is a hyperplane in the

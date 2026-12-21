@@ -1,4 +1,8 @@
-import FourPoints344
+module
+
+public import FourPoints344
+
+@[expose] public section
 
 namespace Rect33.Low.Four
 open Matrix Module MMRank Projection44 Rank344 Rank39

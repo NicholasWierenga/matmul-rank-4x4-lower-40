@@ -1,5 +1,9 @@
-import CubicOpen40
-import CubicPencil40
+module
+
+public import CubicOpen40
+public import CubicPencil40
+
+@[expose] public section
 
 /-! A common factor forces all evaluated words on its multiples
 into a fixed code. A quadratic factor makes the code zero. For

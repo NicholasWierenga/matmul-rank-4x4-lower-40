@@ -1,4 +1,8 @@
-import SharpDimension40
+module
+
+public import SharpDimension40
+
+@[expose] public section
 
 /-! A generic chart loses at most one row-span dimension. -/
 namespace Length39.Small

@@ -1,4 +1,8 @@
-import FamilyFive40
+module
+
+public import FamilyFive40
+
+@[expose] public section
 
 namespace Length39.FiveVar
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

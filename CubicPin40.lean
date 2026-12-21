@@ -1,4 +1,8 @@
-import FormRelations40
+module
+
+public import FormRelations40
+
+@[expose] public section
 
 /-! A cubic space divisible by a fixed linear factor cannot attain the
 maximum product dimension when there is a quadratic relation. -/

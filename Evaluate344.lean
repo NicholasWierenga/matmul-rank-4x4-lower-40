@@ -1,4 +1,8 @@
-import Evaluation344
+module
+
+public import Evaluation344
+
+@[expose] public section
 
 /-! Evaluation of the readings together with the four diagonal maps. -/
 namespace Rect33

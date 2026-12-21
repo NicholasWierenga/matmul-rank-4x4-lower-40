@@ -1,4 +1,8 @@
-import SixAxes344
+module
+
+public import SixAxes344
+
+@[expose] public section
 
 /-! First labels in an arbitrary root frame, before normalization. -/
 

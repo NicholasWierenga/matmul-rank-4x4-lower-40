@@ -1,5 +1,9 @@
-import Independent344
-import WindowShift344
+module
+
+public import Independent344
+public import WindowShift344
+
+@[expose] public section
 
 /-! An extra dimension of the dual kernel does not remain common
 to a second generic column. -/

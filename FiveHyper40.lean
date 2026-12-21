@@ -1,4 +1,8 @@
-import FreeLow40
+module
+
+public import FreeLow40
+
+@[expose] public section
 
 /-! Every wide center has a blocked plane. Varying the center
 forces a fixed blocked hyperplane in the full argument space. -/

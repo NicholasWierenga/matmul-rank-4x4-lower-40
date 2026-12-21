@@ -1,4 +1,8 @@
-import AltSix39
+module
+
+public import AltSix39
+
+@[expose] public section
 
 /-! A second use of the quotient ratio theorem for the
 three-dimensional full space on the variable six branch. -/

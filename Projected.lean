@@ -1,4 +1,8 @@
-import Support
+module
+
+public import Support
+
+@[expose] public section
 
 /-! Restrict the normalizing row variable to the three-plane given by J.
 The second and third coefficient spaces keep their original dimensions. -/

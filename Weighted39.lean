@@ -1,5 +1,9 @@
-import SupportLine39
-import Inactive39
+module
+
+public import SupportLine39
+public import Inactive39
+
+@[expose] public section
 
 /-! Matrices with columns in a subspace. Define the weighted
 first-factor map associated with the decomposable word. -/

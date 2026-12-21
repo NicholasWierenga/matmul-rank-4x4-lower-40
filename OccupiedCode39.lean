@@ -1,4 +1,8 @@
-import JumpFour39
+module
+
+public import JumpFour39
+
+@[expose] public section
 
 /-! If a six-dimensional space of words evaluates into a
 two-dimensional column space then the evaluated words fill

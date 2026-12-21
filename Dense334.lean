@@ -1,4 +1,8 @@
-import Uniform334
+module
+
+public import Uniform334
+
+@[expose] public section
 
 /-! Generic columns and dense sets of normalizations. The predicates
 are formulated without any topology on the field. -/

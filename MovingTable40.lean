@@ -1,4 +1,8 @@
-import TwoCenter40
+module
+
+public import TwoCenter40
+
+@[expose] public section
 
 /-! Lifting through multiplication by the rank-drop row produces tables of matrices. Their evaluations are injective on the six-dimensional image. -/
 namespace Length39.Four

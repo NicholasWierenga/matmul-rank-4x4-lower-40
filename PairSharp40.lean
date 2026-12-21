@@ -1,5 +1,9 @@
-import SupportedOne40
-import FourRankDrop40
+module
+
+public import SupportedOne40
+public import FourRankDrop40
+
+@[expose] public section
 
 /-! Two independent blocked directions cost five dimensions outside the physical readings. At a row with no supported test the cost increases to six. -/
 namespace Length39.Four

@@ -1,4 +1,8 @@
-import QuotientRatio
+module
+
+public import QuotientRatio
+
+@[expose] public section
 
 /-! A three-space of operators from dimension four having evaluation
 rank at least two everywhere off zero has a row of injective evaluation.

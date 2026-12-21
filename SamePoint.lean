@@ -1,5 +1,9 @@
-import FiniteAssign
-import MissingAt
+module
+
+public import FiniteAssign
+public import MissingAt
+
+@[expose] public section
 
 /-! Once all lifts agree, the off-hyperplane second tests agree
 after cross multiplication, too. The multiplication identity then

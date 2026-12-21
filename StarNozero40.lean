@@ -1,4 +1,8 @@
-import CarrierOne40
+module
+
+public import CarrierOne40
+
+@[expose] public section
 
 /-! A nonzero full first-conductor word has no zero divisor
 in the multiplier space. -/

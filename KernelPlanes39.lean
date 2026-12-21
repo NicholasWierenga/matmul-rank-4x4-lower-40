@@ -1,4 +1,8 @@
-import LinesAt39
+module
+
+public import LinesAt39
+
+@[expose] public section
 
 /-! A generic column retains the three-kernel obstruction
 at length 39. -/

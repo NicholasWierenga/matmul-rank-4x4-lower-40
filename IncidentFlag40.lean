@@ -1,4 +1,8 @@
-import TwoCorrection40
+module
+
+public import TwoCorrection40
+
+@[expose] public section
 
 /-! On a three-dimensional slice of centers, two distinct defect directions require six dimensions of lifts beyond the span of their values. -/
 namespace Length39.Four

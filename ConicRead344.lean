@@ -1,4 +1,8 @@
-import ConicPair344
+module
+
+public import ConicPair344
+
+@[expose] public section
 
 /-! A conic on the support of the first conductor transfers
 to a quadratic identity for all physical tests generated there. -/

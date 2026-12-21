@@ -1,5 +1,9 @@
-import FourCount40
-import DualLarge40
+module
+
+public import FourCount40
+public import DualLarge40
+
+@[expose] public section
 
 /-! A full dual kernel cannot contain the projections of the entire base
 onto any one of its multiplier classes. -/

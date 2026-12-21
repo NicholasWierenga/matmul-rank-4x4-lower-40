@@ -1,4 +1,8 @@
-import QuietCross40
+module
+
+public import QuietCross40
+
+@[expose] public section
 
 /-! At most three labels are missing from a codimension-one subspace of the lifted code. -/
 namespace Length39.Four

@@ -1,5 +1,9 @@
-import CubicFind40
-import NoDual26
+module
+
+public import CubicFind40
+public import NoDual26
+
+@[expose] public section
 
 /-! Vanishing of the alternating products gives a full
 second word supported on one physical row. -/

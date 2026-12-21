@@ -1,4 +1,8 @@
-import PlaneOutputs40
+module
+
+public import PlaneOutputs40
+
+@[expose] public section
 
 /-! Families of rank-one maps in the image of a conductor defect. -/
 namespace Length39.Three

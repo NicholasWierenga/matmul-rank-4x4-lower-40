@@ -1,4 +1,8 @@
-import Direction
+module
+
+public import Direction
+
+@[expose] public section
 
 /-! Select the projection with all the required avoidance properties
 and an explicit set of six labels detecting plane quadrics. -/

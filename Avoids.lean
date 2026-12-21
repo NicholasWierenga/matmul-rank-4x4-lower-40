@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! Commuting operators singled out by a hyperplane without a
 simultaneous eigenvector. All invariant subspaces inside that

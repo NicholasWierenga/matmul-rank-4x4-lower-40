@@ -1,4 +1,8 @@
-import JumpValues40
+module
+
+public import JumpValues40
+
+@[expose] public section
 
 /-! If there are three or more defect directions then the
 output map has exactly four new axes. All the outputs of the

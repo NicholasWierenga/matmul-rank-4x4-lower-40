@@ -1,5 +1,9 @@
-import SecondAll40
-import ZeroClasses40
+module
+
+public import SecondAll40
+public import ZeroClasses40
+
+@[expose] public section
 
 /-! Scalar components of total alternation. A nonzero component
 allows two different choices of the first argument modulo its kernel. -/

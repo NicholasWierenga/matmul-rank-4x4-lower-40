@@ -1,5 +1,9 @@
-import Sheet40
-import PlaneColumns40
+module
+
+public import Sheet40
+public import PlaneColumns40
+
+@[expose] public section
 
 /-! Two rows of an incident chart annihilate the column pairs obtained
 from second-conductor words on the plane they span. -/

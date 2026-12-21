@@ -1,4 +1,8 @@
-import FirstProduct40
+module
+
+public import FirstProduct40
+
+@[expose] public section
 
 /-! Compensated rescaling of labels acts by a square on the first
 conductor and leaves its physical realization unchanged. -/

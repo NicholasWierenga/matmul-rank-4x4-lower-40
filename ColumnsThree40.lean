@@ -1,4 +1,8 @@
-import FullColumns40
+module
+
+public import FullColumns40
+
+@[expose] public section
 
 /-!
 # Specializing a fixed system of column maps

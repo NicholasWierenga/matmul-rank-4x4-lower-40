@@ -1,4 +1,8 @@
-import Kernel
+module
+
+public import Kernel
+
+@[expose] public section
 
 /-! If a common line is killed by every second-conductor value, the
 projected reciprocal families take values on that line. The fourth

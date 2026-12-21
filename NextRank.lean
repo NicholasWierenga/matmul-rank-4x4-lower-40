@@ -1,4 +1,8 @@
-import CombinedReads
+module
+
+public import CombinedReads
+
+@[expose] public section
 
 /-! At a singular parameter, the response cokernel has dimension
 two. At a second parameter that kills one of the same labels, its

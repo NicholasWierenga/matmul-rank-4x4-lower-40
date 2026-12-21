@@ -1,4 +1,8 @@
-import ExactSeven39
+module
+
+public import ExactSeven39
+
+@[expose] public section
 
 /-! Products of projected first-conductor words with zero
 projected matrices lie in the four-dimensional space of tests

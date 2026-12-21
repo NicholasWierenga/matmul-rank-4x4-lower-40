@@ -1,5 +1,9 @@
-import ExtraSix40
-import QuietTwo40
+module
+
+public import ExtraSix40
+public import QuietTwo40
+
+@[expose] public section
 
 /-! A fully invariant lift would also contain every second
 word. Its output would then be sixteen-dimensional. -/

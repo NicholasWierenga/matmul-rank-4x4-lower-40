@@ -1,4 +1,8 @@
-import Coordinates334
+module
+
+public import Coordinates334
+
+@[expose] public section
 
 /-! The four atom directions give a decomposition of each second
 coefficient. On the conductor, comparison of the three first coordinates

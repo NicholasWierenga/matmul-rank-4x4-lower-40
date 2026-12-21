@@ -1,11 +1,15 @@
-import FiveOmit40
-import FiveHyper40
-import FiveSymmetric40
-import FiveRowSpace40
-import FiveSkew40
-import FivePlaneCap40
-import ActiveAll40
-import FiveChart40
+module
+
+public import FiveOmit40
+public import FiveHyper40
+public import FiveSymmetric40
+public import FiveRowSpace40
+public import FiveSkew40
+public import FivePlaneCap40
+public import ActiveAll40
+public import FiveChart40
+
+@[expose] public section
 
 /-! Keep track of the missing positions when taking support of
 a simple row pair. The possible loss drops from one to zero

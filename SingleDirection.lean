@@ -1,4 +1,8 @@
-import FullRegular
+module
+
+public import FullRegular
+
+@[expose] public section
 
 /-! There is at most one full column direction at projected
 dimension four. -/

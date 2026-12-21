@@ -1,5 +1,9 @@
-import QuietFull39
-import DoubleCap39
+module
+
+public import QuietFull39
+public import DoubleCap39
+
+@[expose] public section
 
 /-! A varying defect line at six projected dimensions would
 give nonzero output on the lifted space. -/

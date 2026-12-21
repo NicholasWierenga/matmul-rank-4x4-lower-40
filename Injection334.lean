@@ -1,4 +1,8 @@
-import Large334
+module
+
+public import Large334
+
+@[expose] public section
 
 /-! With five atoms the compatible maps are all injective except at
 zero. Together with the six-dimensional case this covers all z = 3

@@ -1,5 +1,9 @@
-import SixCoords344
-import SixRead344
+module
+
+public import SixCoords344
+public import SixRead344
+
+@[expose] public section
 
 /-! The projected root cross-ratio depends only on the two-dimensional
 space of blind readings. No parametrization of a second conic is needed. -/

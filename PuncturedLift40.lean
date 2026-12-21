@@ -1,4 +1,8 @@
-import ThreePlanes40
+module
+
+public import ThreePlanes40
+
+@[expose] public section
 
 /-!
 # Rotating the endpoint

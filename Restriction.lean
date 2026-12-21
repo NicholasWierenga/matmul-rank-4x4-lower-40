@@ -1,6 +1,10 @@
-import MMRank.CoefficientMaps
-import MMRank.LinearSubstitution
-import MMRank.TraceDuality
+module
+
+public import MMRank.CoefficientMaps
+public import MMRank.LinearSubstitution
+public import MMRank.TraceDuality
+
+@[expose] public section
 
 /-! Delete a column of the first input and eliminate one row of output tests. -/
 namespace Rank344

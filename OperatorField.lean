@@ -1,4 +1,8 @@
-import Captures
+module
+
+public import Captures
+
+@[expose] public section
 
 /-! Write the chart operators as a linear family on the ambient row
 space. All assertions of intrinsic meaning are on its hyperplane. -/

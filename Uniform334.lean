@@ -1,6 +1,10 @@
-import Residual334
-import Ratio334
-import TwoLines334
+module
+
+public import Residual334
+public import Ratio334
+public import TwoLines334
+
+@[expose] public section
 
 /-! The residual columns span all three dimensions. Their restrictions
 to a generic plane cannot lie on two lines. Hence all their eigenvalues,

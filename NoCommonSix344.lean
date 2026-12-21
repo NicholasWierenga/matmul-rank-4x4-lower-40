@@ -1,4 +1,8 @@
-import ScaleLow344
+module
+
+public import ScaleLow344
+
+@[expose] public section
 
 /-! In the six-word case no two-dimensional space of directions
 can block the same plane. Even a common blocked line would

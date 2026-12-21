@@ -1,4 +1,8 @@
-import ProjectedFour39
+module
+
+public import ProjectedFour39
+
+@[expose] public section
 
 /-! Lower bounds on evaluation kernels from the losses of
 three restrictions through an incident row. -/

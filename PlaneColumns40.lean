@@ -1,4 +1,8 @@
-import TwoReduction40
+module
+
+public import TwoReduction40
+
+@[expose] public section
 
 namespace Length39.Small
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 High39

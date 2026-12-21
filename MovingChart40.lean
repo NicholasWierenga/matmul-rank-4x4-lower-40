@@ -1,4 +1,8 @@
-import TightBound40
+module
+
+public import TightBound40
+
+@[expose] public section
 
 /-! For a chart of maximal restriction rank, every infinitesimal change
 in the chart sends a kernel element into the old restricted image. This

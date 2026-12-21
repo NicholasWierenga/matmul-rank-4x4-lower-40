@@ -1,5 +1,9 @@
-import DoubleRestriction40
-import Differentials40
+module
+
+public import DoubleRestriction40
+public import Differentials40
+
+@[expose] public section
 
 /-! Differentiation on the fixed coefficient system. -/
 namespace Length39.Three

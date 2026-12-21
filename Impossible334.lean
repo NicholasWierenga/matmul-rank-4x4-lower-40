@@ -1,5 +1,9 @@
-import Rays334
-import Conic334
+module
+
+public import Rays334
+public import Conic334
+
+@[expose] public section
 
 /-! A common cross-ratio is impossible. Use a non-simple residual
 first coefficient and choose a nonzero column mapping to the

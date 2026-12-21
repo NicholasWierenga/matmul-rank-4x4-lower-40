@@ -1,4 +1,8 @@
-import Twice334
+module
+
+public import Twice334
+
+@[expose] public section
 
 /-! For six distinct atoms, each last plane contains at most two
 directions. A first hyperplane can kill at most two first directions

@@ -1,5 +1,9 @@
-import Cases334
-import MMRank.JointSymmetrizerNZDimension
+module
+
+public import Cases334
+public import MMRank.JointSymmetrizerNZDimension
+
+@[expose] public section
 
 /-! With at least three second-conductor dimensions and at least five
 first-product dimensions, no fixed nonzero row can be blocked. The

@@ -1,4 +1,8 @@
-import ChartPencil
+module
+
+public import ChartPencil
+
+@[expose] public section
 
 /-! Keeping the normalizing word while moving the projection.
 An identity for all but finitely many projected second conductors

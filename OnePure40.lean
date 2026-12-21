@@ -1,4 +1,8 @@
-import OneRead40
+module
+
+public import OneRead40
+
+@[expose] public section
 
 namespace Length39.Four.Relations.Global
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

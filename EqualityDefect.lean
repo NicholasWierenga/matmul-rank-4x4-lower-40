@@ -1,4 +1,8 @@
-import TripleSize
+module
+
+public import TripleSize
+
+@[expose] public section
 
 /-! Equality in the three-center count confines every value of
 the whole defect map to the image at a single row. -/

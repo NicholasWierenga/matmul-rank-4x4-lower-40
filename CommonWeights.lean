@@ -1,5 +1,9 @@
-import Mobius
-import Homogeneous11
+module
+
+public import Mobius
+public import Homogeneous11
+
+@[expose] public section
 
 /-! The projective comparison on 23 labels gives an identity
 valid at every parameter, including exceptional labels. -/

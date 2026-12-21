@@ -1,8 +1,12 @@
-import MMRank.NonsingularBilinear
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Module
-import Mathlib.Tactic.LinearCombination
+module
+
+public import MMRank.NonsingularBilinear
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 /-! Up to the first three coefficients of a vanishing wedge on an affine
 line. No derivative or division by an integer is used. -/

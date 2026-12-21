@@ -1,4 +1,8 @@
-import PatchOverlap
+module
+
+public import PatchOverlap
+
+@[expose] public section
 
 /-! Agreement on every direction of a nonempty open set
 would already suffice for the impossible extension. -/

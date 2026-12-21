@@ -1,4 +1,8 @@
-import GrowthFour
+module
+
+public import GrowthFour
+
+@[expose] public section
 
 /-! Lifts of all pure tensors give the full linear map space
 with values in the target subspace. -/

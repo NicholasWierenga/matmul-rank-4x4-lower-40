@@ -1,5 +1,9 @@
-import RootRows344
-import EigenRead344
+module
+
+public import RootRows344
+public import EigenRead344
+
+@[expose] public section
 
 /-! Every eigenfunctional sees at least two active root labels
 outside the projected predecessor. -/

@@ -1,4 +1,8 @@
-import Mix334
+module
+
+public import Mix334
+
+@[expose] public section
 
 /-! A pure second-conductor row forces dependence of three
 columns. The resulting cubic identities extend to all arguments. -/

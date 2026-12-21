@@ -1,4 +1,8 @@
-import ConicRead344
+module
+
+public import ConicRead344
+
+@[expose] public section
 
 /-! Dimensions of overlapping translates of a word space. -/
 namespace Rect33.Low

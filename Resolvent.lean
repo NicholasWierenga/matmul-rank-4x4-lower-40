@@ -1,5 +1,9 @@
-import Rank37
-import Mathlib.LinearAlgebra.Matrix.SchurComplement
+module
+
+public import Rank37
+public import Mathlib.LinearAlgebra.Matrix.SchurComplement
+
+@[expose] public section
 
 /-! Two operators with commutator of rank at most one have a common
 eigenvector over an algebraically closed field, in any characteristic.

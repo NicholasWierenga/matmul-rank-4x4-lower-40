@@ -1,5 +1,9 @@
-import Saturation
-import Restriction
+module
+
+public import Saturation
+public import Restriction
+
+@[expose] public section
 
 /-!
 The lower bounds concern exact bilinear algorithms over an arbitrary field.

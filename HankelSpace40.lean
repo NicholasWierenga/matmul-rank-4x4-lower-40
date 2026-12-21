@@ -1,5 +1,9 @@
-import HankelRead
-import LowEval40
+module
+
+public import HankelRead
+public import LowEval40
+
+@[expose] public section
 
 namespace Length39.Hankel
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 High39

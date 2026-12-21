@@ -1,4 +1,8 @@
-import Rank38
+module
+
+public import Rank38
+
+@[expose] public section
 
 /-! Suppose M D is just one dimension larger than D and contains
 no nonzero M-invariant space. A nonconstant multiplier must

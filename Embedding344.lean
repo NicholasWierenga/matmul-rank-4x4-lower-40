@@ -1,5 +1,9 @@
-import Dual344
-import Response344
+module
+
+public import Dual344
+public import Response344
+
+@[expose] public section
 
 /-! The dual span contains every linear reading of a column response. -/
 namespace Rect33

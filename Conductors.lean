@@ -1,13 +1,17 @@
-import Geometry
-import MMRank.SecondConductorIntoFamily
-import MMRank.InvariantPointSpan
-import MMRank.AlgebraicClosureReduction
-import MMRank.PointTestRecalibration
-import MMRank.PointTestColumnCore
-import MMRank.PhysicalConductorBounds
-import MMRank.RestrictedTwoConductorBound
-import MMRank.NoZeroDivisorGrowth
-import MMRank.PointWordPhysical
+module
+
+public import Geometry
+public import MMRank.SecondConductorIntoFamily
+public import MMRank.InvariantPointSpan
+public import MMRank.AlgebraicClosureReduction
+public import MMRank.PointTestRecalibration
+public import MMRank.PointTestColumnCore
+public import MMRank.PhysicalConductorBounds
+public import MMRank.RestrictedTwoConductorBound
+public import MMRank.NoZeroDivisorGrowth
+public import MMRank.PointWordPhysical
+
+@[expose] public section
 
 /-! Connect the rectangular dimension argument with Ivanov's coordinate modules. -/
 namespace Rank344

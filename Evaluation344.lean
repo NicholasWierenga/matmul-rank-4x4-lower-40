@@ -1,4 +1,8 @@
-import Five344
+module
+
+public import Five344
+
+@[expose] public section
 
 /-! Evaluation of the dual span has codimension at most the
 number of independent tests on the missing labels. -/

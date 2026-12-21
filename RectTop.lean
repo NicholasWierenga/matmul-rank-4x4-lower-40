@@ -1,4 +1,8 @@
-import RectFamily
+module
+
+public import RectFamily
+
+@[expose] public section
 
 /-! Only the equality case of second-conductor growth survives. -/
 namespace Rank39

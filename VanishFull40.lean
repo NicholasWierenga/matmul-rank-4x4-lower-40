@@ -1,4 +1,8 @@
-import NarrowThree40
+module
+
+public import NarrowThree40
+
+@[expose] public section
 
 /-! Any invertible physical map rules out a nonzero full first conductor. -/
 namespace Length39.Four.Relations

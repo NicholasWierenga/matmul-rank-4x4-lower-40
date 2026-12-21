@@ -1,4 +1,8 @@
-import Column334
+module
+
+public import Column334
+
+@[expose] public section
 
 /-! Realize second-conductor words as column families and isolate the
 equality case in their capacity bound. -/

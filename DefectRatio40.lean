@@ -1,4 +1,8 @@
-import FitGap40
+module
+
+public import FitGap40
+
+@[expose] public section
 
 /-! On an incidence-free plane the defect never vanishes.
 Taking ratios of its readings therefore gives functions regular

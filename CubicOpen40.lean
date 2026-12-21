@@ -1,4 +1,8 @@
-import CubicTarget40
+module
+
+public import CubicTarget40
+
+@[expose] public section
 
 /-! Choose a common family of charts where a pair of cubics is
 coprime. Any three cubics can be moved into such charts without

@@ -1,5 +1,9 @@
-import Refined40
-import PolynomialModel40
+module
+
+public import Refined40
+public import PolynomialModel40
+
+@[expose] public section
 
 /-! Minimum growth under a product without zero divisors makes both
 factors, and their product, interpolation codes after deleting repeated

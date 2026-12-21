@@ -1,6 +1,10 @@
-import Simple334
-import Distinct334
-import Drop334
+module
+
+public import Simple334
+public import Distinct334
+public import Drop334
+
+@[expose] public section
 
 /-! The growing block would have three simple members with distinct
 first factors. This excludes growth one at z = 4. -/

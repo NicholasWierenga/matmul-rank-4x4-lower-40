@@ -1,4 +1,8 @@
-import Cap344
+module
+
+public import Cap344
+
+@[expose] public section
 
 /-! The first conductor gains at least two dimensions whenever
 its dimension is at least two. The proof uses the sharp plane

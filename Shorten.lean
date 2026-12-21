@@ -1,4 +1,8 @@
-import Reduction
+module
+
+public import Reduction
+
+@[expose] public section
 
 /-! Equality in coordinate-product growth survives shortening at any
 active label. Each step removes just one projective multiplier point.

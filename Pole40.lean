@@ -1,4 +1,8 @@
-import SimpleAxis40
+module
+
+public import SimpleAxis40
+
+@[expose] public section
 
 /-! A rank-two evaluation with its associated plane and common row. -/
 namespace Length39.Four.Relations

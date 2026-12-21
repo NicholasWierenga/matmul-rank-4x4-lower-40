@@ -1,5 +1,9 @@
-import ActivePlane
-import BlockedTwo
+module
+
+public import ActivePlane
+public import BlockedTwo
+
+@[expose] public section
 
 /-! A fixed two-dimensional row image would force a common blocked
 vector by reciprocity. -/

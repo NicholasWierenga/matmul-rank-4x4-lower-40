@@ -1,4 +1,8 @@
-import FourCount40
+module
+
+public import FourCount40
+
+@[expose] public section
 
 /-! A crossed rank bound after removing one first coefficient per multiplier class. -/
 namespace Length39.ClassCross

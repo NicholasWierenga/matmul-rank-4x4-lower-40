@@ -1,4 +1,8 @@
-import NoFixedPlane40
+module
+
+public import NoFixedPlane40
+
+@[expose] public section
 
 /-! A plane shared by two independent maps on a typical chart forces
 a common zero of the projected symmetric families. -/

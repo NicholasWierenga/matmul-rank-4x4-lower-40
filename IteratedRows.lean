@@ -1,4 +1,8 @@
-import FullReduction
+module
+
+public import FullReduction
+
+@[expose] public section
 
 /-! Rows of the observability matrix for a four-dimensional operator. -/
 namespace Moving39

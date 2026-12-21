@@ -1,4 +1,8 @@
-import Columns39
+module
+
+public import Columns39
+
+@[expose] public section
 
 /-! A set not detected by any six quadratic evaluations lies on a
 conic. Use three point labels as the coordinate basis and test only

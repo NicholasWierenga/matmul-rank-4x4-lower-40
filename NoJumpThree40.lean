@@ -1,6 +1,10 @@
-import LocalFour40
-import NoFixedThree40
-import ColumnsThree40
+module
+
+public import LocalFour40
+public import NoFixedThree40
+public import ColumnsThree40
+
+@[expose] public section
 
 /-! Exclusion of the three-column case with three full and four projected second words. -/
 namespace Length39.Four

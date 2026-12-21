@@ -1,6 +1,10 @@
-import QuietStrand40
-import FullColumns40
-import DualLoss40
+module
+
+public import QuietStrand40
+public import FullColumns40
+public import DualLoss40
+
+@[expose] public section
 
 /-! If the full dual dimension reaches twenty-six, the generic
 projected columns come from full columns. The dimension after

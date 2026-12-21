@@ -1,4 +1,8 @@
-import Ready
+module
+
+public import Ready
+
+@[expose] public section
 
 /-! A two-direction estimate with no puncturing loss. Use an auxiliary
 full-support word t complementary to x and y. Pair the graph of the two

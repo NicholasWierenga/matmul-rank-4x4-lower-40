@@ -1,5 +1,9 @@
-import NoSurj334
-import Rows334
+module
+
+public import NoSurj334
+public import Rows334
+
+@[expose] public section
 
 /-! The crossed rank sums and the twelve atom labels force one
 coefficient pair of ranks two and two. -/

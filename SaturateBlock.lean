@@ -1,4 +1,8 @@
-import LargeLabel
+module
+
+public import LargeLabel
+
+@[expose] public section
 
 /-! At nine dimensions a family killed by a fixed row fills every
 matrix killing that row and the normalizing column. -/

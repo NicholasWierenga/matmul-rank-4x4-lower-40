@@ -1,4 +1,8 @@
-import Block334
+module
+
+public import Block334
+
+@[expose] public section
 
 /-! A single normalization at z = 3 fixes the compatible pencil
 for every other z = 3 normalization, including the growing case. -/

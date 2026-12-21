@@ -1,5 +1,9 @@
-import Puncturing
-import PlaneWords
+module
+
+public import Puncturing
+public import PlaneWords
+
+@[expose] public section
 
 /-! A nonzero projected symmetric family cannot vanish on a plane.
 The punctured two-direction count would require three missing labels,

@@ -1,4 +1,8 @@
-import Good334
+module
+
+public import Good334
+
+@[expose] public section
 
 /-! No scalar translate of a nonzero multiple of a good reference
 value can have rank below two. -/

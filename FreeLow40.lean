@@ -1,6 +1,10 @@
-import PencilSix40
-import DualLarge40
-import SixFour40
+module
+
+public import PencilSix40
+public import DualLarge40
+public import SixFour40
+
+@[expose] public section
 
 /-! If the full dual stays below 26, then every full response system
 has a nonzero row with at least two independent blocked values. -/

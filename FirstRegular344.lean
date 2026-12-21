@@ -1,4 +1,8 @@
-import NoBlock344
+module
+
+public import NoBlock344
+
+@[expose] public section
 
 /-! The normalized window can be chosen with nonvanishing first
 conductor products and second conductor dimension four, five or six. -/

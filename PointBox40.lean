@@ -1,4 +1,8 @@
-import SingularTables40
+module
+
+public import SingularTables40
+
+@[expose] public section
 
 /-! For seven lifted words, at most one dimension can disappear upon multiplication by a nonzero row. At an evaluation of rank at most two the correction accounts for the possible seventh dimension. -/
 namespace Length39.Four

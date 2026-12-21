@@ -1,5 +1,9 @@
-import SmallChart40
-import Multiplicity39
+module
+
+public import SmallChart40
+public import Multiplicity39
+
+@[expose] public section
 
 /-! If physical projection loses four dimensions, the first conductor
 is active at every label. Multiplicity at most three leaves enough

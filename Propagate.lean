@@ -1,4 +1,8 @@
-import MovedRow
+module
+
+public import MovedRow
+
+@[expose] public section
 
 /-! If the projected image of a full first test has rank at most
 one, every row of the full test annihilates the second matrices

@@ -1,4 +1,8 @@
-import SixRow40
+module
+
+public import SixRow40
+
+@[expose] public section
 
 /-! A generic chart supplies a rank-three row on every one of the label
 hyperplanes. This argument also applies when the full dimension is five.

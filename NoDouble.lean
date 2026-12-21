@@ -1,5 +1,9 @@
-import FullLower
-import ThinRows
+module
+
+public import FullLower
+public import ThinRows
+
+@[expose] public section
 
 /-! In a single column direction a plane of full second conductor
 rows would meet every second-label kernel. -/

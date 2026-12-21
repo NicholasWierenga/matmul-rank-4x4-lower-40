@@ -1,4 +1,8 @@
-import KernelSpecialization
+module
+
+public import KernelSpecialization
+
+@[expose] public section
 
 /-! Linear constraint matrices for the two conductors as the chart
 varies. A separate linear map records the products with the fixed

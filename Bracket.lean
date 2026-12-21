@@ -1,4 +1,8 @@
-import TripleRead
+module
+
+public import TripleRead
+
+@[expose] public section
 
 /-! The alternating obstruction takes values in the span of
 the responses of a generator of the distinguished kernel. -/

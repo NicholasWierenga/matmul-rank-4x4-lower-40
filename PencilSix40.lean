@@ -1,5 +1,9 @@
-import PencilFaithful40
-import ProductSixteen40
+module
+
+public import PencilFaithful40
+public import ProductSixteen40
+
+@[expose] public section
 
 /-! Extending the pencil injection through dimension six. -/
 namespace Length39.Small

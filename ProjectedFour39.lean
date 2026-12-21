@@ -1,4 +1,8 @@
-import NoAxis39
+module
+
+public import NoAxis39
+
+@[expose] public section
 
 /-! The physical column maps on a generic seven-dimensional
 projected conductor span at most four dimensions when the full

@@ -1,5 +1,9 @@
-import ConstantSix39
-import MMRank.ConnectivityCost
+module
+
+public import ConstantSix39
+public import MMRank.ConnectivityCost
+
+@[expose] public section
 
 /-! A saturation lemma. A three-dimensional subspace acting without
 zero divisors already costs two dimensions on each nonempty summand.

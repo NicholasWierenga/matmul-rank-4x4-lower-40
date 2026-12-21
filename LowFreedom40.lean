@@ -1,4 +1,8 @@
-import LowEval40
+module
+
+public import LowEval40
+
+@[expose] public section
 
 /-! A choice of low charts whose derivatives can be prescribed relative
 to any fixed finite set of constants. -/

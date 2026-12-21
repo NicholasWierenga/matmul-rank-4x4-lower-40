@@ -1,4 +1,8 @@
-import BoundaryRows40
+module
+
+public import BoundaryRows40
+
+@[expose] public section
 
 /-! The scalar quadrics of the full first product have no rank-one
 member when the total row span is a plane. -/

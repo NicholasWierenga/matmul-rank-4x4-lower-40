@@ -1,5 +1,9 @@
-import TestOverlap
-import TestEvaluation
+module
+
+public import TestOverlap
+public import TestEvaluation
+
+@[expose] public section
 
 /-! A live row rules out the possible overlapping diagonal. -/
 namespace High39.Tests

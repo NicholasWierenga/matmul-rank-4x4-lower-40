@@ -1,4 +1,8 @@
-import RegularCase40
+module
+
+public import RegularCase40
+
+@[expose] public section
 
 /-! Polynomial dependence along affine lines. These lemmas supply
 sections of varying kernels near a point of maximal rank. -/

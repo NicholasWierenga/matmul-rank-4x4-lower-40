@@ -1,5 +1,9 @@
-import Position334
-import Graph334
+module
+
+public import Position334
+public import Graph334
+
+@[expose] public section
 
 /-! A six-atom family in each orientation supplies a cubic bipartite
 graph. Every neighbor of an atom represents a different one of

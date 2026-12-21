@@ -1,5 +1,9 @@
-import Incident39
-import LiveOutput39
+module
+
+public import Incident39
+public import LiveOutput39
+
+@[expose] public section
 
 /-! At six projected dimensions and five full dimensions,
 the defect is one fixed line. A varying defect would require

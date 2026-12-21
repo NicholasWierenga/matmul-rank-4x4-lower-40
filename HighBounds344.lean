@@ -1,5 +1,9 @@
-import EvalGap344
-import Except344
+module
+
+public import EvalGap344
+public import Except344
+
+@[expose] public section
 
 /-! Four column maps force at least eighteen dual dimensions.
 At equality the evaluation loses no extra dimensions outside the readings. -/

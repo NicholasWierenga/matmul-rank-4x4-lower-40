@@ -1,4 +1,8 @@
-import CommonImage40
+module
+
+public import CommonImage40
+
+@[expose] public section
 
 /-! The only possible correction has zero image in an injective pencil, so the unprojected columns lie in the fixed space. -/
 namespace Length39.Four

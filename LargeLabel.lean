@@ -1,4 +1,8 @@
-import FourRequired
+module
+
+public import FourRequired
+
+@[expose] public section
 
 /-! The crossed flattening forces some second coefficient matrix
 to have rank at least two. -/

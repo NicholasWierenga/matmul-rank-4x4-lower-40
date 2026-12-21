@@ -1,4 +1,8 @@
-import Interpolation39
+module
+
+public import Interpolation39
+
+@[expose] public section
 
 /-! A composition identity for cubic rational maps forces degree
 one. We use divisibility to avoid arguments with derivatives. -/

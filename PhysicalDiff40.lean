@@ -1,5 +1,9 @@
-import InverseSize40
-import Differentials40
+module
+
+public import InverseSize40
+public import Differentials40
+
+@[expose] public section
 
 /-! A generic center admits arbitrary first derivatives while preserving a fixed linear system of operators. -/
 namespace Length39.Four.Relations

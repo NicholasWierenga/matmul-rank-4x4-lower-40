@@ -1,4 +1,8 @@
-import Active334
+module
+
+public import Active334
+
+@[expose] public section
 
 /-! Comparing the two complementary lifts produces a single operator.
 Every residual second coefficient is an eigenvector for its dual. -/

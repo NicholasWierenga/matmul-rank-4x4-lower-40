@@ -1,4 +1,8 @@
-import AmpleGrowth
+module
+
+public import AmpleGrowth
+
+@[expose] public section
 
 /-! A common blocked line is impossible when both projected
 conductors have dimension at least four. -/

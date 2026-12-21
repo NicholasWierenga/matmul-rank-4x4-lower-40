@@ -1,4 +1,8 @@
-import CubicFactor40
+module
+
+public import CubicFactor40
+
+@[expose] public section
 
 /-! A change of binary coordinates puts the quintic in a monic
 chart. Each degree uses the same translation and reflection. -/

@@ -1,4 +1,8 @@
-import OneJump
+module
+
+public import OneJump
+
+@[expose] public section
 
 /-! A nonzero answer limits each one-direction subspace to
 a single word whenever the defect values have dimension at most four. -/

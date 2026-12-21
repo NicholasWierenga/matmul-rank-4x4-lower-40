@@ -1,4 +1,8 @@
-import Rectangular32
+module
+
+public import Rectangular32
+
+@[expose] public section
 
 /-! At length 38 a fixed line can carry two column labels and a
 plane can carry six. Independent supports of size at most twelve

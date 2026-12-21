@@ -1,4 +1,8 @@
-import Rank39
+module
+
+public import Rank39
+
+@[expose] public section
 
 /-! If the full second conductor has dimension at most four,
 the full product grows by at least four. -/

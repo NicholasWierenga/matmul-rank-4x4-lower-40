@@ -1,4 +1,8 @@
-import RegularAlgebra40
+module
+
+public import RegularAlgebra40
+
+@[expose] public section
 
 /-! A fixed two-dimensional quotient of first defects lifts over every direction. -/
 namespace Length39.Three

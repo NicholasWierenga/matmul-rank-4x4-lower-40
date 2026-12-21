@@ -1,4 +1,8 @@
-import WindowShift344
+module
+
+public import WindowShift344
+
+@[expose] public section
 
 /-! Quadratic propagation along twelve directions in the same
 two-column plane forces every original label to have rank one there. -/

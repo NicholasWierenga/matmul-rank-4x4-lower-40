@@ -1,4 +1,8 @@
-import SixRatios39
+module
+
+public import SixRatios39
+
+@[expose] public section
 
 /-! A fixed four-dimensional extension exists. If the ratio
 corrections all vanish modulo the full three-space, the surviving

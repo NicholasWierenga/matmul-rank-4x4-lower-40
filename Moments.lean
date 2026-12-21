@@ -1,4 +1,8 @@
-import TransposePencil
+module
+
+public import TransposePencil
+
+@[expose] public section
 
 /-! Linear functionals on the moment curve are low-degree polynomials. -/
 namespace Square39

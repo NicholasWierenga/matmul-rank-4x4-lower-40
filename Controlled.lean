@@ -1,5 +1,9 @@
-import GeneralFive
-import BudgetAt
+module
+
+public import GeneralFive
+public import BudgetAt
+
+@[expose] public section
 
 /-! At a blocked row the combined tests account for only one
 dimension of evaluation. The remaining two are required, which

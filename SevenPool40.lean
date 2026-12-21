@@ -1,4 +1,8 @@
-import ExactOpen40
+module
+
+public import ExactOpen40
+
+@[expose] public section
 
 /-! Measuring the one-dimensional defect recovers every center. Together with the three full words their lifts span at least seven dimensions. -/
 namespace Length39.Four

@@ -1,4 +1,8 @@
-import CommonWeights
+module
+
+public import CommonWeights
+
+@[expose] public section
 
 /-! Five unmatched labels would give too many roots of one
 degree-eleven polynomial in the common subspace. -/

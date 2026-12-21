@@ -1,5 +1,9 @@
-import Direction334
-import Plane334
+module
+
+public import Direction334
+public import Plane334
+
+@[expose] public section
 
 /-! At z=4 the atom directions are in general position. This part
 rules out common annihilators without an e≥5 hypothesis. -/

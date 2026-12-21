@@ -1,4 +1,8 @@
-import AxisBinary40
+module
+
+public import AxisBinary40
+
+@[expose] public section
 
 /-! In a diagonal basis the three distinguished row functionals give
     coordinates both on the argument space and on the operator space. -/

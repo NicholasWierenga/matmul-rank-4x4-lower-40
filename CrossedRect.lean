@@ -1,4 +1,8 @@
-import ColumnMatch
+module
+
+public import ColumnMatch
+
+@[expose] public section
 
 /-! A rank count after regrouping indices of the rectangular
 multiplication tensor. There must be many first labels whose

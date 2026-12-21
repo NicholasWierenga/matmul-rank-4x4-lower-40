@@ -1,4 +1,8 @@
-import CubicProlong40
+module
+
+public import CubicProlong40
+
+@[expose] public section
 
 /-! Each alternating relation on the physical first matrices,
 with one middle row, reads a linear form on the second quotient.

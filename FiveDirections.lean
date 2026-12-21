@@ -1,4 +1,8 @@
-import RowData
+module
+
+public import RowData
+
+@[expose] public section
 
 /-! If every evaluation kernel has dimension at most two, five
 distinct good kernel directions cannot arise in dimension four. -/

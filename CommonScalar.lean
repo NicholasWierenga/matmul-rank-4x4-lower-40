@@ -1,5 +1,9 @@
-import Proportional
-import EightTests
+module
+
+public import Proportional
+public import EightTests
+
+@[expose] public section
 
 /-! All the contracted coefficient maps lie in one fixed line. -/
 namespace Five39

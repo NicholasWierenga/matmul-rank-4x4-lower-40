@@ -1,5 +1,9 @@
-import HankelRead
-import Moments
+module
+
+public import HankelRead
+public import Moments
+
+@[expose] public section
 
 /-! The rank-one moment curve in pencil coordinates. -/
 namespace Square39

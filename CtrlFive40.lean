@@ -1,7 +1,11 @@
-import FixedFive40
-import FourDual40
-import FreeLow40
-import FiveSymmetric40
+module
+
+public import FixedFive40
+public import FourDual40
+public import FreeLow40
+public import FiveSymmetric40
+
+@[expose] public section
 
 namespace Length39.FiveVar
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 Rank344 Five39 High39

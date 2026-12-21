@@ -1,4 +1,8 @@
-import FinitePair40
+module
+
+public import FinitePair40
+
+@[expose] public section
 
 /-! A nonzero full word has at least two physical row directions
 when the full dual kernel has at most fifteen dimensions. Thus any

@@ -1,4 +1,8 @@
-import Triad344
+module
+
+public import Triad344
+
+@[expose] public section
 
 /-! A two-space cannot meet each of three independent column modules.
 Reading the three coordinate rows recovers the coefficient of each

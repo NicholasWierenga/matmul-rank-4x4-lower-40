@@ -1,4 +1,8 @@
-import PlaneCode344
+module
+
+public import PlaneCode344
+
+@[expose] public section
 
 /-! Two independent generic columns cannot support disjoint
 nonzero first and second coefficient words. -/

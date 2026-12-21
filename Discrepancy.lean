@@ -1,4 +1,8 @@
-import OpenConflict
+module
+
+public import OpenConflict
+
+@[expose] public section
 
 /-! Whenever two incident charts disagree, every second test
 on their intersection kills the full kernel line. -/

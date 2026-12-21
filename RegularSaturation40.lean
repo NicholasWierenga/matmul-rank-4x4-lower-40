@@ -1,4 +1,8 @@
-import RegularSparse40
+module
+
+public import RegularSparse40
+
+@[expose] public section
 
 /-! At a sparse pair the common orthogonal is eighteen-dimensional. -/
 namespace Length39.Three

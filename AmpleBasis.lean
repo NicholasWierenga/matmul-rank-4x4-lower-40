@@ -1,5 +1,9 @@
-import WideOverlap
-import FrameWitness
+module
+
+public import WideOverlap
+public import FrameWitness
+
+@[expose] public section
 
 /-! Every ample configuration supplies an off-conic witness. -/
 namespace Square39

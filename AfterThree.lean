@@ -1,5 +1,9 @@
-import SaturationAtThree
-import NotStable
+module
+
+public import SaturationAtThree
+public import NotStable
+
+@[expose] public section
 
 /-! A full conductor of dimension three is incompatible with a
 generic projected conductor of dimension six. -/

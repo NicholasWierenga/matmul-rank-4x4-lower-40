@@ -1,4 +1,8 @@
-import Crossing
+module
+
+public import Crossing
+
+@[expose] public section
 
 /-! Six evaluation directions suffice for a contradiction. The image
 at the crossing of directions 0 and 1 contains the image lines for

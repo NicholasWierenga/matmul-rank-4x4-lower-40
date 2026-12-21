@@ -1,5 +1,9 @@
-import FullSecond
-import NoSingular
+module
+
+public import FullSecond
+public import NoSingular
+
+@[expose] public section
 
 /-! At projected dimension four each full column combination is zero
 or invertible. -/

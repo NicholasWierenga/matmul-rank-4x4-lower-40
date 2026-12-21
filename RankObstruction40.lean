@@ -1,5 +1,9 @@
-import ColumnsThree40
-import SmallGap40
+module
+
+public import ColumnsThree40
+public import SmallGap40
+
+@[expose] public section
 
 /-! A three-dimensional space of symmetrizers of a system on three
 variables forces either a row of rank at most two or a fixed image.

@@ -1,6 +1,10 @@
-import Conductors
-import MMRank.MatrixSubspaceGeneric
-import MMRank.TraceDuality
+module
+
+public import Conductors
+public import MMRank.MatrixSubspaceGeneric
+public import MMRank.TraceDuality
+
+@[expose] public section
 
 /-! At equality in the physical dimension bound, vary the normalizing column. -/
 namespace Rank344

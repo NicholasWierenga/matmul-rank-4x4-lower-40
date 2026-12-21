@@ -1,4 +1,8 @@
-import TightBound40
+module
+
+public import TightBound40
+
+@[expose] public section
 
 /-! A six-dimensional space of charts evaluating onto every row has
 at most one independent rank-one member for each prescribed factor. -/

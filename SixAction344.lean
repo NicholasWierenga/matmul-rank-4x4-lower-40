@@ -1,5 +1,9 @@
-import SixIso344
-import NoFlat344
+module
+
+public import SixIso344
+public import NoFlat344
+
+@[expose] public section
 
 /-! Evaluations as endomorphisms of the physical row space. -/
 namespace Rect33.Low.Six

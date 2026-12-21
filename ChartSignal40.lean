@@ -1,4 +1,8 @@
-import SignalCost40
+module
+
+public import SignalCost40
+
+@[expose] public section
 
 /-! Three independent full maps without a rank-one member give a nonsingular cubic pencil on every generic chart. -/
 namespace Length39.Four.Relations

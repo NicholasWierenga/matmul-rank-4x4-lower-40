@@ -1,5 +1,9 @@
-import Defect334
-import Kill334
+module
+
+public import Defect334
+public import Kill334
+
+@[expose] public section
 
 /-! Evaluation on a nonzero argument has a kernel of dimension at most
 two in the two positive-growth cases. -/

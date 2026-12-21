@@ -1,6 +1,10 @@
-import RigidPair40
-import PlaneLarge40
-import PlaneOpen40
+module
+
+public import RigidPair40
+public import PlaneLarge40
+public import PlaneOpen40
+
+@[expose] public section
 
 /-! Choose a nonempty open family of normals supporting good
 two-row restrictions. The chart at any such incident hyperplane

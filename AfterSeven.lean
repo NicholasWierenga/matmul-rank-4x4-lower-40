@@ -1,6 +1,10 @@
-import FourZero
-import EmptyFour
-import NoKernelLarge
+module
+
+public import FourZero
+public import EmptyFour
+public import NoKernelLarge
+
+@[expose] public section
 
 /-! The full second conductor has dimension at most seven. -/
 namespace High39

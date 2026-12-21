@@ -1,4 +1,8 @@
-import SixRatio344
+module
+
+public import SixRatio344
+
+@[expose] public section
 
 /-! Density is used only for linear, quadratic and fourth-degree
 identities in the distinguished middle direction. -/

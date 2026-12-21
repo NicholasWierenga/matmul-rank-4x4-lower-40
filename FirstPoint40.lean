@@ -1,5 +1,9 @@
-import NoPoint40
-import ZeroClasses40
+module
+
+public import NoPoint40
+public import ZeroClasses40
+
+@[expose] public section
 
 /-! In an extension of the output code orthogonal to the base,
 a whole multiplier class cannot be an independent component.

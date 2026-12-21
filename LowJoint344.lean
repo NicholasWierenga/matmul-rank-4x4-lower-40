@@ -1,8 +1,12 @@
-import FirstRegular344
-import QuotientSmall
-import NoCommon38
-import PlaneAlternative
-import CollapseKernel
+module
+
+public import FirstRegular344
+public import QuotientSmall
+public import NoCommon38
+public import PlaneAlternative
+public import CollapseKernel
+
+@[expose] public section
 
 /-! Joint-symmetry constraints for four, five and six second words. -/
 namespace Rect33.Low

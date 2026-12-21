@@ -1,4 +1,8 @@
-import FourValues40
+module
+
+public import FourValues40
+
+@[expose] public section
 
 /-! When the projected second conductor has dimension four, the varying spaces of defects have at most five dimensions in total. -/
 namespace Length39.Four

@@ -1,4 +1,8 @@
-import ColumnPlane
+module
+
+public import ColumnPlane
+
+@[expose] public section
 
 /-! An open set of rows meets a suitable incident hyperplane.
 For two good planes meeting that open set, find an open set

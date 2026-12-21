@@ -1,5 +1,9 @@
-import Pencil
-import SmallPencils
+module
+
+public import Pencil
+public import SmallPencils
+
+@[expose] public section
 
 /-! The exact bilinear rank of four by four matrix multiplication is at
 least 36 over every field. The conclusion allows arbitrary linear forms

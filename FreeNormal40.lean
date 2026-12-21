@@ -1,4 +1,8 @@
-import Strip40
+module
+
+public import Strip40
+
+@[expose] public section
 
 /-! A generic normal cuts the physical space injectively. -/
 namespace Length39.Small

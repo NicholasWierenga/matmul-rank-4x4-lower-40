@@ -1,4 +1,8 @@
-import FourFull
+module
+
+public import FourFull
+
+@[expose] public section
 
 /-! Openness of injectivity after restricting a varying family of
 linear maps to a varying kernel of constant dimension. -/

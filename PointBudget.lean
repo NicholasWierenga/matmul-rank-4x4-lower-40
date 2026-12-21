@@ -1,4 +1,8 @@
-import GroupBound
+module
+
+public import GroupBound
+
+@[expose] public section
 
 /-! Sum the point-word budgets over the fibers of a diagonal
 multiplier space. -/

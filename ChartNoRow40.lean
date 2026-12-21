@@ -1,4 +1,8 @@
-import NoCommonThree40
+module
+
+public import NoCommonThree40
+
+@[expose] public section
 
 /-! A common annihilator on a freely varying chart would make its other evaluations one-dimensional. -/
 namespace Length39.Four.Relations

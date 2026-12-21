@@ -1,4 +1,8 @@
-import StarProjection
+module
+
+public import StarProjection
+
+@[expose] public section
 
 /-! If every nonzero projected reciprocal family has rank at least two,
 a row with at most a one-dimensional evaluation kernel gives a strict

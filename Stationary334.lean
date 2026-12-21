@@ -1,4 +1,8 @@
-import Fixed334
+module
+
+public import Fixed334
+
+@[expose] public section
 
 /-! When z = 2, the physical first space is spanned by the six
 atoms and does not move under another z = 2 normalization. A

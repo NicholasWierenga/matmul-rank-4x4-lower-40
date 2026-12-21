@@ -1,4 +1,8 @@
-import Observe
+module
+
+public import Observe
+
+@[expose] public section
 
 /-! Transfer injectivity at the chosen row to all centers in the
 open set on which the raw screen remains injective. -/

@@ -1,4 +1,8 @@
-import SaturateBlock
+module
+
+public import SaturateBlock
+
+@[expose] public section
 
 /-! At product dimension fifteen, one wide label gives an
 injective evaluation of the two-row symmetrizers. -/

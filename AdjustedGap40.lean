@@ -1,4 +1,8 @@
-import JumpDual40
+module
+
+public import JumpDual40
+
+@[expose] public section
 
 /-! The canonical adjustment of the extra dual-kernel word and its space of diagonal directions. -/
 namespace Length39.Four

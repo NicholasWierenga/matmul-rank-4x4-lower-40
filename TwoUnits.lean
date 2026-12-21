@@ -1,4 +1,8 @@
-import LocalConstant
+module
+
+public import LocalConstant
+
+@[expose] public section
 
 /-! Two independent full-support rows on one chart allow the
 constant value space to be lifted in every center direction. -/

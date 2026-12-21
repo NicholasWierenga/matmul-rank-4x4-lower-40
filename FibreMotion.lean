@@ -1,4 +1,8 @@
-import FullReduction
+module
+
+public import FullReduction
+
+@[expose] public section
 
 /-! Specialization inside a fixed subspace of the defect domain
 along a moving hyperplane. -/

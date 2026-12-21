@@ -1,4 +1,8 @@
-import FullReduction
+module
+
+public import FullReduction
+
+@[expose] public section
 
 /-! Separate a distinguished functional on a plane from its
 one-dimensional kernel. -/

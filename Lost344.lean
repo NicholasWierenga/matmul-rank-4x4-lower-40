@@ -1,4 +1,8 @@
-import NoFive344
+module
+
+public import NoFive344
+
+@[expose] public section
 
 /-! Eighteen dual dimensions force a rank-three evaluation with
 one missing test. Its row line lies in the response kernel. -/

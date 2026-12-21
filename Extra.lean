@@ -1,5 +1,9 @@
-import Generic
-import ProjectedDimension
+module
+
+public import Generic
+public import ProjectedDimension
+
+@[expose] public section
 
 /-! The fourth row direction yields an additional dimension loss.
 On the sum of N and vD, every restricted test takes values on Kη.

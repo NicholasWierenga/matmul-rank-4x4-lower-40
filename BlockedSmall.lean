@@ -1,4 +1,8 @@
-import InvariantPlane
+module
+
+public import InvariantPlane
+
+@[expose] public section
 
 /-! If a pencil has a fixed image plane and all its nonzero
 members have rank two, it cannot share a kernel plane. -/

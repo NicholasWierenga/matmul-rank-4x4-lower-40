@@ -1,4 +1,8 @@
-import TwoRowsFull40
+module
+
+public import TwoRowsFull40
+
+@[expose] public section
 
 /-! A space of at least four full maps has a generic projected image of dimension at least four. -/
 namespace Length39.Four

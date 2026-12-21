@@ -1,4 +1,8 @@
-import TinySections
+module
+
+public import TinySections
+
+@[expose] public section
 
 /-! The component growth theorem bounds a saturated product by
 six dimensions when it grows by at most two and the ambient code

@@ -1,4 +1,8 @@
-import CorrectStrand40
+module
+
+public import CorrectStrand40
+
+@[expose] public section
 
 /-! Saturation at a row of low rank forces the corrected word
 to vanish in a chosen position. -/

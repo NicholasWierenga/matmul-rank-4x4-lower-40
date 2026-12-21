@@ -1,4 +1,8 @@
-import Limited344
+module
+
+public import Limited344
+
+@[expose] public section
 
 /-! At most one test is missing at any nonzero first direction. -/
 namespace Rect33

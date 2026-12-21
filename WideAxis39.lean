@@ -1,4 +1,8 @@
-import WideDrop39
+module
+
+public import WideDrop39
+
+@[expose] public section
 
 /-! Excluding a common output direction for the zero labels. -/
 namespace Length39.Projected

@@ -1,5 +1,9 @@
-import CrossDirection344
-import PencilDrops344
+module
+
+public import CrossDirection344
+public import PencilDrops344
+
+@[expose] public section
 
 /-! Every direction through a drop provides a square restriction.
 The size is four on a pure direction and three otherwise. -/

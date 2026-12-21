@@ -1,4 +1,9 @@
-import FreeNormal40
+module
+
+public import FreeNormal40
+
+@[expose] public section
+
 /-! Establish the uniform full-matrix row estimate without restricting
 the row to a previously chosen three-dimensional chart. -/
 namespace Length39.Small

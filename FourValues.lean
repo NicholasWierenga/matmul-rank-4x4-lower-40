@@ -1,4 +1,8 @@
-import FlagValues
+module
+
+public import FlagValues
+
+@[expose] public section
 
 /-! Applying the flag bounds to the last numerical case. -/
 namespace High39.Last

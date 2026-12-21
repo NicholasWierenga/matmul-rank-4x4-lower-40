@@ -1,5 +1,9 @@
-import Bound334
-import MMRank.LinearRankSum
+module
+
+public import Bound334
+public import MMRank.LinearRankSum
+
+@[expose] public section
 
 /-! A crossed flattening of the matrix multiplication tensor has rank
 equal to the product of the three sizes. A simple term contributes the

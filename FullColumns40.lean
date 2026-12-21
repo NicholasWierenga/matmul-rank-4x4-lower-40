@@ -1,4 +1,8 @@
-import SimpleRows40
+module
+
+public import SimpleRows40
+
+@[expose] public section
 
 /-! Transfer the full physical column bound to restrictions of a generic chart. -/
 namespace Length39.Three

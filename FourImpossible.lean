@@ -1,7 +1,11 @@
-import DeterminantRoot
-import InvariantRows
-import ExtendReading
-import NoCollapse
+module
+
+public import DeterminantRoot
+public import InvariantRows
+public import ExtendReading
+public import NoCollapse
+
+@[expose] public section
 
 /-! A projective determinant root forces exactly the forbidden
 collapse, excluding projected second dimension four. -/

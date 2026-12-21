@@ -1,4 +1,8 @@
-import FourFull
+module
+
+public import FourFull
+
+@[expose] public section
 
 /-! Two projections suffice to capture every full column map at
 a single good row. A center through the row of the first projection

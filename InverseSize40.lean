@@ -1,4 +1,8 @@
-import NoCompression40
+module
+
+public import NoCompression40
+
+@[expose] public section
 
 /-! No generic hyperplane admits an invertible reciprocal identification with three physical maps. -/
 namespace Length39.Four.Relations

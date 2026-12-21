@@ -1,4 +1,8 @@
-import ColumnPlane
+module
+
+public import ColumnPlane
+
+@[expose] public section
 
 /-! For every row on the generic hyperplane there is an active
 middle coefficient of restricted rank at least two. -/

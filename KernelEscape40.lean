@@ -1,4 +1,8 @@
-import SimpleFamilies40
+module
+
+public import SimpleFamilies40
+
+@[expose] public section
 
 /-! On a fixed kernel line there are at most two simple symmetrizer directions through each point. -/
 namespace Length39.Four.Chart

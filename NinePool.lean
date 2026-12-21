@@ -1,5 +1,9 @@
-import LiftColumns
-import NoFourth
+module
+
+public import LiftColumns
+public import NoFourth
+
+@[expose] public section
 
 /-! The five full words and the four lifted directions form
 a nine-dimensional space. A corrected column in the three-space

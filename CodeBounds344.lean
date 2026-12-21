@@ -1,4 +1,8 @@
-import CodeShift344
+module
+
+public import CodeShift344
+
+@[expose] public section
 
 /-! On a global conic, the products of overlapping second words
 are orthogonal to the overlapping tests. -/

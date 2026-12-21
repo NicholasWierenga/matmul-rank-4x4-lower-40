@@ -1,5 +1,9 @@
-import Overlap40
-import LowLift40
+module
+
+public import Overlap40
+public import LowLift40
+
+@[expose] public section
 
 /-! Construct a common five-space by differentiating the matches at
 one freely chosen chart. The common-row lemma makes all matches agree. -/

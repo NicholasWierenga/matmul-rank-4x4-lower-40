@@ -1,4 +1,8 @@
-import Resolvent
+module
+
+public import Resolvent
+
+@[expose] public section
 
 /-! A common eigenvector when the commutator has rank at most one. -/
 namespace Rank38

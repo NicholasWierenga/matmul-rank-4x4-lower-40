@@ -1,4 +1,8 @@
-import MatchTwo39
+module
+
+public import MatchTwo39
+
+@[expose] public section
 
 /-! Keep only second-factor words supported on live labels.
 They still generate all outputs after multiplication because

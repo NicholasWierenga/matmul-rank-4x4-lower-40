@@ -1,4 +1,8 @@
-import TwoLeft
+module
+
+public import TwoLeft
+
+@[expose] public section
 
 /-! A scalar extra test cannot coincide with a reading plus
 a nonzero diagonal on a regular chart. -/

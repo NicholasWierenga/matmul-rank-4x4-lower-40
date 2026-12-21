@@ -1,5 +1,9 @@
-import LowEval40
-import PlanePair40
+module
+
+public import LowEval40
+public import PlanePair40
+
+@[expose] public section
 
 namespace Length39.Small
 open Matrix Module MMRank Projection44 Rank38 Square39 Moving39 High39 SixLimit

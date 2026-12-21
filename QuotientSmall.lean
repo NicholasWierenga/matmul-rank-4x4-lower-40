@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! Under the cap on blocked rows and without a universal
 blocked line, the three-dimensional quotient has at most one

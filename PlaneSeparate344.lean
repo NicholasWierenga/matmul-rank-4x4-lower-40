@@ -1,5 +1,9 @@
-import Independent344
-import WindowShift344
+module
+
+public import Independent344
+public import WindowShift344
+
+@[expose] public section
 
 /-! Separation of first coordinates on a generic two-column plane.
 The argument lifting second coordinates is adapted from CodeIntersection. -/

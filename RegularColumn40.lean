@@ -1,4 +1,8 @@
-import RegularKernel40
+module
+
+public import RegularKernel40
+
+@[expose] public section
 
 /-! At a singular direction of rank one the entire physical column is present. -/
 namespace Length39.Three

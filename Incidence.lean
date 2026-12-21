@@ -1,4 +1,8 @@
-import Directions
+module
+
+public import Directions
+
+@[expose] public section
 
 /-! A nonzero value of a rank-one symmetrizer cannot be blocked
 at its own row. Distinct kernel directions thus have distinct image lines. -/

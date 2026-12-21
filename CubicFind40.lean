@@ -1,4 +1,8 @@
-import CubicTest40
+module
+
+public import CubicTest40
+
+@[expose] public section
 
 /-! The quotient of dimension at most one lets us impose two
 independent alternating conditions on a nonzero middle row. -/

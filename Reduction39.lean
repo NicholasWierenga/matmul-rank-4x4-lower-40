@@ -1,5 +1,9 @@
-import Setup39
-import CommonHigh39
+module
+
+public import Setup39
+public import CommonHigh39
+
+@[expose] public section
 
 /-! First numerical reductions for a putative length-39 formula. -/
 namespace Length39

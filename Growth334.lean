@@ -1,6 +1,10 @@
-import Atoms334
-import Split334
-import Eval334
+module
+
+public import Atoms334
+public import Split334
+public import Eval334
+
+@[expose] public section
 
 /-! The active block with two-dimensional multiplier restriction
 has a two-dimensional physical test space. All other blocks supply

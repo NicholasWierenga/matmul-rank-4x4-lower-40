@@ -1,5 +1,9 @@
-import FullFactor
-import ProductDefect
+module
+
+public import FullFactor
+public import ProductDefect
+
+@[expose] public section
 
 /-! A projected conductor of dimension at least four requires a
 nonzero full conductor. -/

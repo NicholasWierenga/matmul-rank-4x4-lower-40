@@ -1,4 +1,8 @@
-import NoSettled
+module
+
+public import NoSettled
+
+@[expose] public section
 
 /-! Narrowing the open set preserves the hypotheses. At least
 three full column maps are necessary by the pencil bound. -/

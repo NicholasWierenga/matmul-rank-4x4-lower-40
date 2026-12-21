@@ -1,4 +1,8 @@
-import FourWide26
+module
+
+public import FourWide26
+
+@[expose] public section
 
 /-! Punctured support bounds. Project a rank-one test onto
 the quotient by the first labels already accounted for. -/

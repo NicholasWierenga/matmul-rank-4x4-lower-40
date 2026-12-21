@@ -1,4 +1,8 @@
-import IncidentFlag40
+module
+
+public import IncidentFlag40
+
+@[expose] public section
 
 /-! At rank two the zero set of the multiplier accounts for the entire defect space of the incident centers if its defect line varies. -/
 namespace Length39.Four

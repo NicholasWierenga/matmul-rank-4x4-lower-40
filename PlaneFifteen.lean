@@ -1,4 +1,8 @@
-import Multiplicity38
+module
+
+public import Multiplicity38
+
+@[expose] public section
 
 /-! A small second conductor forces every projected plane to
 have product dimension at least fifteen. -/

@@ -1,4 +1,8 @@
-import KernelLift40
+module
+
+public import KernelLift40
+
+@[expose] public section
 
 /-! In a maximal chart, six dimensions in the full physical space require at least 21 projected product dimensions. -/
 namespace Length39.Small

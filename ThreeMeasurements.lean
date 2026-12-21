@@ -1,4 +1,8 @@
-import PureTest
+module
+
+public import PureTest
+
+@[expose] public section
 
 /-! A middle coefficient of restricted rank at least two supplies
 three independent equations on full tables. If h belongs to the

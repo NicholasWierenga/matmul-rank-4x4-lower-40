@@ -1,5 +1,9 @@
-import GlobalSix344
-import CodeSwap344
+module
+
+public import GlobalSix344
+public import CodeSwap344
+
+@[expose] public section
 
 /-! A global conic would force seven shifted tests to fit inside
 the four-dimensional joint symmetrizer. -/

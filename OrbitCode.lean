@@ -1,5 +1,9 @@
-import OperatorGrowth
-import TwoCodes
+module
+
+public import OperatorGrowth
+public import TwoCodes
+
+@[expose] public section
 
 /-! A subspace with no zero divisors cannot be invariant under
 evaluation at a changing affine coordinate. -/

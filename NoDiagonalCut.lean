@@ -1,4 +1,8 @@
-import AfterEqual
+module
+
+public import AfterEqual
+
+@[expose] public section
 
 /-! A full response of dimension five and rank at least three
 everywhere cannot map onto a diagonal test even on a hyperplane

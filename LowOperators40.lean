@@ -1,4 +1,8 @@
-import DualColumns
+module
+
+public import DualColumns
+
+@[expose] public section
 
 /-! Symmetric operator lifts for a projected system with two compatible columns. -/
 namespace Length39.LowComm

@@ -1,5 +1,9 @@
-import MovingColumns40
-import SingularSpace40
+module
+
+public import MovingColumns40
+public import SingularSpace40
+
+@[expose] public section
 
 /-! A rank-drop row forces constant defect on its hyperplane of centers. -/
 namespace Length39.Four

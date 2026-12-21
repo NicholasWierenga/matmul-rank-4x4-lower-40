@@ -1,5 +1,9 @@
-import PairDimension
-import RetainedWords
+module
+
+public import PairDimension
+public import RetainedWords
+
+@[expose] public section
 
 /-! Mixed products kill both selected columns, by commutativity
 and the bilinear identity. -/

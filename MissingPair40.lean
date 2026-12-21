@@ -1,4 +1,8 @@
-import PairRows40
+module
+
+public import PairRows40
+
+@[expose] public section
 
 /-! Once a coordinate vanishes, its support determines the
 second column modulo η. Either a nonzero first input is lost on

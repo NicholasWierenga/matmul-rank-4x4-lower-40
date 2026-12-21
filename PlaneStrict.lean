@@ -1,5 +1,9 @@
-import SimpleSupport
-import WidePair
+module
+
+public import SimpleSupport
+public import WidePair
+
+@[expose] public section
 
 /-! A plane with no omitted labels and product dimension at most fifteen
 has first conductor dimension at most ten. -/

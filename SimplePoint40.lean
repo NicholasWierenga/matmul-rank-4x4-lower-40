@@ -1,4 +1,8 @@
-import NoThreeRows40
+module
+
+public import NoThreeRows40
+
+@[expose] public section
 
 /-! A symmetric family of forms killing a common three-space lies on
 a single line. On four rows a simple evaluation also restricts all full

@@ -1,5 +1,9 @@
-import RectSupport
-import RectStrict
+module
+
+public import RectSupport
+public import RectStrict
+
+@[expose] public section
 
 /-! With 31 labels the first conductor has dimension at most
 three, and the second has dimension at least seven. -/

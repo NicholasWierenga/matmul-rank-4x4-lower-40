@@ -1,4 +1,8 @@
-import MovingSlice
+module
+
+public import MovingSlice
+
+@[expose] public section
 
 /-! Distinct three-dimensional value spaces force an eighth
 dimension in the sum over a pencil of centers. -/

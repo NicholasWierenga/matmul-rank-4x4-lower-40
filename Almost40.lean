@@ -1,4 +1,8 @@
-import CommutatorBasis40
+module
+
+public import CommutatorBasis40
+
+@[expose] public section
 
 /-! If every commutator has range in a common line, a three-dimensional system containing the identity has a common eigenvector. -/
 namespace Length39.Four.Relations

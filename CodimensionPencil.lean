@@ -1,4 +1,8 @@
-import SixRequired
+module
+
+public import SixRequired
+
+@[expose] public section
 
 /-! Adapted from the separate Rect334 formalization in RectPencil.lean,
 which generalized the eigenvalue and determinant arguments in the

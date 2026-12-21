@@ -1,4 +1,8 @@
-import FiveRequired
+module
+
+public import FiveRequired
+
+@[expose] public section
 
 /-! In a commuting pencil with a common kernel, a member kills
 a second independent vector. -/

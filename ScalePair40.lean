@@ -1,4 +1,8 @@
-import LivePair40
+module
+
+public import LivePair40
+
+@[expose] public section
 
 /-! The determinant quotient scales inversely in the word and
 is unchanged by rescaling the second column. -/

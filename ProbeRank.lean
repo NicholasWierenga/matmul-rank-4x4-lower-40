@@ -1,4 +1,8 @@
-import PlaneTriples
+module
+
+public import PlaneTriples
+
+@[expose] public section
 
 /-! The three plane sections are independent for some functional.
 If every probe were singular, a common line in the probe outputs

@@ -1,4 +1,8 @@
-import ConstantSix39
+module
+
+public import ConstantSix39
+
+@[expose] public section
 
 /-! Apply the two-conductor bound to the orthogonal complement of the projected product. -/
 namespace Length39.Small

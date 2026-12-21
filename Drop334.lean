@@ -1,5 +1,9 @@
-import Growth334
-import Member334
+module
+
+public import Growth334
+public import Member334
+
+@[expose] public section
 
 /-! In the z = 4 case every multiplier annihilating a label in a
 growing block drops rank on that block's two-dimensional test space. -/

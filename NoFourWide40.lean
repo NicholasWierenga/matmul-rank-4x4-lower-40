@@ -1,5 +1,9 @@
-import PlaneSurplus40
-import QuotientPencil40
+module
+
+public import PlaneSurplus40
+public import QuotientPencil40
+
+@[expose] public section
 
 /-! Evaluation at a generic argument has a one-dimensional kernel.
 Its generator has rank one on enough incident hyperplanes to have

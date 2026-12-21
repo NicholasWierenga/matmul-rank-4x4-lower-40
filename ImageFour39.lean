@@ -1,4 +1,8 @@
-import ReadClass39
+module
+
+public import ReadClass39
+
+@[expose] public section
 
 /-! If a three-dimensional parameter subspace gave only three
 response values, the dual rectangular pencil would drop rank. -/

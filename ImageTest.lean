@@ -1,4 +1,8 @@
-import ThreeLeft
+module
+
+public import ThreeLeft
+
+@[expose] public section
 
 /-! If no injective row occurs along an affine line through
 a point with a one-dimensional kernel, the first-order variation

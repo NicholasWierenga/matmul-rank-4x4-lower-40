@@ -1,5 +1,9 @@
-import ReductionMap39
-import Avoided39
+module
+
+public import ReductionMap39
+public import Avoided39
+
+@[expose] public section
 
 /-! After removal of the point, all words that can occur in a
 singular pure table lie in finitely many spaces of dimension at

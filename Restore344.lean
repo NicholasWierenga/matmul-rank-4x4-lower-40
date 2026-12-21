@@ -1,4 +1,8 @@
-import Kill344
+module
+
+public import Kill344
+
+@[expose] public section
 
 /-! A first span of eight dimensions on ten labels cannot be lost by
 removing one output row and imposing at most one further scalar condition. -/

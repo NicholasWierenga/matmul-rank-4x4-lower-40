@@ -1,4 +1,8 @@
-import ProjectionShape
+module
+
+public import ProjectionShape
+
+@[expose] public section
 
 /-! Summary of the projected reductions at length 38. -/
 namespace Square39

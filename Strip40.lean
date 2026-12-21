@@ -1,4 +1,8 @@
-import ConstantSix39
+module
+
+public import ConstantSix39
+
+@[expose] public section
 
 /-! A four-dimensional space of row directions. Under the uniform
 bound of three on the kernels, a space of matrices meeting every

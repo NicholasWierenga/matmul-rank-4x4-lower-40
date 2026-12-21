@@ -1,4 +1,8 @@
-import Mark344
+module
+
+public import Mark344
+
+@[expose] public section
 
 /-! A label through a drop gives a pure direction when its reading
 has zero diagonal part. -/

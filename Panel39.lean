@@ -1,4 +1,8 @@
-import SixFamily39
+module
+
+public import SixFamily39
+
+@[expose] public section
 
 /-! A high row and injective restriction give a two-row test. -/
 namespace Length39.Section

@@ -1,4 +1,8 @@
-import Rank38
+module
+
+public import Rank38
+
+@[expose] public section
 
 /-! A subspace growing by just one dimension under a linear
 operator contains a long orbit. A second growth step then suffices

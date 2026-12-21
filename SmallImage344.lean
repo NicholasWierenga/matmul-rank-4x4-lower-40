@@ -1,4 +1,8 @@
-import HighBounds344
+module
+
+public import HighBounds344
+
+@[expose] public section
 
 /-! A space extending the diagonal maps by at most one dimension
 imposes a common kernel on all symmetric families. -/

@@ -1,4 +1,8 @@
-import Endpoint
+module
+
+public import Endpoint
+
+@[expose] public section
 
 /-! A decomposition whose middle coefficient matrices all have rank
 at most one requires at least 64 terms by a different flattening. -/

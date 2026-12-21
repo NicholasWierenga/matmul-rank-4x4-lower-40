@@ -1,6 +1,10 @@
-import CommonTarget40
-import FirstDefect40
-import FirstPoint40
+module
+
+public import CommonTarget40
+public import FirstDefect40
+public import FirstPoint40
+
+@[expose] public section
 
 /-! When the full first product has two rows, use the eight-dimensional
 subcode of outputs on these rows. Its projected conductors give at

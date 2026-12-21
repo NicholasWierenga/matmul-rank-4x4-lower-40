@@ -1,5 +1,9 @@
-import Pool39
-import Kernel39
+module
+
+public import Pool39
+public import Kernel39
+
+@[expose] public section
 
 /-! A singular pure table exists in every normal direction when
 the representation is injective. Otherwise it exists in at least

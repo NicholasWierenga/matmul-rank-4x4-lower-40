@@ -1,4 +1,8 @@
-import FirstProduct40
+module
+
+public import FirstProduct40
+
+@[expose] public section
 
 /-! Binary forms in affine coordinates. All degree bounds include zero. -/
 namespace Length39.Small
