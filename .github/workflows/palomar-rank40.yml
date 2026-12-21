@@ -1,0 +1,21 @@
+name: Palomar rank-40 preflight
+
+on:
+  push:
+    branches:
+      - palomar/preflight-ffdc07e
+
+permissions:
+  contents: read
+
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
+    with:
+      repository: NicholasWierenga/matmul-rank-4x4-lower-40
+      commit: 'ffdc07e0ff7cd44848741d99b056c38c7e4dd81e'
+      pipeline_commit: 'c18d9ea8e9c24a9e334bc0e6c0900b241162ea92'
+      request_id: 'rank40ffdc07'
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
